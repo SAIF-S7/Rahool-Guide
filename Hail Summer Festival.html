@@ -1,0 +1,148 @@
+<!DOCTYPE html> <!-- تحديد نوع المستند HTML5 -->
+<html lang="ar" dir="rtl"> <!-- لغة الصفحة عربية والاتجاه من اليمين لليسار -->
+<head> <!-- بداية قسم الرأس -->
+
+    <meta charset="UTF-8"> <!-- ترميز النصوص UTF-8 لدعم اللغة العربية -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- لجعل الموقع متجاوب على الجوال -->
+    <title>مهرجان صيف حائل</title> <!-- عنوان الصفحة في المتصفح -->
+    <link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيقات CSS -->
+
+</head> <!-- نهاية الرأس -->
+
+<body> <!-- بداية جسم الصفحة -->
+
+<!-- Navbar -->
+<nav class="navbar"> <!-- شريط التنقل العلوي -->
+
+    <div class="navbar-left"> <!-- القسم الأيسر للنافبار -->
+       <a href="index.html" class="brand"> <!-- رابط للصفحة الرئيسية -->
+    <img src="images/logo.png" alt="شعار موقع رحول" style="height: 60px; margin-left: 5px; vertical-align: middle;"> <!-- شعار الموقع -->
+    </a>
+</div>
+
+     <ul class="nav-links"> <!-- قائمة روابط التنقل -->
+
+        <li class="dropdown-dest"> <!-- عنصر منسدِل للوجهات -->
+    <a href="#" id="destBtn">الوجهات</a> <!-- زر فتح القائمة -->
+
+    <ul class="dropdown-menu" id="destMenu"> <!-- القائمة المنسدلة للوجهات -->
+
+        <li><a href="riyadh.html">الرياض</a></li> <!-- رابط الرياض -->
+        <li><a href="jeddah.html">جدة</a></li> <!-- رابط جدة -->
+        <li><a href="alula.html">العلا</a></li> <!-- رابط العلا -->
+        <li><a href="diriyah.html">الدرعية</a></li> <!-- رابط الدرعية -->
+        <li><a href="abha.html">أبها</a> <a href="View all.html">عرض الكل </a></li> <!-- أبها + عرض الكل -->
+
+    </li>
+    </ul>
+
+        <li><a href="Trip planner.html">مخطط الرحلات</a></li> <!-- صفحة مخطط الرحلات -->
+        <li><a href="Interactive map.html">الخريطة التفاعلية</a></li> <!-- صفحة الخريطة التفاعلية -->
+        <li ><a href="religious.html">السياحة الدينية</a></li> <!-- صفحة السياحة الدينية -->
+        <li><a href="#">المراجعات</a></li> <!-- صفحة المراجعات -->
+
+    </ul>
+
+    <!-- زر اللغة وتسجيل الدخول -->
+    <div class="nav-actions"> <!-- القسم الخاص بالأزرار الجانبية -->
+
+    <button class="circle-btn" onclick="location.href='favorites.html'"> <!-- زر الانتقال للمفضلة -->
+        <svg class="fav-icon" viewBox="0 0 24 24" fill="none"> <!-- أيقونة قلب -->
+        <path 
+            d="M12 20.3c-.3-.2-5.9-3.9-8.4-7.4C1.2 9.1 2 5 5.2 3.4c1.7-.9 4-.5 5.5 1.3.3.4.6.7.8 1 .2-.3.5-.6.8-1 1.5-1.9 3.8-2.3 5.5-1.3C22 5 22.8 9.1 20.4 12.9c-2.4 3.5-8.1 7.2-8.4 7.4z"
+            stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/> <!-- شكل القلب -->
+        </svg>
+    </button>
+
+        <div class="dropdown"> <!-- قائمة اللغة -->
+            <button class="dropbtn" id="langBtn">🌐 اللغة</button> <!-- زر اللغة -->
+            <div class="dropdown-content" id="langMenu"> <!-- خيارات اللغات -->
+                <a href="#"> العربية</a>
+                <a href="#"> English</a>
+                <a href="#"> Türkçe</a>
+            </div>
+        </div>
+
+        <button class="login-btn">تسجيل الدخول</button> <!-- زر تسجيل الدخول -->
+    </div>
+
+</nav>
+
+<!-- Carousel -->
+<div class="carousel"> <!-- بداية السلايدر -->
+
+    <img src="images/مهرجان بيت حائل.jpeg" class="active" alt="مهرجان صيف حائل" style="height: 750px; object-fit: cover;"> <!-- صورة الخلفية -->
+    <div class="carousel-text"> <!-- النص فوق الصورة -->
+        <h2 class="title" style="font-size:60px; font-weight:bold;"> مهرجان صيف حائل </h2> <!-- عنوان كبير -->
+        <p>مهرجان سنوي يجمع بين الترفيه والثقافة والفنون ويستمتع به الزوار من مختلف مناطق المملكة.</p> <!-- وصف مختصر -->
+    </div>
+
+</div>
+
+<!-- Section: مقدمة -->
+<section class="containerimg flex-containerimg1"> <!-- قسم المقدمة -->
+    <div class="text-content"> <!-- محتوى النص -->
+        <h1 class="titleright">نبذة عن مهرجان صيف حائل</h1> <!-- عنوان -->
+        <p class="titleright">
+            يُقام مهرجان صيف حائل سنويًا في مدينة حائل شمال المملكة العربية السعودية، ويعد من أبرز الفعاليات الصيفية التي تجمع بين الترفيه والثقافة والطبيعة. 
+           <br> يستفيد المهرجان من موقع المدينة المميز بين الجبال والسهول والكثبان الرملية، ما يمنح الزوار تجربة متكاملة.
+        </p>
+    </div>
+</section>
+
+<!-- Section: الفعاليات الترفيهية والرياضية -->
+<section class="containerimg flex-containerimg1"> <!-- قسم الفعاليات الترفيهية -->
+    <img src="images/الفعاليات الترفيهية صيف حائل.jpeg" alt="الفعاليات الترفيهية" class="side-image"> <!-- الصورة الجانبية -->
+    <div class="text-content"> <!-- النص -->
+
+        <h2 class="titleright">الفعاليات الترفيهية والرياضية</h2> <!-- عنوان القسم -->
+
+        <ul class="titleright"> <!-- قائمة الفعاليات -->
+            <li>عروض الألعاب النارية والمسيرات الاحتفالية</li>
+            <li>سباقات الجري وركوب الدراجات في المسارات الطبيعية المحيطة بالمدينة</li>
+            <li>أنشطة المغامرات مثل التخييم والتزلج على الكثبان الرملية</li>
+        </ul>
+
+    </div>
+</section>
+
+<!-- Section: الثقافة والفنون والتراث -->
+<section class="containerimg flex-containerimg2"> <!-- قسم الفنون والثقافة -->
+    <img src="images/الفنون و الأسواق والمأكولات المحلية.jpeg" alt="الثقافة والفنون" class="side-image"> <!-- صورة جانبية -->
+
+    <div class="text-content"> <!-- محتوى النص -->
+
+        <h3 class="titleright">الثقافة والفنون والتراث</h3> <!-- عنوان فرعي -->
+        <ul class="titleright"> <!-- قائمة الفعاليات الثقافية -->
+            <li>حفلات موسيقية وعروض فنية لفنانين محليين وعالميين</li>
+            <li>ورش عمل وحرف يدوية لتعليم الزوار الصناعات التقليدية</li>
+            <li>عروض تمثيلية واستعراضات شعبية تعكس تراث وحياة المنطقة</li>
+        </ul>
+
+    <h3 class="titleright">الأسواق والمأكولات المحلية</h3> <!-- عنوان فرعي آخر -->
+        <ul class="titleright"> <!-- قائمة الأسواق والأطعمة -->
+            <li>سوق الحرف اليدوية لعرض المنتجات التراثية والحرفية</li>
+            <li>أجنحة المأكولات الشعبية التي تقدم أطباقًا تقليدية وحلويات مميزة</li>
+            <li>مناطق تسوق وترفيه عائلي تشمل الهدايا والتذكارات</li>
+        </ul>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer> <!-- تذييل الصفحة -->
+
+    <p>&copy; 2025 رحّول - جميع الحقوق محفوظة</p> <!-- حقوق النشر -->
+    <div> <!-- روابط التواصل -->
+        <a href="#">فيسبوك</a> | 
+        <a href="#">تويتر</a> | 
+        <a href="#">إنستجرام</a>
+    </div>
+
+</footer>
+
+<script src="script.js"></script> <!-- استدعاء ملف الجافاسكربت -->
+
+</body> <!-- نهاية الجسم -->
+
+</html> <!-- نهاية وثيقة HTML -->

@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> جدة مدينة ساحلية كبرى في غرب السعودية على البحر الأحمر </title>
+    <link rel="stylesheet" href="style.css">
+
+
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="navbar-left">
+       <a href="index.html" class="brand">
+    <img src="images/logo.png" alt="شعار موقع رحول" style="height: 60px; margin-left: 5px; vertical-align: middle;">
+    </a>
+    
+</div>
+
+     <ul class="nav-links">
+        <li class="dropdown-dest">
+    <a href="#" id="destBtn">الوجهات</a>
+    <ul class="dropdown-menu" id="destMenu">
+        <li><a href="riyadh.html">الرياض</a></li>
+        <li><a href="jeddah.html">جدة</a></li>
+        <li><a href="alula.html">العلا</a></li>
+        <li><a href="diriyah.html">الدرعية</a></li>
+        <li><a href="abha.html">أبها</a> <a href="View all.html">عرض الكل </a></li>
+    </li>
+    </ul>
+        <li><a href="Trip planner.html">مخطط الرحلات</a></li>
+        <li><a href="Interactive map.html">الخريطة التفاعلية</a></li>
+        <li ><a href="religious.html">السياحة الدينية</a>
+        <li><a href="#">المراجعات</a></li>
+    </ul>
+
+    <!-- زر اللغة وتسجيل الدخول -->
+    <div class="nav-actions">
+    <button class="circle-btn" onclick="location.href='favorites.html'"><svg class="fav-icon" viewBox="0 0 24 24" fill="none">
+        <path 
+            d="M12 20.3c-.3-.2-5.9-3.9-8.4-7.4C1.2 9.1 2 5 5.2 3.4c1.7-.9 4-.5 5.5 1.3.3.4.6.7.8 1 .2-.3.5-.6.8-1 1.5-1.9 3.8-2.3 5.5-1.3C22 5 22.8 9.1 20.4 12.9c-2.4 3.5-8.1 7.2-8.4 7.4z"
+            stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+        <div class="dropdown">
+            <button class="dropbtn" id="langBtn">🌐 اللغة</button>
+            <div class="dropdown-content" id="langMenu">
+                <a href="#"> العربية</a>
+                <a href="#"> English</a>
+                <a href="#"> Türkçe</a>
+            </div>
+        </div>
+        <button class="login-btn">تسجيل الدخول</button>
+    </div>
+</nav>
+
+<!-- Carousel -->
+<div class="carousel">
+    <img src="images/صورة جدة الرئيسية.jpeg" class="active" alt="جدة " style="height: 750px; object-fit: cover;">
+    <div class="carousel-text"><h2 class="titleright title">اكتشف جدة </h2><p>جدة مدينة ساحلية رائعة على البحر الأحمر، تمزج بين التاريخ العريق والحداثة المعمارية، وتتميز بالكورنيش الخلاب والأسواق التقليدية</p>  تنبض بالحياة طوال العام، وتُعد مقصدًا للسياحة والترفيه والمغامرات البحرية</div>
+
+</div>
+
+<section class="container">
+  <h1 class="titleright">عن جدة</h1>
+  <p class="titleright read-more-text">
+     تقع مدينة جدة غرب البحر الأحمر، وتوصف بأنها المدينة التي لا تنام.
+    <br>وتشتهر جدة بتنوع ثقافتها وشواطئها البديعة. هنا يمكنك الانطلاق إلى شواطئ جدة والاستمتاع بجمال غروب شمسها حين تنسحب داخل البحر. 
+    <br> تعرّف على مواقعها التاريخية، وأسواقها الشعبية، ومهرجاناتها الغنية بالفعاليات، وتسوّق في أفخم وأضخم المولات مثل رد سي مول، وجدة بارك،
+    <span class="dots">...</span>
+    <span class="more">
+      <br> وغيرها. ولا تفوت زيارة جدة (البلد) بمبانيها وحاراتها، وأسواقها العتيقة. وفي الماضي؛ كانت جدة وجهة للتجار، والحجاج، أما اليوم فقد أصبحت مركزاً
+
+       <br> تجارياً وثقافياً عالمياً، يضم فنادق فاخرة وفعاليات مبهرة، مثل سباق جائزة السعودية الكبرى stc للفورمولا 1. 
+       
+    </span>
+  </p>
+  <button class="read-more-btn titleright" onclick="toggleText(this)">اقرأ المزيد</button>
+</section>
+
+<!--   الأنشطة السياحية -->
+<section class="container">
+    <h2 class="titleright">الأنشطة السياحية</h2>      
+    <div class="slider-wrapper">
+        <!-- زر التحريك لليسار -->
+        <button class="slide-btn left">&#10094;</button>
+        <!-- مسار الكروت -->
+        <div class="cards-track">
+
+        <div class="card" data-id="الكورنيش جدة" data-link="https://waditrip.sa/ar/tour/%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AC%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9/">
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت الكورنيش جدة.jpeg" alt="صورة كرت الكورنيش جدة">
+            <div class="card-body">
+                <div class="card-title">الواجهة البحرية</div>
+                <div class="card-text">
+                    يمتد على الساحل ويوفر إطلالات رائعة على البحر الأحمر مع مساحات خضراء وممرات للمشي
+                </div>
+                <a href="https://waditrip.sa/ar/tour/%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AC%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9/" class="btn" target="_blank">اعرف المزيد</a>
+            </div>
+        </div>
+
+        <div class="card" data-id="كورنيش السيف جدة" data-link="https://www.bayut.sa/blog/اكتشف-السعودية/شاطئ_السيف/">
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت كورنيش السيف جدة.jpeg" alt="صورة كرت كورنيش السيف جدة">
+            <div class="card-body">
+                <div class="card-title">شاطئ السيف</div>
+                <div class="card-text">من أنقى شواطئ جدة، هادئ ومناسب للعائلات والأنشطة البحرية</div>
+                <a href="https://www.bayut.sa/blog/اكتشف-السعودية/شاطئ_السيف/" class="btn" target="_blank">اعرف المزيد</a>
+            </div>
+        </div>
+
+        <div class="card" data-id="كورنيش الرمال الفضية جدة" data-link="https://www.alyaum.com/articles/6456507/الحياة/سياحة-وسفر/شواطئ-الرمال-الفضية-في-جدة">
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كورنيش الرمال الفضية جدة.jpeg" alt="صورة كورنيش الرمال الفضية جدة">
+            <div class="card-body">
+                <div class="card-title">شاطئ الرمال الفضية</div>
+                <div class="card-text">شاطئ صناعي وترفيهي يوفر مساحات للنزهات ومناطق لعب للأطفال</div>
+                <a href="https://www.alyaum.com/articles/6456507/الحياة/سياحة-وسفر/شواطئ-الرمال-الفضية-في-جدة" class="btn" target="_blank">اعرف المزيد</a>
+            </div>
+        </div>
+
+        <div class="card" data-id="كورنيش الحمراء" data-link="https://www.bayut.sa/blog/اكتشف-السعودية/كورنيش-حمراء/">
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت كورنيش الحمراء.jfif" alt="صورة كرت كورنيش الحمراء">
+            <div class="card-body">
+                <div class="card-title">كورنيش الحمراء</div>
+                <div class="card-text">واجهة بحرية هادئة بإطلالة جميلة ومساحات مريحة للمشي والاسترخاء</div>
+                <a href="https://www.bayut.sa/blog/اكتشف-السعودية/كورنيش-حمراء/" class="btn" target="_blank">اعرف المزيد</a>
+            </div>
+        </div>
+
+        <div class="card" data-id="شاطئ المرجان جدة" data-link="https://www.urtrips.com/al-murjan-beach-jeddah/">
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت شاطئ المرجان جدة.jpeg" alt="صورة كرت شاطئ المرجان جدة">
+            <div class="card-body">
+                <div class="card-title">شاطئ المرجان</div>
+                <div class="card-text">شاطئ هادئ يتميز بمياهه الصافية وأجوائه المناسبة للاستجمام والسباحة</div>
+                <a href="https://www.urtrips.com/al-murjan-beach-jeddah/" class="btn" target="_blank">اعرف المزيد</a>
+            </div>
+        </div>
+
+        <div class="card" data-id="البلد جدة" data-link="https://jeddahalbalad.sa/ar">
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت البلد جدة.jpeg" alt="صورة كرت البلد جدة">
+            <div class="card-body">
+                <div class="card-title">جدة التاريخية</div>
+                <div class="card-text">منطقة تراثية تضم بيوتًا قديمة وأسواقًا شعبية تعكس أصالة المدينة</div>
+                <a href="https://jeddahalbalad.sa/ar" class="btn" target="_blank">اعرف المزيد</a>
+            </div>
+        </div>
+
+        <div class="card" data-id="درة العروس" data-link="https://amam.sa/ar/durrat-al-arous/">
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت درة العروس.jpeg" alt="صورة كرت درة العروس">
+            <div class="card-body">
+                <div class="card-title">درة العروس</div>
+                <div class="card-text">منتجع ساحلي شهير شمال جدة يضم شواطئ خاصة وفلل راقية وأنشطة ترفيهية متنوعة</div>
+                <a href="https://amam.sa/ar/durrat-al-arous/" class="btn" target="_blank">اعرف المزيد</a>
+            </div>
+        </div>
+
+        <div class="card" data-id="السيتي ووك" data-link="https://webook.com/ar/zones/city-walk-jeddah-season-2025">
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت السيتي ووك.jpeg" alt="صورة كرت السيتي ووك">
+            <div class="card-body">
+                <div class="card-title">جدة سيتي ووك</div>
+                <div class="card-text">منطقة ترفيهية حديثة ضمن موسم جدة تضم مطاعم ومقاهي وعروضاً وتجارب مناسبة للعائلات والشباب</div>
+                <a href="https://webook.com/ar/zones/city-walk-jeddah-season-2025" class="btn" target="_blank">اعرف المزيد</a>
+            </div>
+        </div>
+
+        </div>
+        <!-- زر التحريك لليمين -->
+        <button class="slide-btn right">&#10095;</button>
+    </div>
+</section>
+
+<!--  التجارب والمغامرات -->
+<section class="container">
+    <h2 class="titleright">التجارب والمغامرات</h2>      
+    <div class="slider-wrapper">
+        <!-- زر التحريك لليسار -->
+        <button class="slide-btn left">&#10094;</button>
+        <!-- مسار الكروت -->
+        <div class="cards-track">
+
+        <div class="card" data-id="جزيرة بياضة جدة" data-link="https://richexperience.sa/ar/awopxZ?srsltid=AfmBOoo4tAfH6I7TUhgIEFNDnAPv6hFcB-B8JBTyITO-LGXue7qXl3lD">
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت جزيرة بياضة جدة.jpeg" alt="جزيرة بياضة">
+            <div class="card-body">
+                <div class="card-title">جزيرة بياضه</div>
+                <div class="card-text">جزيرة بحرية صغيرة قرب جدة تشتهر بمياهها الفيروزية ونشاطات الغوص والسنوركلينغ</div>
+                <a href="https://richexperience.sa/ar/awopxZ?srsltid=AfmBOoo4tAfH6I7TUhgIEFNDnAPv6hFcB-B8JBTyITO-LGXue7qXl3lD" target="_blank" class="btn">احجز الآن</a>
+            </div>
+        </div>
+
+        <div class="card" data-id="سباق الفورميلا جدة" data-link="https://saudiarabiangp.com/ar">
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت سباق الفورميلا جدة.jpeg" alt="سباق الفورميلا">
+            <div class="card-body">
+                <div class="card-title">سباق الفورمولا 1</div>
+                <div class="card-text">نشاط مثير لسيارات السباق السريعة ضمن فعاليات موسم جدة أو حلبات مخصصة</div>
+                <a href="https://saudiarabiangp.com/ar" target="_blank" class="btn">احجز الآن</a>
+            </div>
+        </div>
+
+        <div class="card" data-id="اكواريوم جدة" data-link="https://fakiehaquarium.com/ar">
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت اكواريوم.jpeg" alt="اكواريوم">
+            <div class="card-body">
+                <div class="card-title">اكواريوم</div>
+                <div class="card-text">معرض بحري يضم مجموعة من الأسماك والكائنات المائية ويتيح للزوار مشاهدتها والتعرف عليها في بيئة آمنة وتعليمية</div>
+                <a href="https://fakiehaquarium.com/ar" target="_blank" class="btn">احجز الآن</a>
+            </div>
+        </div>
+
+        <div class="card" data-id="تجربة الغوص جدة" data-link="https://17sixty.com/ar/%D8%A7%D9%84%D8%BA%D9%88%D8%B5-%D9%85%D8%B9-%D8%A7%D8%B3%D9%85%D8%A7%D9%83-%D8%A7%D9%84%D9%82%D8%B1%D8%B4-%D9%81%D9%8A-%D8%AC%D8%AF%D8%A9/">
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت تجربة الغوص جدة.jpeg" alt="تجربة الغوص مع أسماك القرش">
+            <div class="card-body">
+                <div class="card-title">تجربة الغوص مع أسماك القرش</div>
+                <div class="card-text">نشاط بحري مثير يسمح للزوار بالاقتراب من أسماك القرش داخل بيئة آمنة وتحت إشراف متخصصين</div>
+                <a href="https://17sixty.com/ar/%D8%A7%D9%84%D8%BA%D9%88%D8%B5-%D9%85%D8%B9-%D8%A7%D8%B3%D9%85%D8%A7%D9%83-%D8%A7%D9%84%D9%82%D8%B1%D8%B4-%D9%81%D9%8A-%D8%AC%D8%AF%D8%A9/" target="_blank" class="btn">احجز الآن</a>
+            </div>
+        </div>
+
+        <div class="card" data-id="سيان واتربارك جدة" data-link="https://cyanwaterpark.com/ar/buy-tickets?gad_source=1&gad_campaignid=21787240000&gbraid=0AAAAApAmnq8uUHWcIWNMqd6TQ_qWv15MA&gclid=CjwKCAiA_orJBhBNEiwABkdmjB2gs3Mrc6Q5-EHdaaO2JNyKkmTxsmc6SAaoOxaQlQE0TJKYpBAmDxoCvuoQAvD_BwE">
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت سيان واتربارك جدة.jpeg" alt="سيان واتربارك">
+            <div class="card-body">
+                <div class="card-title">سيان واتربارك</div>
+                <div class="card-text">حديقة مائية حديثة في جدة تضم منزلقات مائية كبيرة ومناطق لعب تناسب العائلات والأطفال</div>
+                <a href="https://cyanwaterpark.com/ar/buy-tickets?gad_source=1&gad_campaignid=21787240000&gbraid=0AAAAApAmnq8uUHWcIWNMqd6TQ_qWv15MA&gclid=CjwKCAiA_orJBhBNEiwABkdmjB2gs3Mrc6Q5-EHdaaO2JNyKkmTxsmc6SAaoOxaQlQE0TJKYpBAmDxoCvuoQAvD_BwE" target="_blank" class="btn">احجز الآن</a>
+            </div>
+        </div>
+
+        <div class="card" data-id="القفز المظلي جدة" data-link="https://unique-clouds.com/ar/">
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/القفز المظلي جدة.jpeg" alt="تجربة القفز المظلي">
+            <div class="card-body">
+                <div class="card-title">تجربة القفز المظلي</div>
+                <div class="card-text">تجربة قفز حر من الطائرة فوق ساحل البحر الأحمر بإشراف مدربين معتمدين وإطلالات جوية مميزة على جدة</div>
+                <a href="https://unique-clouds.com/ar/" target="_blank" class="btn">احجز الآن</a>
+            </div>
+        </div>
+
+        <div class="card" data-id="ملاهي الشلال جدة" data-link="https://alshallal.com.sa/ar">
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت الشلال جدة.jpeg" alt="ملاهي الشلال الترفيهية">
+            <div class="card-body">
+                <div class="card-title">ملاهي الشلال الترفيهية</div>
+                <div class="card-text">مدينة ألعاب كبرى على كورنيش جدة تضم ألعابًا للكبار والصغار وبحيرة وشلالًا صناعيًا</div>
+                <a href="https://alshallal.com.sa/ar" target="_blank" class="btn">احجز الآن</a>
+            </div>
+        </div>
+
+        </div>
+        <!-- زر التحريك لليمين -->
+        <button class="slide-btn right">&#10095;</button>
+    </div>
+</section>
+
+
+<!-- اشهر خيارات الإقامة -->
+<section class="container">
+    <h2 class="titleright">اشهر خيارات الإقامة</h2>      
+    <div class="slider-wrapper">
+
+        <!-- زر التحريك لليسار -->
+        <button class="slide-btn left">&#10094;</button>
+
+        <!-- مسار الكروت -->
+        <div class="cards-track">
+
+            <!-- 1 - فندق الريتز جدة -->
+            <div class="card" data-id="فندق الريتز جدة" 
+                 data-link="https://www.booking.com/hotel/sa/the-ritz-carlton-jeddah.ar.html?aid=356980&label=gog235jc-10CAsoxAFCF3RoZS1yaXR6LWNhcmx0b24tamVkZGFoSAFYA2jEAYgBAZgBM7gBF8gBDNgBA-gBAfgBAYgCAagCAbgClJ-EyQbAAgHSAiQ3OGEyMmJjNi1jYzBlLTQ0MjYtOWI5Mi0wNjJiYmM2NDRiZmLYAgHgAgE&sid=73acef4ffb7b49e076e994b81a1d6f2f">
+                
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/صورة كرت فندق الريتز جدة.jpeg" alt="">
+
+                <div class="card-body">
+                    <div class="card-title">فندق ريتز-كارلتون جدة</div>
+                    <div class="card-text">
+                        فندق فاخر على كورنيش جدة يقدّم تجربة ضيافة راقية وإطلالات جميلة على البحر الأحمر
+                    </div>
+
+                    <a href="https://www.booking.com/hotel/sa/the-ritz-carlton-jeddah.ar.html?aid=356980&label=gog235jc-10CAsoxAFCF3RoZS1yaXR6LWNhcmx0b24tamVkZGFoSAFYA2jEAYgBAZgBM7gBF8gBDNgBA-gBAfgBAYgCAagCAbgClJ-EyQbAAgHSAiQ3OGEyMmJjNi1jYzBlLTQ0MjYtOWI5Mi0wNjJiYmM2NDRiZmLYAgHgAgE&sid=73acef4ffb7b49e076e994b81a1d6f2f" 
+                       class="btn" target="_blank">احجز الآن</a>
+                </div>
+            </div>
+
+            <!-- 2 - بارك حياة جدة -->
+            <div class="card" data-id="حياة بارك جدة"
+                 data-link="https://www.booking.com/hotel/sa/park-hyatt-jeddah-marina-club-spa.ar.html?aid=356980&label=gog235jc-10CAsoxAFCIXBhcmstaHlhdHQtamVkZGFoLW1hcmluYS1jbHViLXNwYUgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AtOfhMkGwAIB0gIkMGVjNDUwMWQtY2U0ZS00ZjMxLThhNTQtNDBlMzVlNWQyNTky2AIB4AIB">
+
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/صورة كرت حياة بارك جدة.jpeg" alt="">
+
+                <div class="card-body">
+                    <div class="card-title">بارك حياة جدة</div>
+                    <div class="card-text">فندق راقٍ على كورنيش الحمراء بإطلالات مباشرة على البحر الأحمر وخدمات مميزة</div>
+
+                    <a href="https://www.booking.com/hotel/sa/park-hyatt-jeddah-marina-club-spa.ar.html?aid=356980&label=gog235jc-10CAsoxAFCIXBhcmstaHlhdHQtamVkZGFoLW1hcmluYS1jbHViLXNwYUgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AtOfhMkGwAIB0gIkMGVjNDUwMWQtY2U0ZS00ZjMxLThhNTQtNDBlMzVlNWQyNTky2AIB4AIB" 
+                       class="btn" target="_blank">احجز الآن</a>
+                </div>
+            </div>
+
+            <!-- 3 - روزوود جدة -->
+            <div class="card" data-id="فندق رودوز"
+                 data-link="https://www.booking.com/hotel/sa/rosewood-corniche.ar.html?aid=356980&label=gog235jc-10CAsoxAFCEXJvc2V3b29kLWNvcm5pY2hlSAFYA2jEAYgBAZgBM7gBF8gBDNgBA-gBAfgBAYgCAagCAbgChaCEyQbAAgHSAiQyY2ZlZGEzYS04N2VjLTQ5MjAtOGRhNi1kZjZlNjhlZWVmY2LYAgHgAgE">
+
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/صورة كرت فندق رودوز.jpeg" alt="">
+
+                <div class="card-body">
+                    <div class="card-title">روزوود جدة</div>
+                    <div class="card-text">تصميم عصري وإطلالة مباشرة على البحر الأحمر وخدمات فاخرة</div>
+
+                    <a href="https://www.booking.com/hotel/sa/rosewood-corniche.ar.html?aid=356980&label=gog235jc-10CAsoxAFCEXJvc2V3b29kLWNvcm5pY2hlSAFYA2jEAYgBAZgBM7gBF8gBDNgBA-gBAfgBAYgCAagCAbgChaCEyQbAAgHSAiQyY2ZlZGEzYS04N2VjLTQ5MjAtOGRhNi1kZjZlNjhlZWVmY2LYAgHgAgE" 
+                       class="btn" target="_blank">احجز الآن</a>
+                </div>
+            </div>
+
+            <!-- 4 - والدرف أستوريا جدة -->
+            <div class="card" data-id="فندق الدوف جدة"
+                 data-link="https://www.booking.com/hotel/sa/qasr-al-sharq.ar.html">
+
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/صورة كرت فندق الدوف جدة.jpeg" alt="">
+
+                <div class="card-body">
+                    <div class="card-title">فندق والدرف أستوريا جدة</div>
+                    <div class="card-text">ضيافة راقية بتصميم فاخر وإطلالات مميزة على البحر الأحمر</div>
+
+                    <a href="https://www.booking.com/hotel/sa/qasr-al-sharq.ar.html" 
+                       class="btn" target="_blank">احجز الآن</a>
+                </div>
+            </div>
+
+            <!-- 5 - جدة إديشن -->
+            <div class="card" data-id="فندق جدة اديشن"
+                 data-link="https://www.booking.com/hotel/sa/the-jeddah-edition-sm.ar.html">
+
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/صورة فندق جدة اديشن.jpeg" alt="">
+
+                <div class="card-body">
+                    <div class="card-title">فندق جدة إديشن</div>
+                    <div class="card-text">تصميم عصري وخدمات فاخرة وإطلالة على الواجهة البحرية</div>
+
+                    <a href="https://www.booking.com/hotel/sa/the-jeddah-edition-sm.ar.html" 
+                       class="btn" target="_blank">احجز الآن</a>
+                </div>
+            </div>
+
+            <!-- 6 - موفنبيك -->
+            <div class="card" data-id="فندق الموفنبيك جدة"
+                 data-link="https://www.booking.com/hotel/sa/movenpick-city-star-jeddah.ar.html">
+
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/صورة كرت فندق الموفنبيك جدة.jpeg" alt="">
+
+                <div class="card-body">
+                    <div class="card-title">موڤنبيك سيتي ستار جدة</div>
+                    <div class="card-text">فندق أنيق بطابع كلاسيكي وخدمات راقية</div>
+
+                    <a href="https://www.booking.com/hotel/sa/movenpick-city-star-jeddah.ar.html" 
+                       class="btn" target="_blank">احجز الآن</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- زر التحريك لليمين -->
+        <button class="slide-btn right">&#10095;</button>
+
+    </div>
+</section>
+
+
+<section class="containerimg">
+
+    <h2>الخريطة التفاعلية</h2>
+
+    <div class="map-wrapper">
+
+        <!-- القائمة الجانبية -->
+        <div class="map-sidebar">
+
+            <!-- الواجهة البحرية -->
+            <a href="https://waditrip.sa/ar/tour/%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AC%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9/" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.595456" data-lng="39.106013" data-name="الواجهة البحرية" data-zoom="15">
+                    <img src="images/صورة كرت الكورنيش جدة.jpeg" alt="الواجهة البحرية">
+                    <span>الواجهة البحرية</span>
+                </div>
+            </a>
+
+            <!-- شاطئ السيف -->
+            <a href="https://www.bayut.sa/blog/اكتشف-السعودية/شاطئ_السيف/" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.176352" data-lng="39.173818" data-name="شاطئ السيف" data-zoom="15">
+                    <img src="images/صورة كرت كورنيش السيف جدة.jpeg" alt="شاطئ السيف">
+                    <span>شاطئ السيف</span>
+                </div>
+            </a>
+
+            <!-- شاطئ الرمال الفضية -->
+            <a href="https://www.alyaum.com/articles/6456507/الحياة/سياحة-وسفر/شواطئ-الرمال-الفضية-في-جدة" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.773844" data-lng="39.054248" data-name="شاطئ الرمال الفضية" data-zoom="15">
+                    <img src="images/صورة كورنيش الرمال الفضية جدة.jpeg" alt="شاطئ الرمال الفضية">
+                    <span>شاطئ الرمال الفضية</span>
+                </div>
+            </a>
+
+            <!-- كورنيش الحمراء -->
+            <a href="https://www.bayut.sa/blog/اكتشف-السعودية/كورنيش-حمراء/" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.518835" data-lng="39.152683" data-name="كورنيش الحمراء" data-zoom="15">
+                    <img src="images/صورة كرت كورنيش الحمراء.jfif" alt="كورنيش الحمراء">
+                    <span>كورنيش الحمراء</span>
+                </div>
+            </a>
+
+            <!-- شاطئ المرجان -->
+            <a href="https://www.urtrips.com/al-murjan-beach-jeddah/" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.722146" data-lng="39.080979" data-name="شاطئ المرجان" data-zoom="15">
+                    <img src="images/صورة كرت شاطئ المرجان جدة.jpeg" alt="شاطئ المرجان">
+                    <span>شاطئ المرجان</span>
+                </div>
+            </a>
+
+            <!-- جدة التاريخية -->
+            <a href="https://jeddahalbalad.sa/ar" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.487375" data-lng="39.186782" data-name="جدة التاريخية" data-zoom="15">
+                    <img src="images/صورة كرت البلد جدة.jpeg" alt="جدة التاريخية">
+                    <span>جدة التاريخية</span>
+                </div>
+            </a>
+
+            <!-- درة العروس -->
+            <a href="https://amam.sa/ar/durrat-al-arous/" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.943013" data-lng="38.955127" data-name="درة العروس" data-zoom="15">
+                    <img src="images/صورة كرت درة العروس.jpeg" alt="درة العروس">
+                    <span>درة العروس</span>
+                </div>
+            </a>
+
+            <!-- سيتي ووك -->
+            <a href="https://webook.com/ar/zones/city-walk-jeddah-season-2025" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.632888" data-lng="39.109655" data-name="سيتي ووك" data-zoom="15">
+                    <img src="images/صورة كرت السيتي ووك.jpeg" alt="سيتي ووك">
+                    <span>سيتي ووك</span>
+                </div>
+            </a>
+
+            <!-- جزيرة بياضه -->
+            <a href="https://richexperience.sa/ar/awopxZ?srsltid=AfmBOoo4tAfH6I7TUhgIEFNDnAPv6hFcB-B8JBTyITO-LGXue7qXl3lD" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.805076" data-lng="38.930591" data-name="جزيرة بياضه" data-zoom="15">
+                    <img src="images/صورة كرت جزيرة بياضة جدة.jpeg" alt="جزيرة بياضه">
+                    <span>جزيرة بياضه</span>
+                </div>
+            </a>
+
+            <!-- سباق الفورميلا 1 -->
+            <a href="https://saudiarabiangp.com/ar" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.621682" data-lng="39.115108" data-name="سباق الفورميلا 1" data-zoom="15">
+                    <img src="images/صورة كرت سباق الفورميلا جدة.jpeg" alt="سباق الفورميلا 1">
+                    <span>سباق الفورميلا 1</span>
+                </div>
+            </a>
+
+            <!-- اكواريوم -->
+            <a href="https://fakiehaquarium.com/ar" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.572467" data-lng="39.109569" data-name="اكواريوم" data-zoom="15">
+                    <img src="images/صورة كرت اكواريوم.jpeg" alt="اكواريوم">
+                    <span>اكواريوم</span>
+                </div>
+            </a>
+
+            <!-- سيان واتربارك -->
+            <a href="https://cyanwaterpark.com/ar/buy-tickets?gad_source=1&gad_campaignid=21787240000&gbraid=0AAAAApAmnq8uUHWcIWNMqd6TQ_qWv15MA&gclid=CjwKCAiA_orJBhBNEiwABkdmjB2gs3Mrc6Q5-EHdaaO2JNyKkmTxsmc6SAaoOxaQlQE0TJKYpBAmDxoCvuoQAvD_BwE" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.813033" data-lng="39.112234" data-name="سيان واتربارك" data-zoom="15">
+                    <img src="images/صورة كرت سيان واتربارك جدة.jpeg" alt="سيان واتربارك">
+                    <span>سيان واتربارك</span>
+                </div>
+            </a>
+
+            <!-- ملاهي الشلال الترفيهية -->
+            <a href="https://alshallal.com.sa/ar" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.569670" data-lng="39.111260" data-name="ملاهي الشلال الترفيهية" data-zoom="15">
+                    <img src="images/صورة كرت الشلال جدة.jpeg" alt="ملاهي الشلال الترفيهية">
+                    <span>ملاهي الشلال الترفيهية</span>
+                </div>
+            </a>
+
+            <!-- فندق ريتز-كارلتون جدة -->
+            <a href="https://www.booking.com/hotel/sa/the-ritz-carlton-jeddah.ar.html" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.524947" data-lng="39.151689" data-name="فندق ريتز-كارلتون جدة" data-zoom="15">
+                    <img src="images/صورة كرت فندق الريتز جدة.jpeg" alt="فندق ريتز-كارلتون جدة">
+                    <span>فندق ريتز-كارلتون جدة</span>
+                </div>
+            </a>
+
+            <!-- فندق بارك حياة جدة -->
+            <a href="https://www.booking.com/hotel/sa/park-hyatt-jeddah-marina-club-spa.ar.html" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.513722" data-lng="39.154637" data-name="فندق بارك حياة جدة" data-zoom="15">
+                    <img src="images/صورة كرت حياة بارك جدة.jpeg" alt="فندق بارك حياة جدة">
+                    <span>فندق بارك حياة جدة</span>
+                </div>
+            </a>
+
+            <!-- فندق روزوود جدة -->
+            <a href="https://www.booking.com/hotel/sa/rosewood-corniche.ar.html" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.576672" data-lng="39.110056" data-name="فندق روزوود جدة" data-zoom="15">
+                    <img src="images/صورة كرت فندق رودوز.jpeg" alt="فندق روزوود جدة">
+                    <span>فندق روزوود جدة</span>
+                </div>
+            </a>
+
+            <!-- فندق والدرف أستوريا جدة -->
+            <a href="https://www.booking.com/hotel/sa/qasr-al-sharq.ar.html" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.603731" data-lng="39.108807" data-name="فندق والدرف أستوريا جدة" data-zoom="15">
+                    <img src="images/صورة كرت فندق الدوف جدة.jpeg" alt="فندق والدرف أستوريا جدة">
+                    <span>فندق والدرف أستوريا جدة</span>
+                </div>
+            </a>
+
+            <!-- فندق جدة إديشن -->
+            <a href="https://www.booking.com/hotel/sa/the-jeddah-edition-sm.ar.html" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.658989" data-lng="39.101545" data-name="فندق جدة إديشن" data-zoom="15">
+                    <img src="images/صورة فندق جدة اديشن.jpeg" alt="فندق جدة إديشن">
+                    <span>فندق جدة إديشن</span>
+                </div>
+            </a>
+
+            <!-- فندق موڤنبيك سيتي ستار جدة -->
+            <a href="https://www.booking.com/hotel/sa/movenpick-city-star-jeddah.ar.html" class="card-link" target="_blank">
+                <div class="map-card" data-lat="21.605891" data-lng="39.157938" data-name="فندق موڤنبيك سيتي ستار جدة" data-zoom="15">
+                    <img src="images/صورة كرت فندق الموفنبيك جدة.jpeg" alt="فندق موڤنبيك سيتي ستار جدة">
+                    <span>فندق موڤنبيك سيتي ستار جدة</span>
+                </div>
+            </a>
+
+        </div>
+
+        <!-- صندوق الخريطة -->
+        <div id="map" data-first-zoom="9"></div>
+
+    </div>
+
+    <!-- مكتبة Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <!-- ملف JS واحد لكل الصفحات -->
+    <script src="js/map.js"></script>
+
+</section>
+
+
+
+
+<footer>
+    <p>&copy; 2025 رحّول - جميع الحقوق محفوظة</p>
+    <div>
+        <a href="#">فيسبوك</a> | 
+        <a href="#">تويتر</a> | 
+        <a href="#">إنستجرام</a>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

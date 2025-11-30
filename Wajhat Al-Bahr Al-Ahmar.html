@@ -1,0 +1,278 @@
+<!DOCTYPE html> <!-- تعريف نوع المستند كـ HTML5 -->
+<html lang="ar" dir="rtl"> <!-- بداية صفحة HTML، لغة المحتوى عربية واتجاهها من اليمين لليسار -->
+<head> <!-- بداية قسم الرأس الذي يحتوي على إعدادات عامة للصفحة -->
+    <meta charset="UTF-8"> <!-- تعيين ترميز النص إلى UTF-8 لدعم الأحرف العربية -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- جعل الصفحة متجاوبة مع جميع أحجام الشاشات -->
+    <title> واجهة البحر الأحمر </title> <!-- عنوان الصفحة الذي يظهر في تبويب المتصفح -->
+    <link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيقات الخارجي style.css بالصفحة -->
+</head> <!-- نهاية قسم الرأس -->
+<body> <!-- بداية جسم الصفحة الذي يحتوي على كل ما يظهر للمستخدم -->
+
+<!-- Navbar -->
+<nav class="navbar"> <!-- شريط التنقل العلوي الرئيسي للموقع -->
+    <div class="navbar-left"> <!-- جزء من شريط التنقل مخصص لجانب الشعار -->
+       <a href="index.html" class="brand"> <!-- رابط الشعار ينقل المستخدم للصفحة الرئيسية -->
+    <img src="images/logo.png" alt="شعار موقع رحول" style="height: 60px; margin-left: 5px; vertical-align: middle;"> <!-- صورة شعار الموقع مع تنسيق ارتفاع ومارجن بسيط -->
+    </a> <!-- نهاية رابط الشعار -->
+    
+</div> <!-- نهاية حاوية الجزء الأيسر (أو بداية) من شريط التنقل -->
+
+     <ul class="nav-links"> <!-- قائمة الروابط الأساسية في شريط التنقل -->
+        <li class="dropdown-dest"> <!-- عنصر قائمة يحتوي على قائمة منسدلة للوجهات -->
+    <a href="#" id="destBtn">الوجهات</a> <!-- رابط/زر لفتح القائمة المنسدلة للوجهات -->
+    <ul class="dropdown-menu" id="destMenu"> <!-- قائمة منسدلة تحتوي على روابط لصفحات المدن -->
+        <li><a href="riyadh.html">الرياض</a></li> <!-- رابط صفحة الرياض -->
+        <li><a href="jeddah.html">جدة</a></li> <!-- رابط صفحة جدة -->
+        <li><a href="alula.html">العلا</a></li> <!-- رابط صفحة العلا -->
+        <li><a href="diriyah.html">الدرعية</a></li> <!-- رابط صفحة الدرعية -->
+        <li><a href="abha.html">أبها</a> <a href="View all.html">عرض الكل </a></li> <!-- رابط صفحة أبها ورابط إضافي لعرض جميع الوجهات -->
+    </li> <!-- إغلاق عنصر القائمة (زائد قليلاً لكنه لا يسبب مشكلة في العرض) -->
+    </ul> <!-- نهاية القائمة المنسدلة للوجهات -->
+        <li><a href="Trip planner.html">مخطط الرحلات</a></li> <!-- رابط صفحة مخطط الرحلات -->
+        <li><a href="Interactive map.html">الخريطة التفاعلية</a></li> <!-- رابط صفحة الخريطة التفاعلية العامة للمملكة -->
+        <li ><a href="religious.html">السياحة الدينية</a> <!-- رابط صفحة السياحة الدينية -->
+        <li><a href="#">المراجعات</a></li> <!-- رابط صفحة المراجعات (حالياً بدون صفحة مخصصة) -->
+    </ul> <!-- نهاية قائمة روابط شريط التنقل -->
+
+    <!-- زر اللغة وتسجيل الدخول -->
+    <div class="nav-actions"> <!-- حاوية أزرار الحركة في الشريط: مفضلة، لغة، تسجيل دخول -->
+    <button class="circle-btn" onclick="location.href='favorites.html'"><!-- زر دائري يأخذ المستخدم لصفحة المفضلة -->
+        <svg class="fav-icon" viewBox="0 0 24 24" fill="none"> <!-- أيقونة SVG لقلب المفضلة -->
+        <path 
+            d="M12 20.3c-.3-.2-5.9-3.9-8.4-7.4C1.2 9.1 2 5 5.2 3.4c1.7-.9 4-.5 5.5 1.3.3.4.6.7.8 1 .2-.3.5-.6.8-1 1.5-1.9 3.8-2.3 5.5-1.3C22 5 22.8 9.1 20.4 12.9c-2.4 3.5-8.1 7.2-8.4 7.4z"
+            stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/> <!-- مسار رسم شكل القلب بخط أبيض بدون تعبئة -->
+        </svg> <!-- نهاية عنصر SVG لأيقونة المفضلة -->
+    </button> <!-- نهاية زر المفضلة -->
+        <div class="dropdown"> <!-- حاوية للقائمة المنسدلة الخاصة باختيار اللغة -->
+            <button class="dropbtn" id="langBtn">🌐 اللغة</button> <!-- زر فتح قائمة اللغات -->
+            <div class="dropdown-content" id="langMenu"> <!-- القائمة المنسدلة للغات المتاحة -->
+                <a href="#"> العربية</a> <!-- اختيار اللغة العربية -->
+                <a href="#"> English</a> <!-- اختيار اللغة الإنجليزية -->
+                <a href="#"> Türkçe</a> <!-- اختيار اللغة التركية -->
+            </div> <!-- نهاية محتوى القائمة المنسدلة -->
+        </div> <!-- نهاية حاوية القائمة المنسدلة للغة -->
+        <button class="login-btn">تسجيل الدخول</button> <!-- زر لنقل المستخدم لصفحة تسجيل الدخول -->
+    </div> <!-- نهاية حاوية أزرار الحركة -->
+</nav> <!-- نهاية شريط التنقل -->
+
+<!-- Carousel -->
+<div class="carousel"> <!-- حاوية السلايدر/الكاروسل الرئيسي للصفحة -->
+    <img src="images/مشروع البحر الاحمر.jpg" class="active" alt="واجهة البحر الأحمر " style="height: 750px; object-fit: cover;"> <!-- صورة الكاروسل الرئيسية بارتفاع 600 بكسل وتغطية كاملة للحاوية -->
+    <div class="carousel-text"><h2 class="titleright title">واجهة البحر الأحمر  </h2><p>  واجهة البحر الأحمر وجهة سياحية حديثة تمتد على جزر طبيعية ومياه فيروزية، وتقدم تجارب بحرية فاخرة وسط طبيعة بكر   </p> </div> <!-- نص العنوان والوصف فوق الصورة (محاذى لليمين عبر كلاس titleright) -->
+
+</div> <!-- نهاية قسم الكاروسل -->
+
+<section class="container"> <!-- قسم عام بمساحة محددة للعنوان والنص التعريفي عن الوجهة -->
+  <h1 class="titleright">عن وجهة البحر الأحمر</h1> <!-- عنوان رئيسي فرعي لقسم "عن الوجهة" -->
+  <p class="titleright read-more-text"> <!-- فقرة تحتوي على نص قابل للتمديد (اقرأ المزيد) مع تنسيق خاص -->
+    الرياض هي عاصمة المملكة العربية السعودية وأكبر مدنها. تقع في وسط شبه الجزيرة العربية وتتميز بمزيج من الحداثة <!-- نص تمهيدي (يبدو بحاجة لتعديله لاحقاً ليكون عن البحر الأحمر وليس الرياض) -->
+    <br>       والتاريخ. المدينة مركز اقتصادي وتعليمي وثقافي، وتضم أبراجاً حديثة مثل برج المملكة وبرج الفيصلية، إضافة إلى مواقع <!-- سطر جديد داخل الفقرة مع تكملة الوصف -->
+    <span class="dots">...</span> <!-- نقاط ثلاثة تظهر قبل الجزء المخفي من النص -->
+    <span class="more"> <!-- جزء مخفي من الفقرة يظهر عند الضغط على "اقرأ المزيد" -->
+      <br> 
+      تاريخية مثل الدرعية. المناخ صحراوي حار صيفاً ومعتدل شتاءً، والشوارع واسعة مع مشاريع نقل حديثة مثل مترو الرياض. <!-- النص الإضافي الذي يظهر بعد الضغط -->
+    </span> <!-- نهاية الجزء المخفي من النص -->
+  </p> <!-- نهاية الفقرة القابلة للتمديد -->
+  <button class="read-more-btn titleright" onclick="toggleText(this)">اقرأ المزيد</button> <!-- زر ينادي دالة جافاسكربت toggleText لعرض/إخفاء باقي النص -->
+</section> <!-- نهاية قسم التعريف عن الوجهة -->
+
+
+<!-- الانشطة السياحية-->
+<section class="container"> <!-- قسم جديد للأنشطة السياحية داخل نفس عرض الحاوية -->
+    <h2 class="titleright">الانشطة السياحية </h2>      <!-- عنوان قسم الأنشطة السياحية -->
+ <div class="slider-wrapper"> <!-- حاوية للسلايدر الذي يحتوي على كروت الأنشطة -->
+
+        <button class="slide-btn left">&#10094;</button> <!-- زر تنقل للسلايدر إلى اليسار (السهم) -->
+
+        <div class="cards-track"> <!-- مسار الكروت الذي يتحرك يمين/يسار في السلايدر -->
+
+        <div class="card" data-id="نسما" data-link="https://www.opentable.com/r/nesma-restaurant-red-sea"> <!-- كرت نشاط/مطعم نسما مع بيانات مخصصة -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة قلب لإضافة النشاط للمفضلة باستعمال دالة جافاسكربت -->
+            <img src="images/نسما.webp" alt="نسما"> <!-- صورة المطعم نسما -->
+            <div class="card-body"> <!-- جسم الكرت الذي يحتوي على النصوص -->
+                <div class="card-title">نسما</div> <!-- اسم المطعم/النشاط -->
+                <div class="card-text">يقدم مطعم نسما أطباق من مطبخ الشرق الأوسط المعدة من المكونات المحلية</div> <!-- وصف مختصر للنشاط -->
+                <a href="https://www.opentable.com/r/nesma-restaurant-red-sea" target="_blank" class="btn">اعرف المزيد</a> <!-- رابط خارجي لمعرفة تفاصيل أكثر في تبويب جديد -->
+            </div> <!-- نهاية جسم الكرت -->
+        </div> <!-- نهاية كرت نسما -->
+
+        
+        <div class="card" data-id="Bariya" data-link="https://www.sixsenses.com/en/hotels-resorts/middle-east-africa/saudi-arabia/southern-dunes-the-red-sea/dining/bariya/"> <!-- كرت مطعم Bariya -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة مفضلة -->
+            <img src="images/Bariya.webp" alt="Bariya"> <!-- صورة المطعم -->
+            <div class="card-body"> <!-- جسم الكرت -->
+                <div class="card-title">Bariya</div> <!-- اسم المطعم -->
+                <div class="card-text">يقدم باريا مجموعة من الأطباق الباردة والأطباق الساخنة حسب الطلب لوجبة الإفطار </div> <!-- وصف للمكان -->
+                <a href="https://www.sixsenses.com/en/hotels-resorts/middle-east-africa/saudi-arabia/southern-dunes-the-red-sea/dining/bariya/" target="_blank" class="btn">اعرف المزيد</a> <!-- رابط خارجي للتفاصيل -->
+            </div> <!-- نهاية جسم الكرت -->
+        </div> <!-- نهاية كرت Bariya -->
+
+        <div class="card" data-id="مركاز" data-link="https://www.sixsenses.com/en/hotels-resorts/middle-east-africa/saudi-arabia/southern-dunes-the-red-sea/dining/merkaz/"> <!-- كرت مطعم مركاز -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة مفضلة -->
+            <img src="images/مركاز.jpg" alt="مركاز"> <!-- صورة المطعم -->
+            <div class="card-body"> <!-- جسم الكرت -->
+                <div class="card-title">مركاز</div> <!-- اسم المطعم -->
+                <div class="card-text">يقع في قلب واحتنا، استمتع بأجواء داخلية وخارجية لتناول الوجبات الخفيفة العربية خلال النهار </div> <!-- وصف للمكان -->
+                <a href="https://www.sixsenses.com/en/hotels-resorts/middle-east-africa/saudi-arabia/southern-dunes-the-red-sea/dining/merkaz/" target="_blank" class="btn">اعرف المزيد</a> <!-- رابط خارجي -->
+            </div> <!-- نهاية جسم الكرت -->
+        </div> <!-- نهاية كرت مركاز -->
+
+         <div class="card" data-id="Gelato Pod" data-link="https://www.sixsenses.com/en/hotels-resorts/middle-east-africa/saudi-arabia/southern-dunes-the-red-sea/dining/gelato-pod/"> <!-- كرت Gelato Pod -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة مفضلة -->
+            <img src="images/Gelato Pod.jpg" alt="Gelato Pod"> <!-- صورة المكان -->
+            <div class="card-body"> <!-- جسم الكرت -->
+                <div class="card-title">Gelato Pod</div> <!-- اسم المكان -->
+                <div class="card-text">استمتع بزيارة الواحة لتذوق الآيس كريم والجيلاتو المصنوعين في المنزل بالإضافة إلى مجموعة متنوعة من المعجنات</div> <!-- وصف للنشاط -->
+                <a href="https://www.sixsenses.com/en/hotels-resorts/middle-east-africa/saudi-arabia/southern-dunes-the-red-sea/dining/gelato-pod/" target="_blank" class="btn">اعرف المزيد</a> <!-- رابط خارجي -->
+            </div> <!-- نهاية جسم الكرت -->
+        </div> <!-- نهاية كرت Gelato Pod -->
+
+         <div class="card" data-id="Gishiki 45" data-link="https://www.opentable.com/r/gishiki-45-red-sea"> <!-- كرت مطعم Gishiki 45 -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة مفضلة -->
+            <img src="images/Gishiki 45.webp" alt="Gishiki 45"> <!-- صورة المطعم -->
+            <div class="card-body"> <!-- جسم الكرت -->
+                <div class="card-title">Gishiki 45</div> <!-- اسم المطعم -->
+                <div class="card-text">استمتع بتجربة الطعام الياباني العصري، حيث يُحيى فن العرض في الطهي المباشر وفي مراسم الشاي التقليدية</div> <!-- وصف للنشاط -->
+                <a href="https://www.opentable.com/r/gishiki-45-red-sea" target="_blank" class="btn">اعرف المزيد</a> <!-- رابط خارجي -->
+            </div> <!-- نهاية جسم الكرت -->
+        </div> <!-- نهاية كرت Gishiki 45 -->
+
+        <div class="card" data-id="تيلينا" data-link="https://www.opentable.com/r/gishiki-45-red-sea"> <!-- كرت مطعم تيلينا (الرابط يحتاج تحديث لاحقاً لوحده) -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة مفضلة -->
+            <img src="images/تيلينا.webp" alt="تيلينا"> <!-- صورة المطعم -->
+            <div class="card-body"> <!-- جسم الكرت -->
+                <div class="card-title">تيلينا</div> <!-- اسم المطعم -->
+                <div class="card-text"> يجمع تيلينا بين مناظر البحر الساحرة ومجموعة مختارة بعناية من قوائم التذوق التي تعرض أفضل المكونات المحلية والدولية</div> <!-- وصف للمطعم -->
+                <a href="https://www.opentable.com/r/gishiki-45-red-sea" target="_blank" class="btn">اعرف المزيد</a> <!-- رابط خارجي (نفس رابط Gishiki 45 حالياً) -->
+            </div> <!-- نهاية جسم الكرت -->
+        </div> <!-- نهاية كرت تيلينا -->
+
+     </div> <!-- نهاية مسار الكروت داخل السلايدر -->
+
+        <button class="slide-btn right">&#10095;</button> <!-- زر تحريك السلايدر إلى اليمين -->
+    </div> <!-- نهاية حاوية السلايدر -->
+</section> <!-- نهاية قسم الأنشطة السياحية -->
+
+<!-- الخريطة التفاعلية -->
+<section class="containerimg"> <!-- قسم جديد للخريطة التفاعلية مع تنسيق مختلف (ربما عرض كامل) -->
+    <h2 >الخريطة التفاعلية</h2> <!-- عنوان قسم الخريطة التفاعلية -->
+
+    <div class="map-wrapper"> <!-- حاوية تجمع بين القائمة الجانبية والخريطة -->
+
+        <!-- القائمة الجانبية -->
+        <div class="map-sidebar"> <!-- عمود جانبي يعرض كروت لكل موقع على الخريطة -->
+
+            <!-- نسما -->
+            <a href="https://www.opentable.com/r/nesma-restaurant-red-sea" target="_blank" class="card-link"> <!-- رابط خارجي لصفحة نسما -->
+                <div class="map-card" data-lat="25.54768657756827" data-lng="36.74521772698491" data-name="نسما" data-type="restaurant"> <!-- كرت خريطة يمثل موقع نسما مع إحداثياته -->
+                    <img src="images/نسما.webp" alt="نسما"> <!-- صورة نسما -->
+                    <span>نسما</span> <!-- اسم نسما -->
+                </div>
+            </a>
+
+            <!-- Bariya -->
+            <a href="https://www.sixsenses.com/en/hotels-resorts/middle-east-africa/saudi-arabia/southern-dunes-the-red-sea/dining/bariya/" target="_blank" class="card-link"> <!-- رابط خارجي لـ Bariya -->
+                <div class="map-card" data-lat="25.477798414614426" data-lng="37.22698284716908" data-name="Bariya"> <!-- كرت خريطة لـ Bariya -->
+                    <img src="images/Bariya.webp" alt="Bariya"> <!-- صورة Bariya -->
+                    <span>Bariya</span> <!-- الاسم يظهر للمستخدم -->
+                </div>
+            </a>
+
+            <!-- مركاز -->
+            <a href="https://www.sixsenses.com/en/hotels-resorts/middle-east-africa/saudi-arabia/southern-dunes-the-red-sea/dining/merkaz/" target="_blank" class="card-link"> <!-- رابط خارجي لمركاز -->
+                <div class="map-card" data-lat="25.40440304038676" data-lng="37.2388710533824" data-name="مركاز"> <!-- كرت خريطة لمركاز -->
+                    <img src="images/مركاز.jpg" alt="مركاز"> <!-- صورة مركاز -->
+                    <span>مركاز</span> <!-- اسم مركاز -->
+                </div>
+            </a>
+
+            <!-- Gelato Pod -->
+            <a href="https://www.sixsenses.com/en/hotels-resorts/middle-east-africa/saudi-arabia/southern-dunes-the-red-sea/dining/gelato-pod/" target="_blank" class="card-link"> <!-- رابط خارجي لـ Gelato Pod -->
+                <div class="map-card" data-lat="25.404609928657393" data-lng="37.238957901658786" data-name="Gelato Pod"> <!-- كرت خريطة لـ Gelato Pod -->
+                    <img src="images/Gelato Pod.jpg" alt="Gelato Pod"> <!-- صورة Gelato Pod -->
+                    <span>Gelato Pod</span> <!-- اسم المكان -->
+                </div>
+            </a>
+
+            <!-- Gishiki 45 -->
+            <a href="https://www.opentable.com/r/gishiki-45-red-sea" target="_blank" class="card-link"> <!-- رابط خارجي لـ Gishiki 45 -->
+                <div class="map-card" data-lat="25.547640457079087" data-lng="36.7452781479818" data-name="Gishiki 45"> <!-- كرت خريطة لـ Gishiki 45 -->
+                    <img src="images/Gishiki 45.webp" alt="Gishiki 45"> <!-- صورة Gishiki 45 -->
+                    <span>Gishiki 45</span> <!-- اسم المكان -->
+                </div>
+            </a>
+
+            <!-- تيلينا -->
+            <a href="https://www.opentable.com/r/gishiki-45-red-sea" target="_blank" class="card-link"> <!-- رابط خارجي (حالياً نفس رابط Gishiki 45) -->
+                <div class="map-card" data-lat="25.548076351935084" data-lng="36.74540968697739" data-name="تيلينا"> <!-- كرت خريطة لـ تيلينا -->
+                    <img src="images/تيلينا.webp" alt="تيلينا"> <!-- صورة تيلينا -->
+                    <span>تيلينا</span> <!-- اسم تيلينا -->
+                </div>
+            </a>
+
+            <!-- الباقي بدون تغيير -->
+
+            <div class="map-card" data-lat="25.49633951916702" data-lng="36.96867968450864" data-name="إديشن"> <!-- كرت خريطة لفندق/منتجع إديشن -->
+                <img src="images/اديشن البحر الأحمر.jpg" alt="إديشن"> <!-- صورة إديشن -->
+                <span>إديشن</span> <!-- اسم إديشن -->
+            </div>
+
+            <div class="map-card" data-lat="25.366386375904092" data-lng="36.91298953512518" data-name="شيبارة"> <!-- كرت خريطة لشيبارة -->
+                <img src="images/شيبارة.jpg" alt="شيبارة"> <!-- صورة شيبارة -->
+                <span>شيبارة</span> <!-- اسم شيبارة -->
+            </div>
+
+            <div class="map-card" data-lat="25.74233601830417" data-lng="37.30449200044679" data-name="ديزرت روك"> <!-- كرت خريطة لـ ديزرت روك -->
+                <img src="images/ديزرت روك.jpg" alt="ديزرت روك"> <!-- صورة ديزرت روك -->
+                <span>ديزرت روك</span> <!-- اسم ديزرت روك -->
+            </div>
+
+            <div class="map-card" data-lat="25.528335364555783" data-lng="36.77409483854818" data-name="نجومه"> <!-- كرت خريطة لـ نجومه (ريتز كارلتون ريزيرف) -->
+                <img src="images/نجومه، ريتز - كارلتون ريزيرف.jpg" alt="نجومه"> <!-- صورة نجومه -->
+                <span>نجومه</span> <!-- اسم نجومه -->
+            </div>
+
+            <div class="map-card" data-lat="25.54765102928982" data-lng="36.74607007981911" data-name="سانت ريجيس"> <!-- كرت خريطة لمنتجع سانت ريجيس -->
+                <img src="images/منتجع سانت ريجس البحر الأحمر.jpg" alt="سانت ريجيس"> <!-- صورة سانت ريجيس -->
+                <span>سانت ريجيس</span> <!-- اسم سانت ريجيس -->
+            </div>
+
+            <div class="map-card" data-lat="25.388546119835695" data-lng="37.34935758341432" data-name="Six Senses"> <!-- كرت خريطة لـ Six Senses -->
+                <img src="images/Six Senses.jpg" alt="Six Senses"> <!-- صورة Six Senses -->
+                <span>Six Senses</span> <!-- اسم Six Senses -->
+            </div>
+
+            <div class="map-card" data-lat="25.514627649434804" data-lng="37.00295764267925" data-name="منتجع انتركونتيننتال البحر الأحمر"> <!-- كرت خريطة لمنتجع انتركونتيننتال -->
+                <img src="images/انتركونتيننتال البحر الأحمر.jpg" alt="منتجع انتركونتيننتال البحر الأحمر"> <!-- صورة المنتجع -->
+                <span>منتجع انتركونتيننتال البحر الأحمر</span> <!-- اسم المنتجع -->
+            </div>
+
+        </div> <!-- نهاية القائمة الجانبية للأماكن على الخريطة -->
+
+        <!-- صندوق الخريطة -->
+        <div id="map" data-first-zoom="10"></div> <!-- عنصر الخريطة الفعلي، يتم تهيئته بواسطة جافاسكربت في map.js، مع مستوى تكبير أولي 10 -->
+
+    </div> <!-- نهاية حاوية الخريطة مع القائمة الجانبية -->
+
+    <!-- مكتبة Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" /> <!-- استيراد ملف CSS لمكتبة Leaflet الخاصة بالخرائط -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script> <!-- استيراد ملف جافاسكربت لمكتبة Leaflet -->
+
+    <!-- ملف JS واحد لكل الصفحات -->
+    <script src="js/map.js"></script> <!-- استيراد ملف map.js الذي يحتوي على منطق تهيئة الخريطة وتحديثها حسب الكروت -->
+
+</section> <!-- نهاية قسم الخريطة التفاعلية -->
+
+
+<footer> <!-- بداية تذييل الصفحة -->
+    <p>&copy; 2025 رحّول - جميع الحقوق محفوظة</p> <!-- نص حقوق النشر والملكية -->
+    <div> <!-- حاوية روابط مواقع التواصل الاجتماعي -->
+        <a href="#">فيسبوك</a> |  <!-- رابط (غير مفعّل حالياً) لصفحة فيسبوك -->
+        <a href="#">تويتر</a> |  <!-- رابط (غير مفعّل حالياً) لصفحة تويتر -->
+        <a href="#">إنستجرام</a> <!-- رابط (غير مفعّل حالياً) لصفحة إنستجرام -->
+    </div> <!-- نهاية حاوية روابط التواصل -->
+</footer> <!-- نهاية تذييل الصفحة -->
+
+<script src="script.js"></script> <!-- ربط ملف جافاسكربت العام للموقع للتحكم في السلايدر، القوائم، زر اقرأ المزيد، المفضلة، إلخ -->
+</body> <!-- نهاية جسم الصفحة -->
+</html> <!-- نهاية مستند HTML بالكامل -->

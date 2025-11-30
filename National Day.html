@@ -1,0 +1,139 @@
+<!DOCTYPE html> <!-- تعريف نوع مستند HTML -->
+<html lang="ar" dir="rtl"> <!-- تحديد أن اللغة عربية واتجاه الصفحة من اليمين لليسار -->
+<head>
+    <meta charset="UTF-8"> <!-- ترميز الحروف ليظهر النص العربي بشكل صحيح -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- لجعل الصفحة متجاوبة مع الجوال -->
+    <title> اليوم الوطني </title> <!-- عنوان الصفحة في المتصفح -->
+    <link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيق CSS -->
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar"> <!-- بداية شريط التنقل العلوي -->
+    <div class="navbar-left"> <!-- جزء اليسار من النافبار -->
+       <a href="index.html" class="brand"> <!-- رابط يعود للصفحة الرئيسية -->
+    <img src="images/logo.png" alt="شعار موقع رحول" style="height: 60px; margin-left: 5px; vertical-align: middle;"> <!-- شعار الموقع -->
+    </a>
+    
+</div>
+
+     <ul class="nav-links"> <!-- قائمة روابط النافبار -->
+        <li class="dropdown-dest"> <!-- عنصر يحتوي قائمة منسدلة -->
+    <a href="#" id="destBtn">الوجهات</a> <!-- زر الوجهات -->
+    <ul class="dropdown-menu" id="destMenu"> <!-- قائمة الوجهات المنسدلة -->
+        <li><a href="riyadh.html">الرياض</a></li> <!-- رابط إلى الرياض -->
+        <li><a href="jeddah.html">جدة</a></li> <!-- رابط إلى جدة -->
+        <li><a href="alula.html">العلا</a></li> <!-- رابط إلى العلا -->
+        <li><a href="diriyah.html">الدرعية</a></li> <!-- رابط إلى الدرعية -->
+        <li><a href="abha.html">أبها</a> <a href="View all.html">عرض الكل </a></li> <!-- رابط أبها + عرض الكل -->
+    </li>
+    </ul>
+        <li><a href="Trip planner.html">مخطط الرحلات</a></li> <!-- رابط مخطط الرحلات -->
+        <li><a href="Interactive map.html">الخريطة التفاعلية</a></li> <!-- رابط الخريطة التفاعلية -->
+        <li ><a href="religious.html">السياحة الدينية</a> <!-- رابط السياحة الدينية -->
+        <li><a href="#">المراجعات</a></li> <!-- رابط المراجعات -->
+    </ul>
+
+    <!-- زر اللغة وتسجيل الدخول -->
+    <div class="nav-actions"> <!-- قسم يحتوي الأزرار الجانبية -->
+    <button class="circle-btn" onclick="location.href='favorites.html'"><svg class="fav-icon" viewBox="0 0 24 24" fill="none"> <!-- زر المفضلة -->
+        <path 
+            d="M12 20.3c-.3-.2-5.9-3.9-8.4-7.4C1.2 9.1 2 5 5.2 3.4c1.7-.9 4-.5 5.5 1.3.3.4.6.7.8 1 .2-.3.5-.6.8-1 1.5-1.9 3.8-2.3 5.5-1.3C22 5 22.8 9.1 20.4 12.9c-2.4 3.5-8.1 7.2-8.4 7.4z"
+            stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+        <div class="dropdown"> <!-- قائمة اختيار اللغة -->
+            <button class="dropbtn" id="langBtn">🌐 اللغة</button> <!-- زر اللغة -->
+            <div class="dropdown-content" id="langMenu"> <!-- قائمة اللغات -->
+                <a href="#"> العربية</a>
+                <a href="#"> English</a>
+                <a href="#"> Türkçe</a>
+            </div>
+        </div>
+        <button class="login-btn">تسجيل الدخول</button> <!-- زر تسجيل الدخول -->
+    </div>
+</nav>
+
+<!-- Carousel -->
+<div class="carousel"> <!-- قسم السلايدر العلوي -->
+    <img src="images/كرت اليوم الوطني.jpeg" class="active" alt="عسير " style="height: 750px; object-fit: cover;"> <!-- صورة السلايدر -->
+    <div class="carousel-text"><h2 class="title" style="font-size:60px; font-weight:bold;"> اليوم الوطني </h2> <!-- عنوان السلايدر -->
+        <p>يحتفل به السعوديون بتاريخ  23 سبتمبر لإحياء ذكرى  توحيد المملكة العربية السعودية. </p> <!-- نص السلايدر -->
+    </div>
+</div>
+
+<section class="containerimg flex-containerimg1"> <!-- قسم نص + صورة (تنسيق خاص) -->
+<div class="text-content"> <!-- محتوى نصي -->
+ <h1 class="titleright" > لمحة عن اليوم الوطني السعودي   </h1> <!-- عنوان -->
+    <p class="titleright">
+        اليوم الوطني السعودي هو مناسبة سنوية تُقام في <strong>23 سبتمبر</strong> من كل عام،
+        ويحتفل فيها السعوديون بذكرى توحيد المملكة العربية السعودية على يد 
+        <strong>الملك عبدالعزيز آل سعود</strong> عام 1932.
+    </p> <!-- فقرة تعريفية -->
+    <p class="titleright">
+        يُعد هذا اليوم رمزاً للفخر بالوطن وبداية عصر جديد من الاستقرار والازدهار.
+    </p>
+</section>
+
+<section class="containerimg flex-containerimg1"> <!-- قسم يحتوي صورة يمين + نص يسار -->
+    <img src="images/الألعاب النارية.jpeg" alt="الألعاب النارية" class="side-image"> <!-- صورة جانبية -->
+    <div class="text-content"> <!-- نص حول الاحتفالات -->
+      <h2 class="titleright">كيف يستمتع الجميع باليوم الوطني؟</h2>
+    <p class="titleright">
+        سواء كنت مقيماً أو زائراً، يمكنك الاستمتاع بالاحتفال من خلال حضور الفعاليات العامة، 
+        تصوير العروض، تجربة المأكولات المحلية، استكشاف المواقع التاريخية،
+        أو حتى الاحتفال في المنزل  عبر التزيين والأنشطة العائلية.
+          اليوم الوطني مناسبة تجمع الجميع بروح الفرح والفخر.
+    </p>
+    </div>
+</section>
+
+<section class="containerimg flex-containerimg2"> <!-- قسم آخر لصورة + نص -->
+    <img src="images/طائرات اليوم الوطني.jpeg" alt="الألعاب النارية" class="side-image"> <!-- صورة عرض جوي -->
+    <div class="text-content">
+        <h2 class="titleright">الفعاليات والمظاهر الاحتفالية</h2> <!-- عنوان -->
+        <p class="titleright">
+            تشهد جميع مناطق المملكة فعاليات متنوعة تشمل الألعاب النارية، العروض الفنية، 
+            الفعاليات العائلية، العروض الجوية، والأسواق التراثية،
+            إضافة إلى العروض الخاصة من المتاجر والمطاعم. هذه الأجواء تجعل اليوم الوطني تجربة ممتعة لجميع الفئات من سكان وزوار.
+        </p>
+    </div>
+</section>
+
+<section class="containerimg flex-containerimg1"> <!-- قسم الإجازة -->
+        <div class="text-content">
+<h1 class="titleright">إجازة اليوم الوطني السعودي</h1>
+    <p class="titleright">إجازة اليوم الوطني في السعودية تختلف من سنة لأخرى حسب القرارات الرسمية. غالبًا ما تكون:</p>
+    <ul class="titleright">
+        <li>يوم 23 سبتمبر عطلة رسمية ليوم واحد.</li>
+        <li>إذا وقع اليوم الوطني في عطلة نهاية الأسبوع، قد تُضاف أيام أخرى للمدارس أو الجهات الحكومية.</li>
+    </ul>
+       <p class="titleright">للتأكد دائمًا من مدة الإجازة، يُفضل متابعة الإعلانات الرسمية السنوية.</p> 
+    </div>
+</section>
+
+<section class="containerimg flex-containerimg1"> <!-- نصائح للزوار -->
+    <div class="text-content">
+        <h2 class="titleright" >نصائح للزوار للاستمتاع بأفضل تجربة في اليوم الوطني السعودي</h2>
+      <ul class="titleright">
+        <li>التخطيط المسبق للزيارة وبرمجة الفعاليات التي ترغب بحضورها</li>
+        <li>حجز الفعاليات والتذاكر مبكراً لتفادي الازدحام</li>
+        <li>ارتداء ملابس مريحة تناسب التنقل والمشي أثناء الاحتفالات</li>
+        <li>ارتداء اللون الأخضر ورفع العلم السعودي لإظهار روح الاحتفال</li>
+        <li>تجربة المطاعم والمأكولات المحلية للتعرف على الثقافة الغذائية السعودية</li>
+        <li>استكشاف الاحتفالات في أكثر من مدينة للاستمتاع بتنوع التجارب، مثل: الرياض، جدة، المنطقة الشرقية، والمناطق الجنوبية</li>
+    </ul>
+    </div>
+</section>
+
+<footer> <!-- تذييل الصفحة -->
+    <p>&copy; 2025 رحّول - جميع الحقوق محفوظة</p> <!-- نص الحقوق -->
+    <div>
+        <a href="#">فيسبوك</a> | 
+        <a href="#">تويتر</a> | 
+        <a href="#">إنستجرام</a>
+    </div>
+</footer>
+
+<script src="script.js"></script> <!-- ربط ملف JavaScript -->
+</body>
+</html>

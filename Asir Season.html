@@ -1,0 +1,189 @@
+<!DOCTYPE html> <!-- تعريف نوع المستند HTML5 -->
+<html lang="ar" dir="rtl"> <!-- بداية الصفحة، اللغة عربية واتجاه من اليمين لليسار -->
+<head> <!-- رأس الصفحة: يحتوي إعدادات وأكواد meta والروابط -->
+    <meta charset="UTF-8"> <!-- تحديد ترميز النص UTF-8 للغة العربية -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- جعل الصفحة متوافقة مع الجوال -->
+    <title>موسم عسير</title> <!-- عنوان الصفحة المعروض في المتصفح -->
+    <link rel="stylesheet" href="style.css"> <!-- ربط ملف CSS الخارجي -->
+</head>
+<body> <!-- بداية جسم الصفحة -->
+
+<!-- Navbar -->
+<nav class="navbar"> <!-- شريط التنقّل العلوي -->
+    <div class="navbar-left"> <!-- القسم الأيسر من الشريط -->
+       <a href="index.html" class="brand"> <!-- رابط لصفحة الرئيسية -->
+    <img src="images/logo.png" alt="شعار موقع رحول" style="height: 60px; margin-left: 5px; vertical-align: middle;"> <!-- شعار الموقع -->
+    </a>
+</div>
+
+     <ul class="nav-links"> <!-- قائمة روابط التنقّل -->
+        <li class="dropdown-dest"> <!-- قائمة منسدلة للوجهات -->
+    <a href="#" id="destBtn">الوجهات</a> <!-- زر قائمة الوجهات -->
+    <ul class="dropdown-menu" id="destMenu"> <!-- القائمة المنسدلة -->
+        <li><a href="riyadh.html">الرياض</a></li> <!-- رابط الرياض -->
+        <li><a href="jeddah.html">جدة</a></li> <!-- رابط جدة -->
+        <li><a href="alula.html">العلا</a></li> <!-- رابط العلا -->
+        <li><a href="diriyah.html">الدرعية</a></li> <!-- رابط الدرعية -->
+        <li><a href="abha.html">أبها</a> <a href="View all.html">عرض الكل </a></li> <!-- رابط أبها + عرض الكل -->
+    </li>
+    </ul>
+        <li><a href="Trip planner.html">مخطط الرحلات</a></li> <!-- رابط مخطط الرحلات -->
+        <li><a href="Interactive map.html">الخريطة التفاعلية</a></li> <!-- رابط الخريطة -->
+        <li ><a href="religious.html">السياحة الدينية</a> <!-- رابط السياحة الدينية -->
+        <li><a href="#">المراجعات</a></li> <!-- رابط المراجعات -->
+    </ul>
+
+    <!-- زر اللغة وتسجيل الدخول -->
+    <div class="nav-actions"> <!-- قسم الأزرار اليمنى -->
+    <button class="circle-btn" onclick="location.href='favorites.html'"> <!-- زر المفضلة -->
+        <svg class="fav-icon" viewBox="0 0 24 24" fill="none"> <!-- أيقونة قلب -->
+        <path 
+            d="M12 20.3c-.3-.2-5.9-3.9-8.4-7.4C1.2 9.1 2 5 5.2 3.4c1.7-.9 4-.5 5.5 1.3.3.4.6.7.8 1 .2-.3.5-.6.8-1 1.5-1.9 3.8-2.3 5.5-1.3C22 5 22.8 9.1 20.4 12.9c-2.4 3.5-8.1 7.2-8.4 7.4z"
+            stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+        <div class="dropdown"> <!-- قائمة اختيار اللغة -->
+            <button class="dropbtn" id="langBtn">🌐 اللغة</button> <!-- زر اللغة -->
+            <div class="dropdown-content" id="langMenu"> <!-- القائمة المنسدلة للغات -->
+                <a href="#"> العربية</a> <!-- العربية -->
+                <a href="#"> English</a> <!-- الإنجليزية -->
+                <a href="#"> Türkçe</a> <!-- التركية -->
+            </div>
+        </div>
+        <button class="login-btn">تسجيل الدخول</button> <!-- زر تسجيل الدخول -->
+    </div>
+</nav>
+
+<!-- carousel -->
+<div class="carousel"> <!-- بداية السلايدر -->
+    <img src="images/صورة موسم عسير.jpeg" class="active" alt="موسم عسير" style="height: 750px; object-fit: cover;"> <!-- صورة الغلاف -->
+    <div class="carousel-text"> <!-- نص فوق الصورة -->
+        <h2 class="title" style="font-size:60px; font-weight:bold;">موسم عسير</h2> <!-- العنوان -->
+        <p>صيف بارد على قمم الجبال، بين الضباب والمطر الخفيف والطبيعة الخضراء.</p> <!-- الوصف -->
+    </div>
+</div>
+
+<!-- لمحة -->
+<section class="containerimg flex-containerimg1"> <!-- قسم لمحة عن الموسم -->
+    <div class="text-content"> <!-- النص -->
+        <h1 class="titleright">ما هو موسم عسير؟</h1> <!-- عنوان -->
+        <p class="titleright">
+            <strong>موسم عسير</strong> هو موسم سياحي صيفي يحتفي بجمال المنطقة الجبلية في جنوب المملكة،
+            من أبها إلى السودة ورجال ألمع.  
+            يجمع الموسم بين الأجواء المعتدلة صيفًا، المناظر الخضراء، الفعاليات الفنية والتراثية، والمغامرات
+            في الهواء الطلق، ليقدّم تجربة مختلفة تمامًا عن باقي المواسم الساحلية أو الحضرية.
+        </p>
+    </div>
+</section>
+
+<!-- متى يُقام -->
+<section class="containerimg flex-containerimg1"> <!-- القسم الخاص بموعد الموسم -->
+    <img src="images/موسم عسير.jpeg" alt="موعد موسم عسير" class="side-image"> <!-- صورة جانبية -->
+    <div class="text-content"> <!-- نص -->
+        <h2 class="titleright">متى يُقام موسم عسير؟</h2> <!-- عنوان -->
+        <p class="titleright">
+            يُقام موسم عسير غالبًا خلال <strong>فصل الصيف</strong>، ابتداءً من <strong>شهر يوليو (July)</strong>
+            وحتى <strong>نهاية أغسطس (August)</strong> تقريبًا، ليكون خيارًا مثاليًا للهروب من حرارة المدن الأخرى
+            نحو أجواء باردة ومنعشة.
+        </p>
+    </div>
+</section>
+
+<!-- أبرز المناطق والفعاليات -->
+<section class="containerimg flex-containerimg2"> <!-- قسم أبرز فعاليات الموسم -->
+    <img src="images/أبرز مناطق وفعاليات موسم عسير.jpeg" alt="فعاليات موسم عسير" class="side-image"> <!-- صورة جانبية -->
+    <div class="text-content"> <!-- نص -->
+        <h2 class="titleright">أبرز مناطق وفعاليات موسم عسير</h2>
+        <p class="titleright">تمتد فعاليات الموسم على عدة مواقع، لكل منها طابع خاص:</p>
+        <ul class="titleright"> <!-- قائمة النقاط -->
+            <li><strong>السودة:</strong> قمم جبلية عالية، أجواء ضبابية، مغامرات وتسلق وجلسات مطلة على السحب.</li>
+            <li><strong>أبها:</strong> منتزهات، واجهات مطلة، فعاليات في كورنيش السد، ومهرجانات فنية وغنائية.</li>
+            <li><strong>رجال ألمع:</strong> قرية تراثية حجرية، فعاليات ثقافية وأسواق تقليدية.</li>
+            <li><strong>المناطق الريفية:</strong> زيارات للمزارع والقرى الجبلية وتجارب قهوة وأكل محلي.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- الضباب والأجواء -->
+<section class="containerimg flex-containerimg1"> <!-- قسم أجواء الجبال -->
+    <img src="images/الضباب وأجواء الجبال.jpeg" alt="أجواء الضباب في عسير" class="side-image">
+    <div class="text-content">
+        <h2 class="titleright">الضباب وأجواء الجبال</h2>
+        <p class="titleright">
+            ما يميز موسم عسير هو الضباب الذي يلف الجبال، والأمطار الخفيفة التي تضفي على الجلسات طابعاً هادئاً
+            ورومانسياً.  
+            المشي بين الأشجار، الجلوس في المقاهي المطلة، والتصوير في هذه الأجواء يصنع ذكريات لا تُنسى.
+        </p>
+    </div>
+</section>
+
+<!-- المغامرات -->
+<section class="containerimg flex-containerimg2"> <!-- قسم المغامرات -->
+    <img src="images/مغامرات موسم عسير.jpeg" alt="   مغامرات موسم عسير" class="side-image">
+    <div class="text-content">
+        <h2 class="titleright">مغامرات موسم عسير</h2>
+        <p class="titleright">
+            يقدم الموسم لعشاق الحركة والهواء الطلق مجموعة من الأنشطة، مثل:
+        </p>
+        <ul class="titleright">
+            <li>مسارات هايكنج في الجبال والغابات.</li>
+            <li>تسلق الصخور والتجارب الجبلية.</li>
+            <li>دراجات جبلية في طرق طبيعية مفتوحة.</li>
+            <li>تجارب تلفريك تكشف المناظر من أعلى.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- الأكل والتجارب المحلية -->
+<section class="containerimg flex-containerimg1"> <!-- قسم الأكل -->
+    <img src="images/المأكولات والتجارب المحلية.jpeg" alt="المأكولات العسيرية" class="side-image">
+    <div class="text-content">
+        <h2 class="titleright">المأكولات والتجارب المحلية</h2>
+        <p class="titleright">
+            جزء مهم من تجربة موسم عسير هو الطعام، حيث يمكن للزائر تذوق أطباق محلية مثل:
+        </p>
+        <ul class="titleright">
+            <li>العصيدة، الحنيذ، المرقوق، المعصوب.</li>
+            <li>القهوة الجنوبية بجلسات شعبية ذات طابع جبلي.</li>
+            <li>منتجات محلية مثل العسل والبن والسمن والحرف اليدوية.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- تجربة الزائر -->
+<section class="containerimg flex-containerimg1"> <!-- قسم تجربة الزائر -->
+    <div class="text-content">
+        <h2 class="titleright">تجربة الزائر في موسم عسير</h2>
+        <p class="titleright">
+            موسم عسير يقدم تجربة هادئة وراقية، بعيدة عن صخب المدن الكبيرة، قريبة من الطبيعة،
+           <br> ومليئة بالمناظر الخلابة والهواء النقي.  
+            هو موسم مثالي للعائلات ومحبي الاسترخاء والمغامرة في نفس الوقت.
+        </p>
+    </div>
+</section>
+
+<!-- نصائح -->
+<section class="containerimg flex-containerimg1"> <!-- قسم النصائح -->
+    <div class="text-content">
+        <h2 class="titleright">نصائح للاستمتاع بموسم عسير</h2>
+        <ul class="titleright">
+            <li>إحضار جاكيت خفيف بسبب برودة الجو خصوصًا مساءً.</li>
+            <li>حجز السكن مبكرًا في أوقات الذروة.</li>
+            <li>استغلال النهار للجولات الجبلية، والمساء للجلسات الهادئة.</li>
+            <li>زيارة أكثر من منطقة وعدم الاكتفاء بمدينة واحدة.</li>
+        </ul>
+    </div>
+</section>
+
+<footer> <!-- تذييل الصفحة -->
+    <p>&copy; 2025 رحّول - جميع الحقوق محفوظة</p> <!-- حقوق الطبع -->
+    <div>
+        <a href="#">فيسبوك</a> |  <!-- رابط فيسبوك -->
+        <a href="#">تويتر</a> |  <!-- رابط تويتر -->
+        <a href="#">إنستجرام</a> <!-- رابط انستغرام -->
+    </div>
+</footer>
+
+<script src="script.js"></script> <!-- ربط ملف الجافاسكربت -->
+</body> <!-- نهاية الجسم -->
+</html> <!-- نهاية الصفحة -->

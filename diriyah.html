@@ -1,0 +1,729 @@
+<!DOCTYPE html> <!-- يحدد أن المستند يستخدم معيار HTML5 -->
+
+<html lang="ar" dir="rtl"> <!-- بداية صفحة HTML مع تعيين اللغة عربية واتجاه الكتابة من اليمين لليسار -->
+
+<head> <!-- بداية رأس الصفحة، يحتوي على إعدادات وملفات خارجية -->
+    <meta charset="UTF-8"> <!-- تعيين ترميز الأحرف UTF-8 لدعم العربية بشكل صحيح -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- جعل الصفحة متجاوبة مع جميع الشاشات (جوال، تابلت، كمبيوتر) -->
+    <title>الدرعية</title> <!-- عنوان الصفحة الذي يظهر في تبويب المتصفح -->
+    <link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيقات الخارجي الخاص بالموقع -->
+</head> <!-- نهاية رأس الصفحة -->
+
+<body> <!-- بداية جسم الصفحة، كل ما يُعرض للمستخدم داخلها -->
+
+<!-- Navbar -->
+<nav class="navbar"> <!-- شريط التنقل العلوي للموقع -->
+    <div class="navbar-left"> <!-- جزء يسار النافبار (أو يمين بصرياً لأن الاتجاه RTL) -->
+       <a href="index.html" class="brand"> <!-- رابط يعيد إلى الصفحة الرئيسية عند الضغط على الشعار -->
+        <img src="images/logo.png" alt="شعار موقع رحول" style="height: 60px; margin-left: 5px; vertical-align: middle;"> <!-- صورة شعار الموقع مع ضبط الحجم والمحاذاة -->
+        </a> <!-- نهاية رابط الشعار -->
+    </div> <!-- نهاية مربع الشعار -->
+
+    <ul class="nav-links"> <!-- قائمة روابط التنقل الأساسية في الشريط -->
+        <li class="dropdown-dest"> <!-- عنصر قائمة يحتوي على قائمة منسدلة للوجهات السياحية -->
+            <a href="#" id="destBtn">الوجهات</a> <!-- زر يفتح القائمة المنسدلة للوجهات (يتحكم به JavaScript) -->
+            <ul class="dropdown-menu" id="destMenu"> <!-- القائمة المنسدلة التي تحتوي على روابط المدن -->
+                <li><a href="riyadh.html">الرياض</a></li> <!-- رابط صفحة الرياض -->
+                <li><a href="jeddah.html">جدة</a></li> <!-- رابط صفحة جدة -->
+                <li><a href="alula.html">العلا</a></li> <!-- رابط صفحة العلا -->
+                <li><a href="diriyah.html">الدرعية</a></li> <!-- رابط صفحة الدرعية -->
+                <li><a href="abha.html">أبها</a> <a href="View all.html">عرض الكل </a></li> <!-- رابط صفحة أبها مع زر لعرض كل الوجهات -->
+            </li> <!-- إغلاق زائد لـ li، المتصفح يتجاوزه عادةً -->
+            </ul> <!-- نهاية القائمة المنسدلة للوجهات -->
+        <li><a href="Trip planner.html">مخطط الرحلات</a></li> <!-- رابط صفحة مخطط الرحلات -->
+        <li><a href="Interactive map.html">الخريطة التفاعلية</a></li> <!-- رابط صفحة الخريطة التفاعلية -->
+        <li ><a href="religious.html">السياحة الدينية</a> <!-- رابط صفحة السياحة الدينية (يُفضّل إغلاق li بعده) -->
+        <li><a href="#">المراجعات</a></li> <!-- رابط صفحة/قسم المراجعات (حالياً بدون صفحة مخصصة) -->
+    </ul> <!-- نهاية قائمة روابط التنقل -->
+
+    <!-- زر اللغة وتسجيل الدخول -->
+    <div class="nav-actions"> <!-- قسم الأزرار في شريط التنقل: المفضلة، اللغة، تسجيل الدخول -->
+        <button class="circle-btn" onclick="location.href='favorites.html'"> <!-- زر دائري يوجّه المستخدم إلى صفحة المفضلات عند الضغط -->
+            <svg class="fav-icon" viewBox="0 0 24 24" fill="none"> <!-- أيقونة SVG تمثل قلب للمفضلة -->
+                <path 
+                    d="M12 20.3c-.3-.2-5.9-3.9-8.4-7.4C1.2 9.1 2 5 5.2 3.4c1.7-.9 4-.5 5.5 1.3.3.4.6.7.8 1 .2-.3.5-.6.8-1 1.5-1.9 3.8-2.3 5.5-1.3C22 5 22.8 9.1 20.4 12.9c-2.4 3.5-8.1 7.2-8.4 7.4z"
+                    stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/> <!-- مسار رسم القلب وحدود الأيقونة -->
+            </svg> <!-- نهاية SVG -->
+        </button> <!-- نهاية زر المفضلة -->
+
+        <div class="dropdown"> <!-- حاوية لقائمة اختيار اللغة -->
+            <button class="dropbtn" id="langBtn">🌐 اللغة</button> <!-- زر يفتح قائمة اللغات (يتحكم به JavaScript) -->
+            <div class="dropdown-content" id="langMenu"> <!-- محتوى القائمة المنسدلة للغات المتاحة -->
+                <a href="#"> العربية</a> <!-- اختيار اللغة العربية -->
+                <a href="#"> English</a> <!-- اختيار اللغة الإنجليزية -->
+                <a href="#"> Türkçe</a> <!-- اختيار اللغة التركية -->
+            </div> <!-- نهاية محتوى قائمة اللغات -->
+        </div> <!-- نهاية حاوية قائمة اللغة -->
+
+        <button class="login-btn">تسجيل الدخول</button> <!-- زر لتسجيل الدخول للموقع -->
+    </div> <!-- نهاية قسم أزرار النافبار -->
+</nav> <!-- نهاية شريط التنقل -->
+
+<!-- Carousel -->
+<div class="carousel"> <!-- بداية قسم السلايدر (عرض صورة وبنر نصي) -->
+    <img src="images/draeh.webp" class="active" alt="الدرعية " style="height: 750px; object-fit: cover;"> <!-- صورة خلفية رئيسية للدرعية مع ارتفاع ثابت وقص مناسب -->
+    <div class="carousel-text"><h2 class="titleright title">  الدرعية  </h2><p>  الدرعية مهد الدولة السعودية وواحة تاريخية تجمع بين الطراز النجدي العريق والفعاليات الثقافية الحديثة </p> </div> <!-- طبقة نصية فوق الصورة تعرض عنوان ووصف قصير عن الدرعية -->
+</div> <!-- نهاية قسم الكاروسيل -->
+
+
+<section class="container"> <!-- قسم محتوى عام بعرض محدد في المنتصف -->
+  <h1 class="titleright">عن الدرعية</h1> <!-- عنوان القسم: نبذة عن الدرعية -->
+  <p class="titleright read-more-text"> <!-- فقرة نصية مع كلاس لميزة "اقرأ المزيد" -->
+    الرياض هي عاصمة المملكة العربية السعودية وأكبر مدنها. تقع في وسط شبه الجزيرة العربية وتتميز بمزيج من الحداثة <!-- نص تعريفي (يمكن تعديله لاحقاً ليتوافق مع الدرعية) -->
+    <br>       والتاريخ. المدينة مركز اقتصادي وتعليمي وثقافي، وتضم أبراجاً حديثة مثل برج المملكة وبرج الفيصلية، إضافة إلى مواقع <!-- سطر جديد يكمل وصف المدينة -->
+    <span class="dots">...</span> <!-- ثلاث نقاط تُعرض قبل إظهار النص المخفي (تُستخدم مع JavaScript) -->
+    <span class="more"> <!-- جزء النص المخفي الذي يظهر عند الضغط على "اقرأ المزيد" -->
+      <br> 
+      تاريخية مثل الدرعية. المناخ صحراوي حار صيفاً ومعتدل شتاءً، والشوارع واسعة مع مشاريع نقل حديثة مثل مترو الرياض. <!-- تكملة النص المخبأ عن المدينة -->
+    </span> <!-- نهاية النص المخفي -->
+  </p> <!-- نهاية الفقرة النصية -->
+  <button class="read-more-btn titleright" onclick="toggleText(this)">اقرأ المزيد</button> <!-- زر "اقرأ المزيد" يستدعي دالة JavaScript لتوسيع النص أو إخفائه -->
+</section> <!-- نهاية القسم التعريفي -->
+
+
+<!-- أبرزالفعاليات -->
+<section class="container"> <!-- قسم يعرض الكروت الخاصة بأبرز الفعاليات -->
+    <h2 class="titleright">أبرزالفعاليات</h2>      <!-- عنوان القسم: أبرز الفعاليات -->
+    <div class="slider-wrapper"> <!-- حاوية السلايدر الأفقي للكروت -->
+        <!-- زر التحريك لليسار -->
+        <button class="slide-btn left">&#10094;</button> <!-- زر السهم لتمرير الكروت إلى اليسار -->
+
+        <!-- مسار الكروت -->
+        <div class="cards-track"> <!-- مسار يحتوي على جميع كروت الفعاليات -->
+
+       <div class="card" data-id="BOOKDC" data-link="https://www.diriyahseason.sa/programs/diriyah_storytelling_festival"> <!-- كرت فعالية مهرجان الدرعية للرواية مع بيانات مساعدة -->
+        <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة قلب لإضافة الفعالية إلى المفضلة (باستخدام JavaScript و LocalStorage) -->
+            <img src="images/BOOKDC.webp" alt="مهرجان الدرعية للرواية  "> <!-- صورة الكرت للفعالية -->
+            <div class="card-body"> <!-- جسم الكرت: عنوان + نص + زر -->
+                <div class="card-title">مهرجان الدرعية للرواية</div> <!-- عنوان الفعالية -->
+                <div class="card-text"> في تجربة سردية غنية تحتفي بالكلمة وروّادها. يربط المهرجان بين تقاليد السرد القديمة ووسائل السرد الحديثة.</div> <!-- وصف مختصر للفعالية -->
+                <a href="https://www.diriyahseason.sa/programs/diriyah_storytelling_festival" target="_blank" class="btn">احجز الان</a> <!-- زر يحيل إلى موقع الحجز في تبويب جديد -->
+            </div> <!-- نهاية جسم الكرت -->
+        </div> <!-- نهاية الكرت الأول -->
+
+        <div class="card" data-id="DR3EH" data-link="https://www.diriyahseason.sa/programs/layali_diriyah"> <!-- كرت فعالية ليالي الدرعية -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة -->
+            <img src="images/DR3EH.webp" alt="ليالي الدرعية "> <!-- صورة لليالي الدرعية -->
+            <div class="card-body">
+                <div class="card-title">ليالي الدرعية</div> <!-- عنوان الفعالية -->
+                <div class="card-text"> ليالي الدرعية في حي المريّح تجمع بين أجواء راقية وطابعٍ تقليدي وحديث، وتقدّم تجارب عالمية تتألق في موسمٍ استثنائي </div> <!-- وصف الفعالية -->
+                <a href="https://www.diriyahseason.sa/programs/layali_diriyah" target="_blank" class="btn">احجز الان</a> <!-- رابط الحجز -->
+            </div>
+        </div>
+
+        <div class="card" data-id="SOQ ALMOSM" data-link="https://www.diriyahseason.sa/programs/souq_al_mawsim"> <!-- كرت سوق الموسم -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/SOQ ALMOSM.webp" alt=" سوق الموسم "> <!-- صورة سوق الموسم -->
+            <div class="card-body">
+                <div class="card-title">سوق الموسم</div> <!-- عنوان الكرت -->
+                <div class="card-text"> في منطقة الطوالع، ذات البيئة الطبيعية الخلابة، ينطلق سوق الموسم بروح التبادل الثقافي التي عرفت بها الدرعية </div> <!-- وصف سوق الموسم -->
+                <a href="https://www.diriyahseason.sa/programs/souq_al_mawsim" target="_blank" class="btn">احجز الان</a> <!-- زر الحجز -->
+            </div>
+        </div>
+        
+        <div class="card" data-id="صدى الوادي" data-link="https://www.diriyahseason.sa/programs/sada_al_wadi"> <!-- كرت صدى الوادي -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/2211.jpg" alt=" صدى الوادي"> <!-- صورة الفعالية -->
+            <div class="card-body">
+                <div class="card-title">صدى الوادي</div> <!-- عنوان الكرت -->
+                <div class="card-text"> كانت واحة وادي صفار سابقًا ملاذًا للمجتمع المحلي في فصل الشتاء، واليوم تتحول إلى مسرح ينبض بالثقافة والإبداع.</div> <!-- وصف الفعالية -->
+                <a href="https://www.diriyahseason.sa/programs/sada_al_wadi" target="_blank" class="btn">احجز الان</a> <!-- زر الحجز -->
+            </div>
+        </div>
+
+        <div class="card" data-id="هل القصور" data-link="https://www.diriyahseason.sa/programs/hal_alqusoor"> <!-- كرت هل القصور -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/2233.webp" alt="هل القصور "> <!-- صورة للفعالية -->
+            <div class="card-body">
+                <div class="card-title">هل القصور</div> <!-- العنوان -->
+                <div class="card-text"> عيشوا تجربة تاريخية تنبض بروح الماضي في هل القصور، معالم تُفتتح لأول مرة، لكل قصرٍ قصة، ولكل قصةٍ أبطال.</div> <!-- الوصف -->
+                <a href="https://www.diriyahseason.sa/programs/hal_alqusoor" target="_blank" class="btn">احجز الان</a> <!-- زر الحجز -->
+            </div>
+        </div>
+
+        <div class="card" data-id="TEN" data-link="https://www.diriyahseason.sa/programs/tyn"> <!-- كرت مهرجان طين -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/TEN.jpg" alt=" مهرجان طين"> <!-- صورة الفعالية -->
+            <div class="card-body">
+                <div class="card-title">مهرجان طين</div> <!-- عنوان الكرت -->
+                <div class="card-text"> مهرجان طين في حيّ الطريف يأخذكم في رحلة ساحرة لاكتشاف جمال العمارة النجدية بروحٍ تراثية أصيلة. </div> <!-- وصف الفعالية -->
+                <a href="https://www.diriyahseason.sa/programs/tyn" target="_blank" class="btn">احجز الان</a> <!-- زر الحجز -->
+            </div>
+        </div>
+
+        <div class="card" data-id="MSLEH" data-link="https://www.diriyahseason.sa/programs/msalliyah/"> <!-- كرت مسلّية -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/MSLEH.webp" alt="مسلّية "> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">مسلّية </div> <!-- العنوان -->
+                <div class="card-text"> ي حي الظويهرة التاريخي، تقدّم "مسلّية" تجربة تفاعلية تجمع بين التعلم والمرح للأطفال والعائلات.</div> <!-- وصف مختصر -->
+                <a href="https://www.diriyahseason.sa/programs/msalliyah/" target="_blank" class="btn">احجز الان</a> <!-- زر الحجز -->
+            </div>
+        </div>
+
+        <div class="card" data-id="الحويّط" data-link="https://www.diriyahseason.sa/programs/al_huwayett/"> <!-- كرت الحويّط -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/7EYT.jpg" alt="الحويّط "> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">الحويّط </div> <!-- عنوان الكرت -->
+                <div class="card-text"> “الحويّط” يقدّم تجربة تفاعلية تمزج الترفيه بالخيال والسرد، مستوحاة من أجواء الدرعية ودورها الثقافي العريق. </div> <!-- وصف الفعالية -->
+                <a href="https://www.diriyahseason.sa/programs/al_huwayett/" target="_blank" class="btn">احجز الان</a> <!-- زر الحجز -->
+            </div>
+        </div>
+
+        <div class="card" data-id="MNAZL" data-link="https://www.diriyahseason.sa/programs/minzal"> <!-- كرت منزال -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/MNAZL.webp" alt="منزال "> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">منزال </div> <!-- عنوان الكرت -->
+                <div class="card-text"> اكتشفوا “منزال”، حيث تلتقي روافد وادي حنيفة بسحر الحياة التقليدية، لتصنع لكم مشهدًا يأسر الروح .  </div> <!-- نص تعريفي -->
+                <a href="https://www.diriyahseason.sa/programs/minzal" target="_blank" class="btn">احجز الان</a> <!-- زر الحجز -->
+            </div>
+        </div>
+            </div> <!-- نهاية مسار الكروت -->
+            
+        <!-- زر التحريك لليمين -->
+        <button class="slide-btn right">&#10095;</button> <!-- زر السهم لتمرير الكروت إلى اليمين -->
+    </div> <!-- نهاية السلايدر -->
+</section> <!-- نهاية قسم أبرز الفعاليات -->
+
+<!-- الانشطة السياحية-->
+<section class="container"> <!-- قسم للأنشطة السياحية في الدرعية -->
+    <h2 class="titleright">الانشطة السياحية </h2>      <!-- عنوان القسم -->
+    <div class="slider-wrapper"> <!-- سلايدر كروت الأنشطة السياحية -->
+        <!-- زر التحريك لليسار -->
+        <button class="slide-btn left">&#10094;</button> <!-- زر السهم الأيسر -->
+
+        <!-- مسار الكروت -->
+        <div class="cards-track"> <!-- يحتوي كل كروت الأنشطة -->
+
+        <div class="card" data-id="TRAH PARK" data-link="https://www.visitsaudi.com/ar/diriyah/attractions/al-bujairi-heritage-tourist-park"> <!-- كرت البجيري تراث بارك -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/TRAH PARK.png" alt="  البجيري تراث بارك "> <!-- صورة للموقع -->
+            <div class="card-body">
+                <div class="card-title">البجيري تراث بارك</div> <!-- عنوان الكرت -->
+                <div class="card-text">مكان ممتاز للنزهات مسارات مشي، مناطق مائية، جلسات أمام المناظر الخضراء.</div> <!-- وصف النشاط -->
+                <a href="https://www.visitsaudi.com/ar/diriyah/attractions/al-bujairi-heritage-tourist-park" target="_blank" class="btn">اعرف المزيد</a> <!-- زر لمعرفة المزيد -->
+            </div>
+        </div>
+
+        <div class="card" data-id="وادي حنيفة" data-link="https://www.visitsaudi.com/ar/diriyah/attractions/wadi-hanifah-in-diriyah"> <!-- كرت وادي حنيفة -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/6.jpg" alt="وادي حنيفة "> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">وادي حنيفة</div> <!-- عنوان الكرت -->
+                <div class="card-text">ي أعماق شعيب غبيراء، ينبض قلب الطبيعة وتتشكل المناظر بين الصخور الملساء وامتدادات الوادي العريق.</div> <!-- وصف للمكان -->
+                <a href="https://www.visitsaudi.com/ar/diriyah/attractions/wadi-hanifah-in-diriyah" target="_blank" class="btn">اعرف المزيد</a> <!-- زر المعلومات -->
+            </div>
+        </div>
+
+        <div class="card" data-id="SLOA" data-link="https://www.visitsaudi.com/ar/diriyah/attractions/salwa-palace-in-diriyah"> <!-- كرت قصر سلوى -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/SLOA.jpg" alt="قصر سلوى "> <!-- صورة قصر سلوى -->
+            <div class="card-body">
+                <div class="card-title">قصر سلوى</div> <!-- عنوان -->
+                <div class="card-text"> قصر سلوى رمز تاريخي يعكس عراقة العمارة النجدية وروح التراث الأصيل، ويبرز كأحد أهم معالم الدرعية التاريخية. </div> <!-- وصف -->
+                <a href="https://www.visitsaudi.com/ar/diriyah/attractions/salwa-palace-in-diriyah" target="_blank" class="btn">اعرف المزيد</a> <!-- زر -->
+            </div>
+        </div>
+
+        <div class="card" data-id="turaif-diryah" data-link="https://www.diriyah.sa/ar/at-turaif"> <!-- كرت حي الطريف -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/turaif-diryah.jpg" alt="حي الطريف "> <!-- صورة الحي -->
+            <div class="card-body">
+                <div class="card-title">حي الطريف</div> <!-- عنوان الكرت -->
+                <div class="card-text">فيه بيوت طينية على الطراز النجدي، أبراج مراقبة، قصور مثل قصر سلوى، ومساجد تاريخية .</div> <!-- وصف الموقع -->
+                <a href="https://www.diriyah.sa/ar/at-turaif" target="_blank" class="btn">اعرف المزيد</a> <!-- زر -->
+            </div>
+        </div>
+
+         <div class="card" data-id="TRAS" data-link="https://tickets.bujairi.sa/ar/g/17/bujairi"> <!-- كرت تراس البجيري -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/TRAS.webp" alt="تراس البجيري "> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">تراس البجيري</div> <!-- العنوان -->
+                <div class="card-text">في البجيري تراس هناك مطاعم متنوعة من المطابخ العالمية والمحلية .</div> <!-- وصف -->
+                <a href="https://tickets.bujairi.sa/ar/g/17/bujairi" target="_blank" class="btn">اعرف المزيد</a> <!-- زر -->
+            </div>
+        </div>
+
+         <div class="card" data-id="AL3SKRE" data-link="https://tickets.bujairi.sa/ar/g/17/bujairi"> <!-- كرت المتحف العسكري -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/AL3SKRE.webp" alt="المتحف العسكري "> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">المتحف العسكري</div> <!-- العنوان -->
+                <div class="card-text">يُسرد المعرض معارك الدولة السعودية الأولى، خاصة العمليات التي تأثّرت بها الدرعية .</div> <!-- الوصف -->
+                <a href="https://tickets.bujairi.sa/ar/g/17/bujairi" target="_blank" class="btn">اعرف المزيد</a> <!-- زر -->
+            </div>
+        </div>
+
+        <div class="card" data-id="BENALI" data-link="https://biennale.org.sa/ar"> <!-- كرت معرض الفنون المعاصرة -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/BENALI.jpg" alt="معرض للفنون  المعاصِرة "> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">معرض للفنون المعاصِرة</div> <!-- عنوان -->
+                <div class="card-text">معرض كبير يُقام بشكل دوري ("بينالي") في الدرعية، ويجمع فنانين من السعودية ومن العالم .</div> <!-- وصف -->
+                <a href="https://biennale.org.sa/ar" target="_blank" class="btn">اعرف المزيد</a> <!-- زر -->
+            </div>
+        </div>
+
+        <div class="card" data-id="جامع محمد بن عبدالوهاب" data-link="https://www.visitsaudi.com/ar/diriyah/attractions/muhammad-ibn-abd-al-wahhab-mosque-in-diriyah"> <!-- كرت جامع الشيخ محمد بن عبدالوهاب -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/21.jpg" alt="جامع محمد بن عبدالوهاب"> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">جامع محمد بن عبدالوهاب</div> <!-- عنوان -->
+                <div class="card-text">مثل جامع الشيخ محمد بن عبدالوهاب أحد أبرز معالم الدرعية التراثية، إذ يجمع بين قيمته الدينية والتاريخية والثقافية .</div> <!-- وصف -->
+                <a href="https://www.visitsaudi.com/ar/diriyah/attractions/muhammad-ibn-abd-al-wahhab-mosque-in-diriyah" target="_blank" class="btn">اعرف المزيد</a> <!-- زر -->
+            </div>
+        </div>
+
+        <div class="card" data-id="COSTM" data-link="https://www.visitsaudi.com/ar/diriyah/attractions/social-life-museum"> <!-- كرت متحف الحياة الاجتماعية -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/COSTM.webp" alt="متحف الحياة الاجتماعية"> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">متحف الحياة الاجتماعية</div> <!-- عنوان -->
+                <div class="card-text">يركز على الحياة اليومية والعادات والتقاليد في الدولة السعودية الأولى .</div> <!-- وصف -->
+                <a href="https://www.visitsaudi.com/ar/diriyah/attractions/social-life-museum" target="_blank" class="btn">اعرف المزيد</a> <!-- زر -->
+            </div>
+        </div>
+
+        <div class="card" data-id="HOURS" data-link="https://www.diriyah.sa/ar/experiences/the-arabian-horse-gallery"> <!-- كرت معرض الخيل العربي -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/HOURS.webp" alt="معرض الخيل العربض  "> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">معرض الخيل العربي</div> <!-- عنوان -->
+                <div class="card-text">هذا المعرض يسرد قصة الخيل العربي الأصيل، مستعرضاً تاريخه وجماله وقوته، وعلاقته العميقة بثقافة المنطقة .</div> <!-- وصف -->
+                <a href="https://www.diriyah.sa/ar/experiences/the-arabian-horse-gallery" target="_blank" class="btn">اعرف المزيد</a> <!-- زر -->
+            </div>
+        </div>
+
+     </div> <!-- نهاية مسار الكروت -->
+
+        <!-- زر التحريك لليمين -->
+        <button class="slide-btn right">&#10095;</button> <!-- زر السهم الأيمن لتحريك السلايدر -->
+    </div> <!-- نهاية السلايدر -->
+</section> <!-- نهاية قسم الأنشطة السياحية -->
+
+<!-- اشهر خيارات الإقامة -->
+<section class="container"> <!-- قسم يعرض أشهر خيارات الإقامة -->
+     <h2 class="titleright">اشهر خيارات الإقامة  </h2>     <!-- عنوان القسم -->
+    <div class="slider-wrapper"> <!-- سلايدر كروت الفنادق والإقامة -->
+        <!-- زر التحريك لليسار -->
+        <button class="slide-btn left">&#10094;</button> <!-- زر السهم الأيسر -->
+        <!-- مسار الكروت -->
+        <div class="cards-track"> <!-- يحتوي كروت الفنادق -->
+
+        <div class="card" data-id="Bab Samha" data-link="https://www.marriott.com/en-us/hotels/ruhlc-bab-samhan-a-luxury-collection-hotel-diriyah/overview/"> <!-- كرت فندق باب سمحان -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/55.webp" alt="باب سمحان (Bab Samhan)"> <!-- صورة الفندق -->
+            <div class="card-body">
+                <div class="card-title">باب سمحان (Bab Samhan) </div> <!-- عنوان الكرت -->
+                <div class="card-text"> قصر سلوى رمز تاريخي يعكس عراقة العمارة النجدية وروح التراث الأصيل، ويبرز كأحد أهم معالم الدرعية التاريخية. </div> <!-- وصف (يُفضّل تعديله لاحقاً ليتوافق مع الفندق) -->
+                <a href="https://www.marriott.com/en-us/hotels/ruhlc-bab-samhan-a-luxury-collection-hotel-diriyah/overview/" target="_blank" class="btn">احجزالان </a> <!-- زر الحجز -->
+            </div>
+        </div>
+        
+        <div class="card" data-id="فندق أرماني الدرعية" data-link="https://armani-diriyah.com/"> <!-- كرت فندق أرماني الدرعية -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/3063.avif" alt="فندق أرماني الدرعية (Armani Hotel Diriyah)"> <!-- صورة الفندق -->
+            <div class="card-body">
+                <div class="card-title">فندق أرماني الدرعية (Armani Hotel Diriyah) </div> <!-- عنوان الكرت -->
+                <div class="card-text"> مساكن كورنثيا الدرعية مجموعة من عشرة مساكن استثنائية خاصة، مصممة بدقة وبالطابع النجدي الأصيل. </div> <!-- وصف (غير مطابق تماماً للأرماني، يمكن تعديله لاحقاً) -->
+                <a href="https://armani-diriyah.com/" target="_blank" class="btn">احجزالان </a> <!-- زر الحجز -->
+            </div>
+        </div>
+
+        <div class="card" data-id="كورينثيا الدرعية" data-link="https://www.diriyahcompany.sa/ar/diriyah-living/corinthia"> <!-- كرت كورينثيا الدرعية -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/HOTEL211.jpg" alt="كورينثيا الدرعية (Corinthia Diriyah)"> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">كورينثيا الدرعية (Corinthia Diriyah)</div> <!-- عنوان -->
+                <div class="card-text"> ساكن كورنثيا الدرعية مجموعة من عشرة مساكن استثنائية خاصة بالكامل، مصممة بدقة وبالطابع النجدي الأصيل، </div> <!-- وصف -->
+                <a href="https://www.diriyahcompany.sa/ar/diriyah-living/corinthia" target="_blank" class="btn">احجزالان </a> <!-- زر -->
+            </div>
+        </div>
+
+        <div class="card" data-id="فندق رافلز الدرعية" data-link="https://www.diriyahcompany.sa/ar/diriyah-living/raffles"> <!-- كرت فندق رافلز الدرعية -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/HGH.avif" alt="فندق رافلز الدرعية (Raffles Diriyah)"> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">فندق رافلز الدرعية (Raffles Diriyah)</div> <!-- عنوان -->
+                <div class="card-text"> مساكن رافلز الدرعية تجمع بين الأناقة الهادئة للتصميم النجدي، الحرفية المتقنة، المناظر الخلابة، والضيافة الراقية. </div> <!-- وصف -->
+                <a href="https://www.diriyahcompany.sa/ar/diriyah-living/raffles" target="_blank" class="btn">احجزالان </a> <!-- زر -->
+            </div>
+        </div>
+
+        <div class="card" data-id="فندق الجريد" data-link="https://www.jareedhotels.com/home-ar/"> <!-- كرت فندق الجريد -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/jred.jpg" alt="فندق الجريد ( Jareed Hotel Riyadh)"> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">فندق الجريد (Jareed Hotel Riyadh)</div> <!-- عنوان -->
+                <div class="card-text"> فندق الجريد بالرياض يقدم إقامة فاخرة تجمع بين الراحة العصرية والضيافة الأصيلة في قلب المدينة.  </div> <!-- وصف -->
+                <a href="https://www.jareedhotels.com/home-ar/" target="_blank" class="btn">احجزالان </a> <!-- زر -->
+            </div>
+        </div>
+
+        <div class="card" data-id="منتجع أصيل" data-link="https://www.aseelresorts.com/ar/home-ar"> <!-- كرت منتجع أصيل -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/الاصيل.jpg" alt="منتجع أصيل"> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">منتجع أصيل</div> <!-- عنوان -->
+                <div class="card-text">يقع منتجع أصيل الفريد في منطقة الدرعية التاريخية والنائية في السعودية.</div> <!-- وصف -->
+                <a href="https://www.aseelresorts.com/ar/home-ar" target="_blank" class="btn">احجزالان </a> <!-- زر -->
+            </div>
+        </div>
+
+     </div> <!-- نهاية مسار كروت الإقامة -->
+
+        <!-- زر التحريك لليمين -->
+        <button class="slide-btn right">&#10095;</button> <!-- زر السهم الأيمن لتحريك كروت الإقامة -->
+    </div> <!-- نهاية السلايدر -->
+</section> <!-- نهاية قسم أشهر خيارات الإقامة -->
+
+<!--  اشهرالمطاعم -->
+<section class="container"> <!-- قسم لعرض أشهر المطاعم في الدرعية -->
+    <h2 class="titleright"> اشهرالمطاعم</h2> <!-- عنوان القسم -->
+    <div class="slider-wrapper"> <!-- سلايدر كروت المطاعم -->
+        <!-- زر التحريك لليسار -->
+        <button class="slide-btn left">&#10094;</button> <!-- زر السهم الأيسر -->
+        <!-- مسار الكروت -->
+        <div class="cards-track"> <!-- يحتوي كروت المطاعم -->
+
+       <div class="card" data-id="التبيانو" data-link="https://www.diriyah.sa/ar/dine/altopiano"> <!-- كرت مطعم التبيانو -->
+        <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/altop.png" alt="التبيانو"> <!-- صورة المطعم -->
+            <div class="card-body">
+                <div class="card-title">التبيانو</div> <!-- عنوان -->
+                <div class="card-text">إيطالي.</div> <!-- نوع المطبخ -->
+                <a href="https://www.diriyah.sa/ar/dine/altopiano" target="_blank" class="btn">احجزالان </a> <!-- زر الحجز -->
+            </div>
+        </div>
+        
+        <div class="card" data-id="عسيب" data-link="https://www.diriyah.sa/ar/dine/aseeb"> <!-- كرت مطعم عسيب -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/3seb.png" alt="عسيب"> <!-- صورة المطعم -->
+            <div class="card-body">
+                <div class="card-title">عسيب</div> <!-- عنوان -->
+                <div class="card-text">سعودي.</div> <!-- نوع المطبخ -->
+                <a href="https://www.diriyah.sa/ar/dine/aseeb" target="_blank" class="btn">احجزالان </a> <!-- زر -->
+            </div>
+        </div>
+        
+        <div class="card" data-id="AOK Kitchen" data-link="https://www.diriyah.sa/ar/dine/aok-kitchen"> <!-- كرت AOK Kitchen -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/a.o.k.png" alt="AOK Kitchen"> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">AOK Kitchen</div> <!-- اسم المطعم -->
+                <div class="card-text">البحر المتوسط.</div> <!-- نوع المطبخ -->
+                <a href="https://www.diriyah.sa/ar/dine/aok-kitchen" target="_blank" class="btn">احجزالان </a> <!-- زر -->
+            </div>
+        </div>
+
+        <div class="card" data-id="جو آند ذا جوس" data-link="https://www.diriyah.sa/ar/dine/joeandthejuice"> <!-- كرت جو آند ذا جوس -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/jo and tthe jois.png" alt="جو آند ذا جوس"> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">جو آند ذا جوس</div> <!-- اسم -->
+                <div class="card-text">عالمي.</div> <!-- نوع المطبخ -->
+                <a href="https://www.diriyah.sa/ar/dine/joeandthejuice" target="_blank" class="btn">احجزالان </a> <!-- زر -->
+            </div>
+        </div>
+
+        <div class="card" data-id="ميزون أسولين" data-link="https://www.diriyah.sa/ar/dine/assouline"> <!-- كرت ميزون أسولين -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/maison.webp" alt="ميزون أسولين"> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">ميزون أسولين</div> <!-- اسم المطعم -->
+                <div class="card-text">فرنسي.</div> <!-- نوع المطبخ -->
+                <a href="https://www.diriyah.sa/ar/dine/assouline" target="_blank" class="btn">احجزالان </a> <!-- زر -->
+            </div>
+        </div>
+
+        <div class="card" data-id="ميز" data-link="https://www.diriyah.sa/ar/dine/maiz"> <!-- كرت مطعم ميز -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/maiz.webp" alt="ميز"> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">ميز</div> <!-- اسم -->
+                <div class="card-text">سعودي.</div> <!-- نوع المطبخ -->
+                <a href="https://www.diriyah.sa/ar/dine/maiz" target="_blank" class="btn">احجزالان </a> <!-- زر -->
+            </div>
+        </div>
+
+        <div class="card" data-id="كوفا" data-link="https://www.diriyah.sa/ar/dine/cova"> <!-- كرت كوفا -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/cova.webp" alt="كوفا"> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">كوفا</div> <!-- اسم -->
+                <div class="card-text">إيطالي.</div> <!-- نوع المطبخ -->
+                <a href="https://www.diriyah.sa/ar/dine/cova" target="_blank" class="btn">احجزالان </a> <!-- زر -->
+            </div>
+        </div>
+
+        <div class="card" data-id="جريد سمحان" data-link="https://www.diriyah.sa/ar/dine/jareed"> <!-- كرت جريد سمحان -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/jreed samhan.webp" alt="جريد سمحان"> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">جريد سمحان</div> <!-- اسم -->
+                <div class="card-text">نجدي.</div> <!-- نوع المطبخ/الهوية -->
+                <a href="https://www.diriyah.sa/ar/dine/jareed" target="_blank" class="btn">احجزالان </a> <!-- زر -->
+            </div>
+        </div>
+
+        <div class="card" data-id="آرتشي" data-link="https://www.diriyah.sa/ar/dine/archi"> <!-- كرت آرتشي -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/archi.webp" alt="آرتشي"> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">آرتشي</div> <!-- عنوان -->
+                <div class="card-text">مقهى ومخبوزات.</div> <!-- نوع النشاط -->
+                <a href="https://www.diriyah.sa/ar/dine/archi" target="_blank" class="btn">احجزالان </a> <!-- زر -->
+            </div>
+        </div>
+
+        <div class="card" data-id="لونغ تشيم" data-link="https://www.diriyah.sa/ar/dine/long-chim"> <!-- كرت لونغ تشيم -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+            <img src="images/long chim.webp" alt="لونغ تشيم"> <!-- صورة -->
+            <div class="card-body">
+                <div class="card-title">لونغ تشيم</div> <!-- اسم -->
+                <div class="card-text">تايلندي.</div> <!-- نوع المطبخ -->
+                <a href="https://www.diriyah.sa/ar/dine/long-chim" target="_blank" class="btn">احجزالان </a> <!-- زر -->
+            </div>
+        </div>
+
+     </div> <!-- نهاية مسار كروت المطاعم -->
+
+        <!-- زر التحريك لليمين -->
+        <button class="slide-btn right">&#10095;</button> <!-- زر السهم الأيمن للتحريك -->
+    </div> <!-- نهاية سلايدر المطاعم -->
+</section> <!-- نهاية قسم أشهر المطاعم -->
+
+
+
+
+
+
+<section class="containerimg"> <!-- قسم الخريطة التفاعلية + القائمة الجانبية -->
+
+    <h2 >الخريطة التفاعلية</h2> <!-- عنوان القسم: الخريطة التفاعلية -->
+
+<div class="map-wrapper"> <!-- حاوية تضم القائمة الجانبية والخريطة معاً -->
+
+    <!-- القائمة الجانبية -->
+   <div class="map-sidebar"> <!-- عمود جانبي يحتوي على كروت لأماكن تظهر على الخريطة -->
+ 
+    <a href="https://www.visitsaudi.com/ar/diriyah/attractions/al-bujairi-heritage-tourist-park" class="card-link" target="_blank"> <!-- رابط إلى صفحة البجيري تراث بارك يفتح في تبويب جديد -->
+        <div class="map-card" data-lat="24.736111004958236" data-lng="46.574168828374276" data-name="  البجيري تراث بارك " data-zoom="16"> <!-- كرت الخريطة مع إحداثيات ومعلومة التكبير للخريطة -->
+            <img src="images/TRAH PARK.png" alt="  البجيري تراث بارك  "> <!-- صورة مصغرة للموقع -->
+            <span>  البجيري تراث بارك</span> <!-- اسم المكان الذي يظهر بجانب الصورة -->
+        </div>
+    </a>
+  
+    <a href="https://www.visitsaudi.com/ar/diriyah/attractions/wadi-hanifah-in-diriyah" class="card-link" target="_blank"> <!-- رابط وادي حنيفة -->
+        <div class="map-card" data-lat="24.736842821012807" data-lng="46.57340011319631" data-name="  وادي حنيفة " data-zoom="16"> <!-- كرت وادي حنيفة بإحداثياته -->
+            <img src="images/6.jpg" alt="  وادي حنيفة  "> <!-- صورة -->
+            <span>  وادي حنيفة</span> <!-- اسم المكان -->
+        </div>
+    </a>
+ 
+    <a href="https://www.visitsaudi.com/ar/diriyah/attractions/salwa-palace-in-diriyah" class="card-link" target="_blank"> <!-- رابط قصر سلوى -->
+        <div class="map-card" data-lat="24.734315613693777" data-lng="46.5757914630745" data-name=" قصر سلوى " data-zoom="16"> <!-- كرت قصر سلوى -->
+            <img src="images/SLOA.jpg" alt="  قصر سلوى  "> <!-- صورة -->
+            <span> قصر سلوى </span> <!-- الاسم -->
+        </div>
+    </a>
+ 
+    <a href="https://www.diriyah.sa/ar/at-turaif" class="card-link" target="_blank"> <!-- رابط حي الطريف -->
+        <div class="map-card" data-lat="24.733721790588817" data-lng="46.5746149138009" data-name=" حي الطريف  " data-zoom="17"> <!-- كرت حي الطريف -->
+            <img src="images/turaif-diryah.jpg" alt="  حي الطريف  "> <!-- صورة -->
+            <span>حي الطريف  </span> <!-- اسم الحي -->
+        </div>
+    </a>
+
+    <a href="https://tickets.bujairi.sa/ar/g/17/bujairi" class="card-link" target="_blank"> <!-- رابط تراس البجيري -->
+        <div class="map-card" data-lat="24.737326531295093" data-lng="46.57477464319628" data-name="  تراس البجيري " data-zoom="18"> <!-- كرت تراس البجيري -->
+            <img src="images/TRAS.webp" alt="  تراس البجيري  "> <!-- صورة -->
+            <span> تراس البجيري </span> <!-- الاسم -->
+        </div>
+    </a>
+ 
+    <a href="https://tickets.bujairi.sa/ar/g/17/bujairi" class="card-link" target="_blank"> <!-- رابط المتحف العسكري -->
+        <div class="map-card" data-lat="24.780440075561295" data-lng="46.73133988328016" data-name=" المتحف العسكري  " data-zoom="17"> <!-- كرت المتحف العسكري -->
+            <img src="images/AL3SKRE.webp" alt="  المتحف العسكري  "> <!-- صورة -->
+            <span> المتحف العسكري </span> <!-- الاسم -->
+        </div>
+    </a>
+
+    <a href="https://biennale.org.sa/ar" class="card-link" target="_blank"> <!-- رابط معرض الفنون المعاصرة -->
+        <div class="map-card" data-lat="24.74593023096" data-lng="46.53534132813295" data-name=" معرض للفنون المعاصِرة   " data-zoom="17"> <!-- كرت المعرض -->
+            <img src="images/BENALI.jpg" alt="  معرض للفنون المعاصِرة   "> <!-- صورة -->
+            <span> معرض للفنون المعاصِرة  </span> <!-- الاسم -->
+        </div>
+    </a>
+
+    <a href="https://www.visitsaudi.com/ar/diriyah/attractions/muhammad-ibn-abd-al-wahhab-mosque-in-diriyah" class="card-link" target="_blank"> <!-- رابط جامع الشيخ محمد بن عبدالوهاب -->
+        <div class="map-card" data-lat="24.73568775580537" data-lng="46.576285320744965" data-name="جامع الشيخ محمد بن عبدالوهاب   " data-zoom="16"> <!-- كرت الجامع -->
+            <img src="images/21.jpg" alt="  جامع الشيخ محمد بن عبدالوهاب  "> <!-- صورة -->
+            <span> جامع الشيخ محمد بن عبدالوهاب </span> <!-- اسم الجامع -->
+        </div>
+    </a>
+ 
+    <a href="https://www.visitsaudi.com/ar/diriyah/attractions/social-life-museum" class="card-link" target="_blank"> <!-- رابط متحف الحياة الاجتماعية -->
+        <div class="map-card" data-lat="24.73381957238664" data-lng="46.57514554923856" data-name="  متحف الحياة الاجتماعية " data-zoom="17"> <!-- كرت المتحف -->
+            <img src="images/COSTM.webp" alt="  متحف الحياة الاجتماعية  "> <!-- صورة -->
+            <span> متحف الحياة الاجتماعية </span> <!-- الاسم -->
+        </div>
+    </a>
+ 
+    <a href="https://www.diriyah.sa/ar/experiences/the-arabian-horse-gallery" class="card-link" target="_blank"> <!-- رابط معرض الخيول العربية -->
+        <div class="map-card" data-lat="24.73302586630426" data-lng="46.5745171500226" data-name="  معرض الخيول العربية " data-zoom="18"> <!-- كرت المعرض -->
+            <img src="images/HOURS.webp" alt="  معرض الخيول العربية  "> <!-- صورة -->
+            <span> معرض الخيول العربية </span> <!-- الاسم -->
+        </div>
+    </a>
+
+    <!-- الفنادق -->
+
+    <a href="https://www.marriott.com/en-us/hotels/ruhlc-bab-samhan-a-luxury-collection-hotel-diriyah/overview/" class="card-link" target="_blank"> <!-- رابط فندق باب سمحان -->
+        <div class="map-card" data-lat="24.73991315463264" data-lng="46.572264606162776" data-name=" باب سمحان (Bab Samhan)  " data-zoom="18"> <!-- كرت الفندق -->
+            <img src="images/55.webp" alt="  باب سمحان (Bab Samhan)  "> <!-- صورة -->
+            <span> باب سمحان  </span> <!-- الاسم -->
+        </div>
+    </a>
+ 
+    <a href="https://armani-diriyah.com/" class="card-link" target="_blank"> <!-- رابط فندق أرماني الدرعية -->
+        <div class="map-card" data-lat="24.753546520810346" data-lng="46.58086374204021" data-name="  فندق أرماني الدرعية (Armani Hotel Diriyah) " data-zoom="17"> <!-- كرت الفندق -->
+            <img src="images/3063.avif" alt="  فندق أرماني الدرعية (Armani Hotel Diriyah)  "> <!-- صورة -->
+            <span> فندق أرماني الدرعية  </span> <!-- الاسم -->
+        </div>
+    </a>
+
+    <a href="https://www.diriyahcompany.sa/ar/diriyah-living/corinthia" class="card-link" target="_blank"> <!-- رابط كورينثيا الدرعية -->
+        <div class="map-card" data-lat="24.72917410385733" data-lng="46.59057853569103" data-name=" كورينثيا الدرعية (Corinthia Diriyah)  " data-zoom="17"> <!-- كرت الفندق -->
+            <img src="images/HOTEL211.jpg" alt=" كورينثيا الدرعية (Corinthia Diriyah)   "> <!-- صورة -->
+            <span>  كورينثيا الدرعية  </span> <!-- الاسم -->
+        </div>
+    </a>
+ 
+    <a href="https://www.diriyahcompany.sa/ar/diriyah-living/raffles" class="card-link" target="_blank"> <!-- رابط فندق رافلز الدرعية -->
+        <div class="map-card" data-lat="24.71959217050801" data-lng="46.577044995398815" data-name="  فندق رافلز الدرعية (Raffles Diriyah) " data-zoom="17"> <!-- كرت الفندق -->
+            <img src="images/HGH.avif" alt=" فندق رافلز الدرعية (Raffles Diriyah)   "> <!-- صورة -->
+            <span> فندق رافلز الدرعية </span> <!-- الاسم -->
+        </div>
+    </a>
+ 
+    <a href="https://www.jareedhotels.com/home-ar/" class="card-link" target="_blank"> <!-- رابط فندق الجريد -->
+        <div class="map-card" data-lat="24.75071488966454" data-lng="46.61315929006169" data-name=" فندق الجريد (Jareed Hotel Riyadh)  " data-zoom="17"> <!-- كرت الفندق -->
+            <img src="images/jred.jpg" alt="  فندق الجريد (Jareed Hotel Riyadh)  "> <!-- صورة -->
+            <span> فندق الجريد  </span> <!-- الاسم -->
+        </div>
+    </a>
+
+    <a href="https://www.aseelresorts.com/ar/home-ar" class="card-link" target="_blank"> <!-- رابط منتجع أصيل -->
+        <div class="map-card" data-lat="24.753743309544156" data-lng="46.556255947732254" data-name="  منتجع أصيل " data-zoom="17"> <!-- كرت المنتجع -->
+            <img src="images/الاصيل.jpg" alt="  منتجع أصيل  "> <!-- صورة -->
+            <span> منتجع أصيل </span> <!-- الاسم -->
+        </div>
+    </a>
+      
+    <!-- المطاعم / الكافيهات -->
+
+    <a href="https://www.diriyah.sa/ar/dine/archi" class="card-link" target="_blank"> <!-- رابط آرتشي -->
+        <div class="map-card" data-lat="24.814431795421203" data-lng="46.47137531178878" data-name="  آرتشي " data-zoom="17"> <!-- كرت الكافيه -->
+            <img src="images/archi.webp" alt=" آرتشي   "> <!-- صورة -->
+            <span>آرتشي  </span> <!-- الاسم -->
+        </div>
+    </a>
+
+    <a href="https://www.diriyah.sa/ar/dine/jareed" class="card-link" target="_blank"> <!-- رابط جريد سمحان -->
+        <div class="map-card" data-lat="24.739923372754003" data-lng="46.57238025340105" data-name=" جريد سمحان  " data-zoom="19"> <!-- كرت المطعم -->
+            <img src="images/jreed samhan.webp" alt="  جريد سمحان  "> <!-- صورة -->
+            <span> جريد سمحان </span> <!-- الاسم -->
+        </div>
+    </a>
+
+    <a href="https://www.diriyah.sa/ar/dine/altopiano" class="card-link" target="_blank"> <!-- رابط ألتيبيانو -->
+        <div class="map-card" data-lat="24.736930701103066" data-lng="46.57416705904204" data-name="  ألتيبيانو " data-zoom="18"> <!-- كرت المطعم -->
+            <img src="images/altop.png" alt="   ألتيبيانو "> <!-- صورة -->
+            <span>ألتيبيانو  </span> <!-- الاسم -->
+        </div>
+    </a>
+
+    <a href="https://www.diriyah.sa/ar/dine/aseeb" class="card-link" target="_blank"> <!-- رابط عسيب -->
+        <div class="map-card" data-lat="24.742488499583875" data-lng="46.58380117322317" data-name="  عسيب " data-zoom="18"> <!-- كرت المطعم -->
+            <img src="images/3seb.png" alt="  عسيب  "> <!-- صورة -->
+            <span>عسيب</span> <!-- الاسم -->
+        </div>
+    </a>
+
+    <a href="https://www.diriyah.sa/ar/dine/aok-kitchen" class="card-link" target="_blank"> <!-- رابط AOK Kitchen -->
+        <div class="map-card" data-lat="24.73833341757122" data-lng="46.57729609453068" data-name=" AOK Kitchen  " data-zoom="18"> <!-- كرت -->
+            <img src="images/a.o.k.png" alt="  AOK Kitchen  "> <!-- صورة -->
+            <span> AOK Kitchen </span> <!-- الاسم -->
+        </div>
+    </a>
+
+    <a href="https://www.diriyah.sa/ar/dine/joeandthejuice" class="card-link" target="_blank"> <!-- رابط جو آند ذا جوس -->
+        <div class="map-card" data-lat="24.737053443375647" data-lng="46.57436822521241" data-name=" جو آند ذا جوس  " data-zoom="19"> <!-- كرت -->
+            <img src="images/jo and tthe jois.png" alt="  جو آند ذا جوس  "> <!-- صورة -->
+            <span> جو آند ذا جوس </span> <!-- الاسم -->
+        </div>
+    </a>
+
+    <a href="https://www.diriyah.sa/ar/dine/assouline" class="card-link" target="_blank"> <!-- رابط ميزون أسولين -->
+        <div class="map-card" data-lat="24.736621928526237" data-lng="46.57539554834238" data-name=" ميزون أسولين  " data-zoom="18"> <!-- كرت -->
+            <img src="images/maison.webp" alt="  ميزون أسولين  "> <!-- صورة -->
+            <span> ميزون أسولين </span> <!-- الاسم -->
+        </div>
+    </a>
+
+    <a href="https://www.diriyah.sa/ar/dine/maiz" class="card-link" target="_blank"> <!-- رابط ميز -->
+        <div class="map-card" data-lat="24.73694502086619" data-lng="46.57436989879239" data-name=" ميز  " data-zoom="18"> <!-- كرت -->
+            <img src="images/maiz.webp" alt="  ميز  "> <!-- صورة -->
+            <span> ميز </span> <!-- الاسم -->
+        </div>
+    </a>
+
+    <a href="https://www.diriyah.sa/ar/dine/cova" class="card-link" target="_blank"> <!-- رابط كوفا -->
+        <div class="map-card" data-lat="24.73672285422435" data-lng="46.57545651044021" data-name="  كوفا " data-zoom="19"> <!-- كرت -->
+            <img src="images/cova.webp" alt="  كوفا  "> <!-- صورة -->
+            <span> كوفا </span> <!-- الاسم -->
+        </div>
+    </a>
+
+    <a href="https://www.diriyah.sa/ar/dine/long-chim" class="card-link" target="_blank"> <!-- رابط لونغ تشيم -->
+        <div class="map-card" data-lat="24.736922942671224" data-lng="46.57452120799217" data-name="  لونغ تشيم " data-zoom="18"> <!-- كرت -->
+            <img src="images/long chim.webp" alt="  لونغ تشيم  "> <!-- صورة -->
+            <span> لونغ تشيم </span> <!-- الاسم -->
+        </div>
+    </a>
+
+</div> <!-- نهاية القائمة الجانبية للأماكن على الخريطة -->
+
+
+    <!-- صندوق الخريطة -->
+    <div id="map" data-first-zoom="10"></div> <!-- عنصر الخريطة الرئيسية التي يرسمها Leaflet، مع قيمة تقريب أولية -->
+
+</div> <!-- نهاية حاوية الخريطة + القائمة -->
+
+
+<!-- مكتبة Leaflet -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" /> <!-- استيراد ملف CSS الخاص بمكتبة Leaflet للخريطة -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script> <!-- استيراد ملف JavaScript الخاص بمكتبة Leaflet -->
+
+<!-- ملف JS واحد لكل الصفحات -->
+<script src="js/map.js"></script> <!-- ربط ملف map.js الذي يحتوي على كود تهيئة الخريطة والتعامل مع كروت القائمة -->
+
+</section> <!-- نهاية قسم الخريطة التفاعلية -->
+
+
+<footer> <!-- بداية تذييل الصفحة -->
+    <p>&copy; 2025 رحّول - جميع الحقوق محفوظة</p> <!-- نص حقوق النشر -->
+    <div>
+        <a href="#">فيسبوك</a> |  <!-- رابط placeholder لصفحة فيسبوك -->
+        <a href="#">تويتر</a> |  <!-- رابط placeholder لصفحة تويتر -->
+        <a href="#">إنستجرام</a> <!-- رابط placeholder لصفحة إنستجرام -->
+    </div>
+</footer> <!-- نهاية الفوتر -->
+
+<script src="script.js"></script> <!-- ربط ملف JavaScript العام للموقع (السلايدر، القائمة، اقرأ المزيد، المفضلة...) -->
+</body> <!-- نهاية جسم الصفحة -->
+</html> <!-- نهاية مستند HTML -->

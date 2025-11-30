@@ -1,0 +1,530 @@
+<!-- تعريف نوع مستند HTML -->
+<!DOCTYPE html>
+<!-- بداية صفحة HTML وتحديد أن اللغة عربية والاتجاه من اليمين لليسار -->
+<html lang="ar" dir="rtl">
+<head>
+    <!-- تحديد ترميز النص ليظهر العربي بشكل صحيح -->
+    <meta charset="UTF-8">
+    <!-- جعل الصفحة متجاوبة مع مختلف أحجام الشاشات -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- عنوان الصفحة الذي يظهر في تبويب المتصفح -->
+    <title> قصيم </title>
+    <!-- ربط ملف التنسيقات الخارجية CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- شريط التنقل العلوي (النافبار) -->
+<nav class="navbar">
+    <!-- القسم الأيسر من شريط التنقل -->
+    <div class="navbar-left">
+       <!-- شعار الموقع كرابط يعيد للصفحة الرئيسية -->
+       <a href="index.html" class="brand">
+        <!-- صورة شعار موقع رحول مع تنسيق بسيط للحجم والمحاذاة -->
+        <img src="images/logo.png" alt="شعار موقع رحول" style="height: 60px; margin-left: 5px; vertical-align: middle;">
+       </a>
+    </div>
+
+    <!-- قائمة روابط شريط التنقل -->
+    <ul class="nav-links">
+        <!-- عنصر يحتوي على قائمة منسدلة للوجهات -->
+        <li class="dropdown-dest">
+            <!-- زر/رابط الوجهات الذي يفتح القائمة المنسدلة -->
+            <a href="#" id="destBtn">الوجهات</a>
+            <!-- قائمة الوجهات المنسدلة -->
+            <ul class="dropdown-menu" id="destMenu">
+                <!-- رابط صفحة الرياض -->
+                <li><a href="riyadh.html">الرياض</a></li>
+                <!-- رابط صفحة جدة -->
+                <li><a href="jeddah.html">جدة</a></li>
+                <!-- رابط صفحة العلا -->
+                <li><a href="alula.html">العلا</a></li>
+                <!-- رابط صفحة الدرعية -->
+                <li><a href="diriyah.html">الدرعية</a></li>
+                <!-- رابط صفحة أبها مع رابط آخر لعرض جميع الوجهات -->
+                <li><a href="abha.html">أبها</a> <a href="View all.html">عرض الكل </a></li>
+            </li>
+            </ul>
+        <!-- رابط صفحة مخطط الرحلات -->
+        <li><a href="Trip planner.html">مخطط الرحلات</a></li>
+        <!-- رابط صفحة الخريطة التفاعلية -->
+        <li><a href="Interactive map.html">الخريطة التفاعلية</a></li>
+        <!-- رابط صفحة السياحة الدينية -->
+        <li ><a href="religious.html">السياحة الدينية</a>
+        <!-- رابط قسم المراجعات -->
+        <li><a href="#">المراجعات</a></li>
+    </ul>
+
+    <!-- قسم الأزرار الجانبية: المفضلة + تغيير اللغة + تسجيل الدخول -->
+    <div class="nav-actions">
+        <!-- زر دائري يأخذ المستخدم لصفحة المفضلة عند الضغط -->
+        <button class="circle-btn" onclick="location.href='favorites.html'">
+            <!-- أيقونة قلب SVG للمفضلة -->
+            <svg class="fav-icon" viewBox="0 0 24 24" fill="none">
+                <path 
+                    d="M12 20.3c-.3-.2-5.9-3.9-8.4-7.4C1.2 9.1 2 5 5.2 3.4c1.7-.9 4-.5 5.5 1.3.3.4.6.7.8 1 .2-.3.5-.6.8-1 1.5-1.9 3.8-2.3 5.5-1.3C22 5 22.8 9.1 20.4 12.9c-2.4 3.5-8.1 7.2-8.4 7.4z"
+                    stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+        <!-- قائمة منسدلة لاختيار اللغة -->
+        <div class="dropdown">
+            <!-- زر فتح قائمة اللغات -->
+            <button class="dropbtn" id="langBtn">🌐 اللغة</button>
+            <!-- خيارات اللغات المتاحة -->
+            <div class="dropdown-content" id="langMenu">
+                <a href="#"> العربية</a>
+                <a href="#"> English</a>
+                <a href="#"> Türkçe</a>
+            </div>
+        </div>
+        <!-- زر تسجيل الدخول -->
+        <button class="login-btn">تسجيل الدخول</button>
+    </div>
+</nav>
+
+<!-- قسم السلايدر الرئيسي -->
+<div class="carousel">
+    <!-- صورة رئيسية للمنطقة (القصيم) مع تفعيلها كصورة أساسية -->
+    <img src="images/منطقة-القصيم.webp" class="active" alt="القصيم " style="height: 750px; object-fit: cover;">
+    <!-- نص يظهر فوق السلايدر: عنوان + وصف -->
+    <div class="carousel-text">
+        <h2 class="titleright title">  القصيم     </h2>
+        <p>  القصيم منطقة زراعية خصبة تشتهر بنخيلها وأسواقها التراثية وفعالياتها الثقافية المتنوعة </p>
+    </div>
+</div>
+
+<!-- قسم تعريف عن منطقة القصيم -->
+<section class="container">
+  <!-- عنوان القسم -->
+  <h1 class="titleright">عن القصيم</h1>
+  <!-- فقرة نصية مع جزء قابل للإخفاء/الإظهار -->
+  <p class="titleright read-more-text">
+    منطقة القصيم تقع في وسط المملكة العربية السعودية، وتُعد من أهم المناطق الزراعية في البلاد، خصوصًا في إنتاج التمور بأنواعها الشهيرة. 
+    <br>     تتميّز القصيم بموقعها الحيوي بين مدن المملكة، وبأسواقها النشطة، وتاريخها العريق في التجارة والعلم والثقافة .     
+    <!-- نقاط الحذف التي تظهر قبل عرض المزيد -->
+    <span class="dots">...</span>
+    <!-- نص إضافي يظهر عند الضغط على "اقرأ المزيد" -->
+    <span class="more">
+      <br> 
+      وأهلها معروفين بـ الكرم، الطيب، وحسن الضيافة.
+    </span>
+  </p>
+  <!-- زر يقوم بتشغيل دالة جافاسكربت لتوسيع/طي النص -->
+  <button class="read-more-btn titleright" onclick="toggleText(this)">اقرأ المزيد</button>
+</section>
+
+
+<!-- قسم الأنشطة والفعاليات السياحية -->
+<section class="container">
+    <!-- عنوان القسم -->
+    <h2 class="titleright">الأنشطة و الفعاليات السياحية</h2>      
+    <!-- غلاف السلايدر الخاص بالكروت -->
+    <div class="slider-wrapper">
+        <!-- زر التحريك لليسار في السلايدر -->
+        <button class="slide-btn left">&#10094;</button>
+        <!-- مسار الكروت القابلة للتمرير -->
+        <div class="cards-track">
+            <!-- كرت: جادة عسيب -->
+            <div class="card" data-id="جادة عسيب" data-link="https://www.visitsaudi.com/ar/qassim/attractions/asib-avenue">
+                <!-- أيقونة قلب للمفضلة مع استدعاء دالة المفضلة في جافاسكربت -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <!-- صورة المعلم السياحي -->
+                <img src="images/عسيب ,القصيم.webp" alt="جادة عسيب">
+                <!-- جسم الكرت: عنوان + نص + زر -->
+                <div class="card-body">
+                    <div class="card-title">جادة عسيب </div>
+                    <div class="card-text">تقدم جادة عسيب تجربة مميزة في مدينة بريدة النابضة بالحياة جادة عسيب هي وجهتك المثالية في بريدة.</div>
+                    <!-- زر (رابط) للحجز -->
+                    <a href="https://www.visitsaudi.com/ar/qassim/attractions/asib-avenue" class="btn"> احجز الان</a>
+                </div>
+            </div>
+        
+            <!-- كرت: بيت البسام التراثي -->
+            <div class="card" data-id="بيت البسام التراثي" data-link="https://www.visitsaudi.com/ar/qassim/attractions/al-bassam-heritage-house">
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/بيت البسام التراثي .القصيم.webp" alt="بيت البسام التراثي">
+                <div class="card-body">
+                    <div class="card-title">بيت البسام التراثي </div>
+                    <div class="card-text">اكتشف بيت البسام التراثي، احد النماذج الرائعة للعمارة النجدية بالقرب من البوابة الغربية لمدينة عنيزة.</div>
+                    <a href="https://www.visitsaudi.com/ar/qassim/attractions/al-bassam-heritage-house" class="btn"> احجز الان</a>
+                </div>
+            </div>
+
+            <!-- كرت: قرية المذنب التاريخية -->
+            <div class="card" data-id="قرية المذنب التاريخية" data-link="https://www.visitsaudi.com/ar/qassim/attractions/al-mithnab-traditional-village">
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/قريه التراثيه .القصيم.webp" alt="قرية المذنب التاريخية">
+                <div class="card-body">
+                    <div class="card-title">قرية المذنب التاريخية </div>
+                    <div class="card-text">تفوح رائحة العطور العبقة في ممرات قرية المذنب التاريخية، وتُعرّف زوار المكان بتراث القصيم الأصيل.</div>
+                    <a href="https://www.visitsaudi.com/ar/qassim/attractions/al-mithnab-traditional-village" class="btn"> احجز الان</a>
+                </div>
+            </div>
+
+            <!-- كرت: مقصورة الراجحي -->
+            <div class="card" data-id="مقصورة الراجحي" data-link="https://www.visitsaudi.com/ar/qassim/attractions/maqsourat-al-rajhi">
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/مقصورة الراجحي,القصيم.jpg" alt="مقصورة الراجحي">
+                <div class="card-body">
+                    <div class="card-title">مقصورة الراجحي </div>
+                    <div class="card-text">اكتشف أصالة مقصورة الراجحي، مجموعة من البيوت الطينية وسط مزارع النخيل الوارفة جنوب شرق محافظة البكيرية.</div>
+                    <a href="https://www.visitsaudi.com/ar/qassim/attractions/maqsourat-al-rajhi" class="btn"> احجز الان</a>
+                </div>
+            </div>
+
+            <!-- كرت: حديقة الملك خالد -->
+            <div class="card" data-id="حديقة الملك خالد" data-link="http://visitsaudi.com/ar/qassim/attractions/king-khalid-park-in-buraidah">
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/حديقة الملك خالد بريدة.jpg" alt="حديقة الملك خالد">
+                <div class="card-body">
+                    <div class="card-title">حديقة الملك خالد </div>
+                    <div class="card-text">تعد حديقة الملك خالد في بريدة مقصدًا باعثًا على الاسترخاء، حيث المسطحات الخضراء المنعشة.</div>
+                    <a href="http://visitsaudi.com/ar/qassim/attractions/king-khalid-park-in-buraidah" class="btn"> احجز الان</a>
+                </div>
+            </div>
+
+            <!-- كرت: جادة النخيل -->
+            <div class="card" data-id="جادة النخيل" data-link="https://www.visitsaudi.com/ar/qassim/attractions/palms-avenue">
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/سوق المسوكف الشعبي.القصيم.jpg" alt="جادة النخيل">
+                <div class="card-body">
+                    <div class="card-title">جادة النخيل </div>
+                    <div class="card-text">تعد جادة النخيل في عنيزة واحدة من الوجهات الفريدة التي تجمع بين الأصالة والطبيعة الشتوية الهادئة.</div>
+                    <a href="https://www.visitsaudi.com/ar/qassim/attractions/palms-avenue" class="btn"> احجز الان</a>
+                </div>
+            </div>
+
+            <!-- كرت: سوق المسوكف الشعبي -->
+            <div class="card" data-id="سوق المسوكف الشعبي" data-link="https://www.visitsaudi.com/ar/qassim/attractions/al-musawkaf-traditional-market-in-unaizah">
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/جاده النخيل ,القصيم.webp" alt="سوق المسوكف الشعبي">
+                <div class="card-body">
+                    <div class="card-title">سوق المسوكف الشعبي </div>
+                    <div class="card-text">بني سوق المسوكف الشعبي عام 2007م، بمساحة تصل إلى 5,000 متر مربع، ليمثل بوابة عبور إلى تاريخ القصيم.</div>
+                    <a href="https://www.visitsaudi.com/ar/qassim/attractions/al-musawkaf-traditional-market-in-unaizah" class="btn"> احجز الان</a>
+                </div>
+            </div>
+
+            <!-- كرت: متحف الشماسية التراثي -->
+            <div class="card" data-id="متحف الشماسية التراثي" data-link="https://www.visitsaudi.com/ar/qassim/attractions/al-shamsiya-museum-in-qassim">
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/متحف الشماسية,القصيم.webp" alt="متحف الشماسية التراثي">
+                <div class="card-body">
+                    <div class="card-title">متحف الشماسية التراثي </div>
+                    <div class="card-text">بوابة إلى عالم الماضي، يمثل متحف الشماسية أحد أهم معالم محافظة الشماسية بالقصيم.</div>
+                    <a href="https://www.visitsaudi.com/ar/qassim/attractions/al-shamsiya-museum-in-qassim" class="btn"> احجز الان</a>
+                </div>
+            </div>
+
+            <!-- كرت: متحف العقيلات -->
+            <div class="card" data-id="متحف العقيلات" data-link="https://www.visitsaudi.com/ar/qassim/attractions/al-shamsiya-museum-in-qassim">
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/متحف العقيلات,القصيم.webp" alt="متحف العقيلات">
+                <div class="card-body">
+                    <div class="card-title">متحف العقيلات </div>
+                    <div class="card-text">لا يمكنك أن تعرف تاريخ منطقة دون زيارة متاحفها وأماكنها التاريخية.</div>
+                    <a href="https://www.aloqilat.com/%D9%85%D8%AA%D8%AD%D9%81-%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D9%84%D8%A7%D8%AA/" class="btn"> احجز الان</a>
+                </div>
+            </div>
+
+            <!-- كرت: مقصورة السويلم -->
+            <div class="card" data-id="مقصورة السويلم" data-link="https://www.visitsaudi.com/ar/qassim/attractions/maqsourat-al-sewailim">
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/مقصرة السويلم,القصيم.webp" alt="مقصورة السويلم">
+                <div class="card-body">
+                    <div class="card-title">مقصورة السويلم </div>
+                    <div class="card-text">تُعد مقصورة السويلم من أبرز المعالم التراثية في محافظة البكيرية، حيث تجمع بين أصالة الماضي ورفاهية الحاضر.</div>
+                    <a href="https://www.visitsaudi.com/ar/qassim/attractions/maqsourat-al-sewailim" class="btn"> احجز الان</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- زر التحريك لليمين في السلايدر -->
+        <button class="slide-btn right">&#10095;</button>
+    </div>
+</section>
+
+<!-- قسم أشهر خيارات الإقامة -->
+<section class="container">
+    <!-- عنوان القسم -->
+    <h2 class="titleright">اشهر خيارات الإقامة</h2>      
+    <!-- غلاف السلايدر الخاص بالفنادق -->
+    <div class="slider-wrapper">
+        <!-- زر التحريك لليسار -->
+        <button class="slide-btn left">&#10094;</button>
+        <!-- مسار كروت الفنادق -->
+        <div class="cards-track">
+            <!-- كرت: فندق راديسون بلو القصيم -->
+            <div class="card" data-id="فندق راديسون بلو القصيم" data-link="https://www.radissonhotels.com/ar-ae/booking/room-display?startDate=today&startDateOffsetDays=1&adults%5B%5D=1&children%5B%5D=0&numberNights=2&searchType=pac&promotionCode=STAWIN&hotelCode=SAELQ1">
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/فندق راديسون بلو ,القصيم.avif" alt="فندق راديسون بلو">
+                <div class="card-body">
+                    <div class="card-title"> فندق راديسون بلو</div>
+                    <div class="card-text">فندق 4 نجوم مناسب للزوار الباحثين عن إقامة مريحة في وسط مدينة بريدة</div>
+                    <a href="https://www.radissonhotels.com/ar-ae/booking/room-display?startDate=today&startDateOffsetDays=1&adults%5B%5D=1&children%5B%5D=0&numberNights=2&searchType=pac&promotionCode=STAWIN&hotelCode=SAELQ1" class="btn"> احجز الان</a>
+                </div>
+            </div>
+
+            <!-- كرت: فندق موفنبيك القصيم -->
+            <div class="card" data-id="فندق موفنبيك القصيم" data-link="https://ar.hotelscombined.com/hotels/%D9%81%D9%86%D8%AF%D9%82-%D9%85%D9%88%D9%81%D9%86%D8%A8%D9%8A%D9%83-%D8%A7%D9%84%D9%82%D8%B5%D9%8A%D9%85,%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9%D8%8C-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-p261-h196829/2025-12-06/2025-12-07/2adults;map?ucs=1oaayop&sort=rank_a&fs=mbounds=26.306354256386783,43.8490051791992,26.44876281362884,44.033712820800766">
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/فندق موفنبيك,القصيم.jpg" alt="فندق موڤنبيك القصيم">
+                <div class="card-body">
+                    <div class="card-title">فندق موڤنبيك القصيم </div>
+                    <div class="card-text">فندق فاخر من فئة الخمس نجوم خيار مناسب للعائلات أو من يريد إقامة راقية داخل القصيم</div>
+                    <a href="https://ar.hotelscombined.com/hotels/%D9%81%D9%86%D8%AF%D9%82-%D9%85%D9%88%D9%81%D9%86%D8%A8%D9%8A%D9%83-%D8%A7%D9%84%D9%82%D8%B5%D9%8A%D9%85,%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9%D8%8C-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-p261-h196829/2025-12-06/2025-12-07/2adults;map?ucs=1oaayop&sort=rank_a&fs=mbounds=26.306354256386783,43.8490051791992,26.44876281362884,44.033712820800766" class="btn">احجز الان </a>
+                </div>
+            </div>
+
+            <!-- كرت: Ewaa Express Hotel -->
+            <div class="card" data-id="Ewaa Express Hotel القصيم" data-link="https://www.agoda.com/ar-ae/ewaa-express-hotel-buraydah/hotel/buraydah-sa.html?countryId=74&finalPriceView=1&isShowMobileAppPrice=false&cid=1922861&numberOfBedrooms=&familyMode=false&adults=1&children=0&rooms=1&maxRooms=0&checkIn=2025-12-8&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=-1&showReviewSubmissionEntry=false&currencyCode=SAR&isFreeOccSearch=false&tag=1bb42b9c-ad55-4366-ac4b-2c9a80c68da9&tspTypes=16&los=1&searchrequestid=ada2c54a-6f6d-46ae-a853-2ce115462ee1&ds=vONtEKircb2YVqrx">
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/فندق ايوا ,القصيم.jpg" alt="Ewaa Express Hotel">
+                <div class="card-body">
+                    <div class="card-title">Ewaa Express Hotel </div>
+                    <div class="card-text">فندق عصري من فئة الثلاث نجوم يقع في حي المنتزه  على طريق الملك عبد العزيز بمدينة بريدة </div>
+                    <a href="https://www.agoda.com/ar-ae/ewaa-express-hotel-buraydah/hotel/buraydah-sa.html?countryId=74&finalPriceView=1&isShowMobileAppPrice=false&cid=1922861&numberOfBedrooms=&familyMode=false&adults=1&children=0&rooms=1&maxRooms=0&checkIn=2025-12-8&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=-1&showReviewSubmissionEntry=false&currencyCode=SAR&isFreeOccSearch=false&tag=1bb42b9c-ad55-4366-ac4b-2c9a80c68da9&tspTypes=16&los=1&searchrequestid=ada2c54a-6f6d-46ae-a853-2ce115462ee1&ds=vONtEKircb2YVqrx" class="btn">احجز الان </a>
+                </div>
+            </div>
+
+            <!-- كرت: فندق جولدن توليب بريدة -->
+            <div class="card" data-id="فندق جولدن توليب بريدة" data-link="https://buraidah.goldentulip.com/en-us/?sr=SEO_GOOGLE#The%20Hotel">
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/فندق قولدن ,القصيم.jpg" alt="فندق جولدن توليب بريدة">
+                <div class="card-body">
+                    <div class="card-title">فندق جولدن توليب بريدة  </div>
+                    <div class="card-text">بين الراحة والموقع المتميز بالقرب من مركز المدينة ومطار الأمير نايف بن عبدالعزيز الدولي  </div>
+                    <a href="https://buraidah.goldentulip.com/en-us/?sr=SEO_GOOGLE#The%20Hotel" class="btn">احجز الان </a>
+                </div>
+            </div>
+        
+            <!-- كرت: فندق بيست وسترن -->
+            <div class="card" data-id="فندق بيست وسترن القصيم" data-link="https://www.bestwestern.com/en_US/book/hotels-in-buraidah/best-western-plus-buraidah/propertyCode.76929.html">
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/فندق بيست وستن ,القصيم.jpg" alt="فندق بيست وسترن">
+                <div class="card-body">
+                    <div class="card-title">فندق بيست وسترن  </div>
+                    <div class="card-text">فندق من فئة أربع نجوم يقع في قلب مدينة بريدة بمنطقة القصيم، على طريق الأمير فيصل بن مشعل  </div>
+                    <a href="https://www.bestwestern.com/en_US/book/hotels-in-buraidah/best-western-plus-buraidah/propertyCode.76929.html" class="btn">احجز الان </a>
+                </div>
+            </div>
+
+            <!-- كرت: فندق بودل بريدة -->
+            <div class="card" data-id="فندق بودل بريدة" data-link="https://www.boudlburaydahhotel.com/index.ar.htmlml">
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/فندق بودل,القصيم.jpg" alt="فندق بودل بريدة">
+                <div class="card-body">
+                    <div class="card-title">فندق بودل بريدة  </div>
+                    <div class="card-text">فندق بودل القصيم الحزم بمدينة بريدة بمنطقة القصيم ويُعد وجهة مفضلة للمسافرين من العائلات ورجال الأعمال    </div>
+                    <a href="https://www.agoda.com/ar-ae/boudl-buraydah-apartment/hotel/buraydah-sa.html?countryId=74&finalPriceView=1&isShowMobileAppPrice=false&cid=1922861&numberOfBedrooms=&familyMode=false&adults=1&children=0&rooms=1&maxRooms=0&checkIn=2025-12-8&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=-1&showReviewSubmissionEntry=false&currencyCode=SAR&isFreeOccSearch=false&tag=191f05f2-ed6a-4271-9087-cd7fb003a9c9&tspTypes=16%2C8&los=1&searchrequestid=673d92c5-1291-4b29-a7b5-68aa996861a7&ds=YmFS6pH%2Fh6M53uTb" class="btn">احجز الان </a>
+                </div>
+            </div>
+
+            <!-- كرت: فندق جولدن دلة -->
+            <div class="card" data-id="فندق جولدن دلة القصيم" data-link="https://www.agoda.com/golden-dallah-h78612108/hotel/buraydah-sa.html?cid=1844104&ds=fMlDo4bq7n8dfHzJ">
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/فندق قولدن ,القصيم.jpg" alt="فندق جولدن دلة">
+                <div class="card-body">
+                    <div class="card-title">فندق جولدن دلة  </div>
+                    <div class="card-text">فندق جولدن دلة من أماكن الإقامة الحديثة التي تجمع بين الراحة والموقع المتميز بالقرب من المرافق الحيوية في المدينة.  </div>
+                    <a href="https://www.agoda.com/golden-dallah-h78612108/hotel/buraydah-sa.html?cid=1844104&ds=fMlDo4bq7n8dfHzJ" class="btn">احجز الان </a>
+                </div>
+            </div>
+
+            <!-- كرت: Ramada Hotel & Suites -->
+            <div class="card" data-id="Ramada Hotel & Suites القصيم" data-link="https://ramadaalqassim.com/ar/">
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/فندق رامدا ,القصيم.webp" alt="Ramada Hotel & Suites">
+                <div class="card-body">
+                    <div class="card-title">Ramada Hotel & Suites  </div>
+                    <div class="card-text">(رمادا من ويندام القصيم) هو فندق فاخر من فئة بخدمة الإنترنت اللاسلكي المجاني .  </div>
+                    <a href="https://ramadaalqassim.com/ar/" class="btn">احجز الان </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- زر التحريك لليمين -->
+        <button class="slide-btn right">&#10095;</button>
+    </div>
+</section>
+
+
+<!-- قسم الخريطة التفاعلية -->
+<section>
+    <!-- عنوان القسم -->
+    <h2 class="titleright">الخريطة التفاعلية</h2>
+
+    <!-- غلاف الخريطة والقائمة الجانبية -->
+    <div class="map-wrapper">
+
+        <!-- القائمة الجانبية التي تحتوي كروت الأماكن -->
+        <div class="map-sidebar">
+            <!-- كرت خريطة: بيت البسام التراثي -->
+            <a href="https://www.visitsaudi.com/ar/qassim/attractions/al-bassam-heritage-house" class="card-link">
+                <div class="map-card" data-lat="26.089629918888114" data-lng="43.9672086640602" data-name="بيت البسام التراثي" data-zoom="17">
+                    <img src="images/بيت البسام التراثي .القصيم.webp" alt="بيت البسام التراثي">
+                    <span>بيت البسام التراثي</span>
+                </div>
+            </a>
+            
+            <!-- كرت خريطة: قرية المذنب التاريخية -->
+            <a href="https://www.visitsaudi.com/ar/qassim/attractions/al-mithnab-traditional-village" class="card-link " >
+                <div class="map-card" data-lat="25.86851388410786" data-lng="44.227473423572555" data-name="قرية المذنب التاريخية" data-zoom="15">
+                    <img src="images/قريه التراثيه .القصيم.webp" alt="قرية المذنب التاريخية">
+                    <span>قرية المذنب التاريخية</span>
+                </div>
+            </a>
+            
+            <!-- كرت خريطة: مقصورة الراجحي -->
+            <a href="https://www.visitsaudi.com/ar/qassim/attractions/maqsourat-al-rajhi" class="card-link" >
+                <div class="map-card" data-lat="26.14913845356784" data-lng="43.67045715426879" data-name="مقصورة الراجحي" data-zoom="15">
+                    <img src="images/مقصورة الراجحي,القصيم.jpg" alt="مقصورة الراجحي">
+                    <span>مقصورة الراجحي</span>
+                </div>
+            </a>
+            
+            <!-- كرت خريطة: حديقة الملك خالد -->
+            <a href="http://visitsaudi.com/ar/qassim/attractions/king-khalid-park-in-buraidah" class="card-link" >
+                <div class="map-card" data-lat="26.35270460762695" data-lng="43.958961925441294" data-name="حديقة الملك خالد" data-zoom="13">
+                    <img src="images/حديقة الملك خالد بريدة.jpg" alt="حديقة الملك خالد">
+                    <span>حديقة الملك خالد</span>
+                </div>
+            </a>
+
+            <!-- كرت خريطة: جادة النخيل -->
+            <a href="https://www.visitsaudi.com/ar/qassim/attractions/palms-avenue" class="card-link" >
+                <div class="map-card" data-lat="26.095969085039528" data-lng="43.96945072883566" data-name="جادة النخيل" data-zoom="13">
+                    <img src="images/سوق المسوكف الشعبي.القصيم.jpg" alt="جادة النخيل">
+                    <span>جادة النخيل</span>
+                </div>
+            </a>
+
+            <!-- كرت خريطة: سوق المسوكف التراثي -->
+            <a href="https://www.visitsaudi.com/ar/qassim/attractions/al-musawkaf-traditional-market-in-unaizah" class="card-link" >
+                <div class="map-card" data-lat="26.08907801259713" data-lng="43.96693575241677" data-name="سوق المسوكف التراثي " data-zoom="17">
+                    <img src="images/جاده النخيل ,القصيم.webp" alt="سوق المسوكف التراثي ">
+                    <span>سوق المسوكف التراثي </span>
+                </div>
+            </a>
+
+            <!-- كرت خريطة: متحف الشماسية التراثي -->
+            <a href="https://www.visitsaudi.com/ar/qassim/attractions/al-shamsiya-museum-in-qassim" class="card-link" >
+                <div class="map-card" data-lat="26.327679032443793" data-lng="44.25323479475496" data-name="متحف الشماسية التراثي " data-zoom="13">
+                    <img src="images/متحف الشماسية,القصيم.webp" alt="متحف الشماسية التراثي ">
+                    <span>متحف الشماسية التراثي </span>
+                </div>
+            </a>
+
+            <!-- كرت خريطة: متحف العقيلات -->
+            <a href="https://www.aloqilat.com/%D9%85%D8%AA%D8%AD%D9%81-%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D9%84%D8%A7%D8%AA/" class="card-link" >
+                <div class="map-card" data-lat="26.299057419205205" data-lng="43.994482235233015" data-name="متحف العقيلات " data-zoom="13">
+                    <img src="images/متحف العقيلات,القصيم.webp" alt="متحف العقيلات ">
+                    <span>متحف العقيلات </span>
+                </div>
+            </a>
+
+            <!-- كرت خريطة: مقصورة السويلم -->
+            <a href="https://www.visitsaudi.com/ar/qassim/attractions/maqsourat-al-sewailim" class="card-link">
+                <div class="map-card" data-lat=" 26.152473177992704" data-lng="43.665524423583754" data-name="مقصورة السويلم  " data-zoom="15">
+                    <img src="images/مقصرة السويلم,القصيم.webp" alt="مقصورة السويلم  ">
+                    <span>مقصورة السويلم  </span>
+                </div>
+            </a>
+
+            <!-- كرت خريطة: فندق راديسون بلو -->
+            <a href="https://www.radissonhotels.com/ar-ae/booking/room-display?startDate=today&startDateOffsetDays=1&adults%5B%5D=1&children%5B%5D=0&numberNights=2&searchType=pac&promotionCode=STAWIN&hotelCode=SAELQ1" class="card-link" >  
+                <div class="map-card" data-lat="26.405496357356068" data-lng="43.912904550579746" data-name="فندق راديسون بلو " data-zoom="15">
+                    <img src="images/فندق راديسون بلو ,القصيم.avif" alt="فندق راديسون بلو ">
+                    <span>فندق راديسون بلو </span>
+                </div>
+            </a>
+
+            <!-- كرت خريطة: فندق موڤنبيك القصيم -->
+            <a href="https://ar.hotelscombined.com/hotels/%D9%81%D9%86%D8%AF%D9%82-%D9%85%D9%88%D9%81%D9%86%D8%A8%D9%8A%D9%83-%D8%A7%D9%84%D9%82%D8%B5%D9%8A%D9%85,%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9%D8%8C-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-p261-h196829/2025-12-06/2025-12-07/2adults;map?ucs=1oaayop&sort=rank_a&fs=mbounds=26.306354256386783,43.8490051791992,26.44876281362884,44.033712820800766" class="card-link" >
+                <div class="map-card" data-lat="26.358012532452783" data-lng="43.9678378794136" data-name="فندق موڤنبيك القصيم " data-zoom="15">
+                    <img src="images/فندق موفنبيك,القصيم.jpg" alt="فندق موڤنبيك القصيم ">
+                    <span>فندق موڤنبيك القصيم </span>
+                </div>
+            </a>
+
+            <!-- كرت خريطة: فندق ايوا اكسبريس بريدة -->
+            <a href="https://www.agoda.com/ar-ae/ewaa-express-hotel-buraydah/hotel/buraydah-sa.html?countryId=74&finalPriceView=1&isShowMobileAppPrice=false&cid=1922861&numberOfBedrooms=&familyMode=false&adults=1&children=0&rooms=1&maxRooms=0&checkIn=2025-12-8&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=-1&showReviewSubmissionEntry=false&currencyCode=SAR&isFreeOccSearch=false&tag=1bb42b9c-ad55-4366-ac4b-2c9a80c68da9&tspTypes=16&los=1&searchrequestid=ada2c54a-6f6d-46ae-a853-2ce115462ee1&ds=vONtEKircb2YVqrx" class="card-link">
+                <div class="map-card" data-lat="26.563715486850594" data-lng="43.822321941025336" data-name="فندق ايوا اكسبريس بريدة" data-zoom="15">
+                    <img src="images/فندق ايوا ,القصيم.jpg" alt="فندق ايوا اكسبريس بريدة ">
+                    <span>فندق ايوا اكسبريس بريدة </span>
+                </div>
+            </a>
+
+            <!-- كرت خريطة: فندق جولدن توليب بريدة -->
+            <a href="https://buraidah.goldentulip.com/en-us/?sr=SEO_GOOGLE#The%20Hotel" class="card-link">
+                <div class="map-card" data-lat="26.36375331422905" data-lng="43.9390075659207" data-name="فندق جولدن توليب بريدة " data-zoom="15">
+                    <img src="images/فندق قولدن ,القصيم.jpg" alt="فندق جولدن توليب بريدة ">
+                    <span>فندق جولدن توليب بريدة </span>
+                </div>
+            </a>
+
+            <!-- كرت خريطة: فندق بيست وسترن -->
+            <a href="https://www.bestwestern.com/en_US/book/hotels-in-buraidah/best-western-plus-buraidah/propertyCode.76929.html" class="card-link">
+                <div class="map-card" data-lat="26.362901485590914" data-lng="43.93024372359197" data-name="فندق بيست وسترن " data-zoom="15">
+                    <img src="images/فندق بيست وستن ,القصيم.jpg" alt="فندق بيست وسترن ">
+                    <span>فندق بيست وسترن </span>
+                </div>
+            </a>
+
+            <!-- كرت خريطة: فندق بودل بريدة -->
+            <a href="https://www.agoda.com/ar-ae/boudl-buraydah-apartment/hotel/buraydah-sa.html?countryId=74&finalPriceView=1&isShowMobileAppPrice=false&cid=1922861&numberOfBedrooms=&familyMode=false&adults=1&children=0&rooms=1&maxRooms=0&checkIn=2025-12-8&isCalendarCallout=false&childAges=&numberOfGuest=0&missingChildAges=false&travellerType=-1&showReviewSubmissionEntry=false&currencyCode=SAR&isFreeOccSearch=false&tag=191f05f2-ed6a-4271-9087-cd7fb003a9c9&tspTypes=16%2C8&los=1&searchrequestid=673d92c5-1291-4b29-a7b5-68aa996861a7&ds=YmFS6pH%2Fh6M53uTb" class="card-link">
+                <div class="map-card" data-lat="26.418397312810384" data-lng="43.913596379416" data-name="فندق بودل بريدة" data-zoom="15">
+                    <img src="images/فندق بودل,القصيم.jpg" alt=" فندق بودل بريدة">
+                    <span> فندق بودل بريدة</span>
+                </div>
+            </a>
+
+            <!-- كرت خريطة: جولدن دلة -->
+            <a href="https://www.agoda.com/golden-dallah-h78612108/hotel/buraydah-sa.html?cid=1844104&ds=fMlDo4bq7n8dfHzJ" class="card-link">
+                <div class="map-card" data-lat="26.39113418008338" data-lng="43.91978327941478" data-name="جولدن دلة" data-zoom="15">
+                    <img src="images/جولدن دلة, القصيم.jpg" alt="جولدن دلة">
+                    <span>جولدن دلة</span>
+                </div>
+            </a>
+
+            <!-- كرت خريطة: فندق رامادا -->
+            <a href="https://ramadaalqassim.com/ar/" class="card-link">
+                <div class="map-card" data-lat="26.14935216146176" data-lng="43.652404025433135" data-name="فندق رامادا  ">
+                    <img src="images/فندق رامدا ,القصيم.webp" alt="فندق رامادا" data-zoom="15">
+                    <span>فندق رامادا</span>
+                </div>
+            </a>
+        </div>
+
+        <!-- صندوق الخريطة الفعلي الذي ستظهر فيه خريطة Leaflet -->
+        <div id="map" data-first-zoom="9"></div>
+
+    </div>
+
+
+    <!-- استيراد ملف تنسيقات مكتبة Leaflet الخاصة بالخرائط -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <!-- استيراد ملف جافاسكربت لمكتبة Leaflet للخرائط -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <!-- ربط ملف جافاسكربت الخاص بالخريطة (مشترك بين كل الصفحات) -->
+    <script src="js/map.js"></script>
+
+</section>
+
+<!-- تذييل الموقع (الفوتر) -->
+<footer>
+    <!-- نص حقوق النشر -->
+    <p>&copy; 2025 رحّول - جميع الحقوق محفوظة</p>
+    <!-- روابط شبكات التواصل الاجتماعي -->
+    <div>
+        <a href="#">فيسبوك</a> | 
+        <a href="#">تويتر</a> | 
+        <a href="#">إنستجرام</a>
+    </div>
+</footer>
+
+<!-- ربط ملف جافاسكربت العام للموقع -->
+<script src="script.js"></script>
+</body>
+</html>

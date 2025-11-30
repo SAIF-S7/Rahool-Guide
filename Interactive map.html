@@ -1,0 +1,252 @@
+<!DOCTYPE html> <!-- تعريف نوع المستند بأنه HTML5 -->
+<html lang="ar" dir="rtl"> <!-- بداية صفحة HTML وتحديد أن اللغة عربية والاتجاه من اليمين لليسار -->
+<head> <!-- بداية ترويسة الصفحة -->
+    <meta charset="UTF-8"> <!-- استخدام ترميز UTF-8 لدعم العربية -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- جعل الصفحة متجاوبة مع الشاشات المختلفة -->
+    <title> الخريطة التفاعلية </title> <!-- عنوان الصفحة الذي يظهر في تبويب المتصفح -->
+    <link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيقات الخارجي style.css -->
+</head> <!-- نهاية الترويسة -->
+<body> <!-- بداية جسم الصفحة -->
+
+<!-- Navbar -->
+<nav class="navbar"> <!-- شريط التنقل العلوي للموقع -->
+    <div class="navbar-left"> <!-- الجزء الأيسر من شريط التنقل -->
+       <a href="index.html" class="brand"> <!-- رابط الشعار الذي يعيد المستخدم للصفحة الرئيسية -->
+    <img src="images/logo.png" alt="شعار موقع رحول" style="height: 60px; margin-left: 5px; vertical-align: middle;"> <!-- صورة شعار الموقع مع تنسيق بسيط -->
+    </a> <!-- نهاية رابط الشعار -->
+    
+</div> <!-- نهاية القسم الأيسر من النافبار -->
+
+     <ul class="nav-links"> <!-- قائمة روابط عناصر شريط التنقل -->
+        <li class="dropdown-dest"> <!-- عنصر قائمة يحتوي قائمة منسدلة للوجهات -->
+    <a href="#" id="destBtn">الوجهات</a> <!-- زر فتح القائمة المنسدلة الخاصة بالوجهات -->
+    <ul class="dropdown-menu" id="destMenu"> <!-- القائمة المنسدلة التي تحتوي روابط المدن -->
+        <li><a href="riyadh.html">الرياض</a></li> <!-- رابط صفحة الرياض -->
+        <li><a href="jeddah.html">جدة</a></li> <!-- رابط صفحة جدة -->
+        <li><a href="alula.html">العلا</a></li> <!-- رابط صفحة العلا -->
+        <li><a href="diriyah.html">الدرعية</a></li> <!-- رابط صفحة الدرعية -->
+        <li><a href="abha.html">أبها</a> <a href="View all.html">عرض الكل </a></li> <!-- رابط أبها مع رابط آخر لعرض جميع الوجهات -->
+    </li> <!-- إغلاق عنصر li (يوجد هنا إغلاق زائد لكنه لا يكسر الصفحة غالباً) -->
+    </ul> <!-- نهاية القائمة المنسدلة للوجهات -->
+        <li><a href="Trip planner.html">مخطط الرحلات</a></li> <!-- رابط صفحة مخطط الرحلات -->
+        <li><a href="Interactive map.html">الخريطة التفاعلية</a></li> <!-- رابط صفحة الخريطة التفاعلية (الصفحة الحالية) -->
+        <li ><a href="religious.html">السياحة الدينية</a> <!-- رابط صفحة السياحة الدينية -->
+        <li><a href="#">المراجعات</a></li> <!-- رابط المراجعات (حالياً بدون صفحة مرتبطة حقيقية) -->
+    </ul> <!-- نهاية قائمة روابط النافبار -->
+
+    <!-- زر اللغة وتسجيل الدخول -->
+    <div class="nav-actions"> <!-- حاوية أزرار المفضلة + اللغة + تسجيل الدخول -->
+    <button class="circle-btn" onclick="location.href='favorites.html'"><svg class="fav-icon" viewBox="0 0 24 24" fill="none"> <!-- زر دائرة يفتح صفحة المفضلة مع أيقونة SVG -->
+        <path 
+            d="M12 20.3c-.3-.2-5.9-3.9-8.4-7.4C1.2 9.1 2 5 5.2 3.4c1.7-.9 4-.5 5.5 1.3.3.4.6.7.8 1 .2-.3.5-.6.8-1 1.5-1.9 3.8-2.3 5.5-1.3C22 5 22.8 9.1 20.4 12.9c-2.4 3.5-8.1 7.2-8.4 7.4z"
+            stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/> <!-- مسار رسم أيقونة القلب داخل الـ SVG -->
+        </svg>
+    </button> <!-- نهاية زر المفضلة -->
+        <div class="dropdown"> <!-- حاوية قائمة اللغات المنسدلة -->
+            <button class="dropbtn" id="langBtn">🌐 اللغة</button> <!-- زر فتح قائمة اختيار اللغة -->
+            <div class="dropdown-content" id="langMenu"> <!-- محتوى قائمة اللغات -->
+                <a href="#"> العربية</a> <!-- خيار اللغة العربية -->
+                <a href="#"> English</a> <!-- خيار اللغة الإنجليزية -->
+                <a href="#"> Türkçe</a> <!-- خيار اللغة التركية -->
+            </div> <!-- نهاية محتوى القائمة المنسدلة -->
+        </div> <!-- نهاية حاوية قائمة اللغات -->
+        <button class="login-btn">تسجيل الدخول</button> <!-- زر لتسجيل الدخول -->
+    </div> <!-- نهاية حاوية أزرار النافبار -->
+</nav> <!-- نهاية شريط التنقل -->
+
+
+
+
+
+<section class="interactive-map-page"> <!-- قسم خاص بصفحة الخريطة التفاعلية (لأغراض التنسيق في CSS) -->
+
+
+
+    <!-- حاوية الخريطة الكبيرة -->
+    <div class="map-wrapper map-wrapper-big"> <!-- غلاف الخريطة مع القائمة الجانبية بشكل كبير -->
+
+        <!-- القائمة الجانبية (فوق الخريطة) -->
+        <div class="map-sidebar map-sidebar-big"> <!-- قائمة جانبية تحتوي كروت للمناطق السياحية وتتحكم في الخريطة -->
+
+            <a href="kingabdullah.html" class="card-link"> <!-- رابط كرت مدينة الملك عبدالله الاقتصادية -->
+                <div class="map-card" data-lat="22.45907469636791" data-lng="39.106705755859124" data-name="مدينة الملك عبدالله الاقتصادية" data-zoom="5"> <!-- كرت بخواص إحداثيات للانتقال للخريطة -->
+                    <img src="images/صورة كرت مدينة الملك عبدالله.jpeg" alt="مدينة الملك عبدالله"> <!-- صورة الكرت -->
+                    <span>مدينة الملك عبدالله الاقتصادية</span> <!-- اسم الوجهة الظاهر على الكرت -->
+                </div>
+            </a> <!-- نهاية رابط الكرت -->
+
+            <a href="riyadh.html" class="card-link"> <!-- رابط كرت الرياض -->
+                <div class="map-card" data-lat="24.6947472189698" data-lng="46.77465371462761" data-name="الرياض" data-zoom="5"> <!-- كرت الرياض مع إحداثياتها -->
+                    <img src="images/صورة كرت الرياض.jpeg" alt="الرياض"> <!-- صورة تمثل الرياض -->
+                    <span>الرياض</span> <!-- اسم المدينة -->
+                </div>
+            </a>
+
+            <a href="jeddah.html" class="card-link"> <!-- رابط كرت جدة -->
+                <div class="map-card" data-lat="21.53099913131307" data-lng="39.16533499944172" data-name="جدة" data-zoom="5"> <!-- كرت جدة مع الإحداثيات -->
+                    <img src="images/صورة كرت جدة في الوجهات.jpeg" alt="جدة"> <!-- صورة لجدة -->
+                    <span>جدة</span> <!-- اسم المدينة -->
+                </div>
+            </a>
+
+            <a href="alula.html" class="card-link"> <!-- رابط كرت العلا -->
+                <div class="map-card" data-lat="26.5502644" data-lng="37.9678652" data-name="العُلا" data-zoom="5"> <!-- كرت العلا مع الإحداثيات -->
+                    <img src="images/صورة كرت العلا.jpeg" alt="العُلا"> <!-- صورة للعلا -->
+                    <span>العُلا</span> <!-- اسم المدينة -->
+                </div>
+            </a>
+
+            <a href="abha.html" class="card-link"> <!-- رابط كرت أبها -->
+                <div class="map-card" data-lat="18.24895005598478" data-lng="42.50840649262463" data-name="ابها" data-zoom="5"> <!-- كرت أبها مع الإحداثيات -->
+                    <img src="images/صورة كرت ابها.jpeg" alt="ابها"> <!-- صورة لأبها -->
+                    <span>ابها</span> <!-- اسم المدينة -->
+                </div>
+            </a>
+
+            <a href="diriyah.html" class="card-link"> <!-- رابط كرت الدرعية -->
+                <div class="map-card" data-lat="24.749737204350094" data-lng="46.52404206048548" data-name="الدرعية" data-zoom="5"> <!-- كرت الدرعية مع الإحداثيات -->
+                    <img src="images/صورة كرت الدرعية.jpeg" alt="الدرعية"> <!-- صورة للدرعية -->
+                    <span>الدرعية</span> <!-- اسم المدينة -->
+                </div>
+            </a>
+
+            <a href="taif.html" class="card-link"> <!-- رابط كرت الطائف -->
+                <div class="map-card" data-lat="21.287022901274685" data-lng="40.427705448218674" data-name="الطايف" data-zoom="5"> <!-- كرت الطائف مع الإحداثيات -->
+                    <img src="images/صورة كرت الطائف.jpeg" alt="الطايف"> <!-- صورة للطائف -->
+                    <span>الطايف</span> <!-- اسم المدينة -->
+                </div>
+            </a>
+
+            <a href="Wajhat Al-Bahr Al-Ahmar.html" class="card-link"> <!-- رابط كرت واجهة البحر الأحمر -->
+                <div class="map-card" data-lat="25.513966345835957" data-lng="37.059029723789585" data-name="واجهة البحر الأحمر" data-zoom="5"> <!-- كرت واجهة البحر الأحمر مع الإحداثيات -->
+                    <img src="images/صورة كرت واجهة البحر الأحمر.jpeg" alt="واجهة البحر الأحمر"> <!-- صورة للواجهة البحرية -->
+                    <span>واجهة البحر الأحمر</span> <!-- اسم الوجهة -->
+                </div>
+            </a>
+
+            <a href="mecca.html" class="card-link"> <!-- رابط كرت مكة المكرمة -->
+                <div class="map-card" data-lat="21.425123402181683" data-lng="39.81820479584119" data-name="مكة المكرمة" data-zoom="5"> <!-- كرت مكة مع الإحداثيات -->
+                    <img src="images/صورة كرت مكة.jpeg" alt="مكة المكرمة"> <!-- صورة لمكة -->
+                    <span>مكة المكرمة</span> <!-- اسم المدينة -->
+                </div>
+            </a>
+
+            <a href="medina.html" class="card-link"> <!-- رابط كرت المدينة المنورة -->
+                <div class="map-card" data-lat="24.472214242871996" data-lng="39.61180752969591" data-name="المدينة المنورة" data-zoom="5"> <!-- كرت المدينة مع الإحداثيات -->
+                    <img src="images/صورة كرت المدينة.jpeg" alt="المدينة المنورة"> <!-- صورة للمدينة -->
+                    <span>المدينة المنورة</span> <!-- اسم المدينة -->
+                </div>
+            </a>
+
+
+            <a href="assir.html" class="card-link"> <!-- رابط كرت عسير -->
+                <div class="map-card" data-lat="18.548959897965847" data-lng="42.05440273858904" data-name="عسير" data-zoom="5"> <!-- كرت عسير مع الإحداثيات -->
+                    <img src="images/صورة كرت عسير.jpeg" alt="عسير"> <!-- صورة لعسير -->
+                    <span>عسير</span> <!-- اسم المنطقة -->
+                </div>
+            </a>
+
+            <a href="ahsa.html" class="card-link"> <!-- رابط كرت الأحساء -->
+                <div class="map-card" data-lat="25.38934636212819" data-lng="49.550995269972304" data-name="الأحساء" data-zoom="5"> <!-- كرت الأحساء مع الإحداثيات -->
+                    <img src="images/صورة كرت الأحساء.jpeg" alt="الأحساء"> <!-- صورة للأحساء -->
+                    <span>الأحساء</span> <!-- اسم المدينة -->
+                </div>
+            </a>
+
+            <a href="tabuk.html" class="card-link"> <!-- رابط كرت تبوك -->
+                <div class="map-card" data-lat="28.383498480876973" data-lng="36.567296569914014" data-name="تبوك" data-zoom="5"> <!-- كرت تبوك مع الإحداثيات -->
+                    <img src="images/صورة كرت تبوك.jpeg" alt="تبوك"> <!-- صورة لتبوك -->
+                    <span>تبوك</span> <!-- اسم المدينة -->
+                </div>
+            </a>
+
+            <a href="yanbu.html" class="card-link"> <!-- رابط كرت ينبع -->
+                <div class="map-card" data-lat="24.09078937228593" data-lng="38.05998939957344" data-name="ينبع" data-zoom="5"> <!-- كرت ينبع مع الإحداثيات -->
+                    <img src="images/صورة كرت ينبع.jpeg" alt="ينبع"> <!-- صورة لينبع -->
+                    <span>ينبع</span> <!-- اسم المدينة -->
+                </div>
+            </a>
+
+            <a href="eastregion.html" class="card-link"> <!-- رابط كرت المنطقة الشرقية -->
+                <div class="map-card" data-lat="26.398997582197776" data-lng="50.04499401811736" data-name="المنطقة الشرقية" data-zoom="5"> <!-- كرت المنطقة الشرقية مع الإحداثيات -->
+                    <img src="images/صورة كرت المنطقة الشرقية.jpeg" alt="المنطقة الشرقية"> <!-- صورة للمنطقة الشرقية -->
+                    <span>المنطقة الشرقية</span> <!-- اسم المنطقة -->
+                </div>
+            </a>
+
+            <a href="baha.html" class="card-link"> <!-- رابط كرت الباحة -->
+                <div class="map-card" data-lat="20.012414922850084" data-lng="41.46910084812543" data-name="الباحة" data-zoom="5"> <!-- كرت الباحة مع الإحداثيات -->
+                    <img src="images/صورت كرت الباحة.jpeg" alt="الباحة"> <!-- صورة للباحة -->
+                    <span>الباحة</span> <!-- اسم المدينة -->
+                </div>
+            </a>
+
+            <a href="jazan.html" class="card-link"> <!-- رابط كرت جازان -->
+                <div class="map-card" data-lat="16.88768680696731" data-lng="42.57021431524108" data-name="جازان" data-zoom="5"> <!-- كرت جازان مع الإحداثيات -->
+                    <img src="images/صورت كرت جازان.jpeg" alt="جازان"> <!-- صورة لجازان -->
+                    <span>جازان</span> <!-- اسم المدينة -->
+                </div>
+            </a>
+
+            <a href="hail.html" class="card-link"> <!-- رابط كرت حائل -->
+                <div class="map-card" data-lat="27.513303896586226" data-lng="41.71659410451355" data-name="حائل" data-zoom="5"> <!-- كرت حائل مع الإحداثيات -->
+                    <img src="images/صورت كرت حائل.jpeg" alt="حائل"> <!-- صورة لحائل -->
+                    <span>حائل</span> <!-- اسم المدينة -->
+                </div>
+            </a>
+
+            <a href="jubail.html" class="card-link"> <!-- رابط كرت الجبيل -->
+                <div class="map-card" data-lat="26.95885188575976" data-lng="49.56977201062415" data-name="الجبيل" data-zoom="5"> <!-- كرت الجبيل مع الإحداثيات -->
+                    <img src="images/صورت كرت الجبيل.jpeg" alt="الجبيل"> <!-- صورة للجبيل -->
+                    <span>الجبيل</span> <!-- اسم المدينة -->
+                </div>
+            </a>
+
+            <a href="qassim.html" class="card-link"> <!-- رابط كرت القصيم -->
+                <div class="map-card" data-lat="26.36000500410394" data-lng="43.981595056935326" data-name="القصيم" data-zoom="5"> <!-- كرت القصيم مع الإحداثيات -->
+                    <img src="images/صورة كرت القصيم.jpeg" alt="القصيم"> <!-- صورة للقصيم -->
+                    <span>القصيم</span> <!-- اسم المنطقة -->
+                </div>
+            </a>
+
+            <a href="najran.html" class="card-link"> <!-- رابط كرت نجران -->
+                <div class="map-card" data-lat="17.564818147401247" data-lng="44.22720328402797" data-name="نجران" data-zoom="5"> <!-- كرت نجران مع الإحداثيات -->
+                    <img src="images/صورت كرت نجران.jpeg" alt="نجران"> <!-- صورة لنجران -->
+                    <span>نجران</span> <!-- اسم المدينة -->
+                </div>
+            </a>
+
+        </div> <!-- نهاية القائمة الجانبية التي تحتوي كروت الوجهات -->
+
+        <!-- الخريطة الكبيرة -->
+        <div id="map" class="map-large" data-first-zoom="5"  data-first-lat="21.800498896409213" data-first-lng="46.424815942044845" ></div> <!-- عنصر الخريطة الرئيسية مع إعدادات أولية (المركز والتقريب) -->
+
+    </div> <!-- نهاية غلاف الخريطة الكبيرة مع القائمة الجانبية -->
+
+    <!-- Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" /> <!-- ربط ملف CSS الخاص بمكتبة Leaflet لخرائط تفاعلية -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script> <!-- ربط ملف JavaScript الخاص بمكتبة Leaflet -->
+
+    <!-- ملف الحدود -->
+    <script src="js/saudi-border.js"></script> <!-- استدعاء ملف JavaScript يحتوي على حدود السعودية لرسمها على الخريطة -->
+
+    <!-- ملف الخريطة -->
+    <script src="js/map.js"></script> <!-- استدعاء ملف JavaScript يحتوي منطق تهيئة الخريطة والتفاعل مع الكروت -->
+
+</section> <!-- نهاية قسم صفحة الخريطة التفاعلية -->
+
+<footer class="footer-small"> <!-- تذييل صغير خاص بهذه الصفحة -->
+    <div class="footer-row"> <!-- صف يحتوي محتوى التذييل -->
+        <span>© 2025 الهيئة السعودية للسياحة</span> <!-- نص حقوق الملكية -->
+        <a href="#">فيسبوك </a> <!-- رابط لصفحة فيسبوك (حالياً بدون رابط فعلي) -->
+        <a href="#"> إنستجرام </a> <!-- رابط إنستجرام -->
+        <a href="#"> تويتر</a> <!-- رابط تويتر -->
+        <button class="footer-contact">🎧 اتصل بنا</button> <!-- زر تواصل (يمكن ربطه لاحقاً بنموذج أو وسيلة اتصال) -->
+    </div> <!-- نهاية صف محتوى التذييل -->
+</footer> <!-- نهاية التذييل -->
+
+
+
+<script src="script.js"></script> <!-- استدعاء ملف JavaScript الرئيسي للموقع (القوائم، الأزرار، التفاعلات العامة) -->
+</body> <!-- نهاية جسم الصفحة -->
+</html> <!-- نهاية مستند HTML بالكامل -->

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موسم الخبر</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="navbar-left">
+       <a href="index.html" class="brand">
+    <img src="images/logo.png" alt="شعار موقع رحول" style="height: 60px; margin-left: 5px; vertical-align: middle;">
+    </a>
+    
+</div>
+
+     <ul class="nav-links">
+        <li class="dropdown-dest">
+    <a href="#" id="destBtn">الوجهات</a>
+    <ul class="dropdown-menu" id="destMenu">
+        <li><a href="riyadh.html">الرياض</a></li>
+        <li><a href="jeddah.html">جدة</a></li>
+        <li><a href="alula.html">العلا</a></li>
+        <li><a href="diriyah.html">الدرعية</a></li>
+        <li><a href="abha.html">أبها</a> <a href="View all.html">عرض الكل </a></li>
+    </li>
+    </ul>
+        <li><a href="Trip planner.html">مخطط الرحلات</a></li>
+        <li><a href="Interactive map.html">الخريطة التفاعلية</a></li>
+        <li ><a href="religious.html">السياحة الدينية</a>
+        <li><a href="#">المراجعات</a></li>
+    </ul>
+
+    <!-- زر اللغة وتسجيل الدخول -->
+    <div class="nav-actions">
+    <button class="circle-btn" onclick="location.href='favorites.html'"><svg class="fav-icon" viewBox="0 0 24 24" fill="none">
+        <path 
+            d="M12 20.3c-.3-.2-5.9-3.9-8.4-7.4C1.2 9.1 2 5 5.2 3.4c1.7-.9 4-.5 5.5 1.3.3.4.6.7.8 1 .2-.3.5-.6.8-1 1.5-1.9 3.8-2.3 5.5-1.3C22 5 22.8 9.1 20.4 12.9c-2.4 3.5-8.1 7.2-8.4 7.4z"
+            stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+        <div class="dropdown">
+            <button class="dropbtn" id="langBtn">🌐 اللغة</button>
+            <div class="dropdown-content" id="langMenu">
+                <a href="#"> العربية</a>
+                <a href="#"> English</a>
+                <a href="#"> Türkçe</a>
+            </div>
+        </div>
+        <button class="login-btn">تسجيل الدخول</button>
+    </div>
+</nav>
+
+
+<!-- carousel -->
+<div class="carousel">
+    <!-- عدل مسار الصورة حسب ملفاتك -->
+    <img src="images/صورة موسم الخبر.jpeg" class="active" alt="موسم الخبر" style="height: 750px; object-fit: cover;">
+    <div class="carousel-text">
+        <h2 class="title" style="font-size:60px; font-weight:bold;">موسم الخبر</h2>
+        <p>بحر، أضواء، وواجهة شرقية تنبض بالحياة والفعاليات على شاطئ الخليج.</p>
+    </div>
+</div>
+
+<!-- لمحة -->
+<section class="containerimg flex-containerimg1">
+    <div class="text-content">
+        <h1 class="titleright">ما هو موسم الخبر؟</h1>
+        <p class="titleright">
+            <strong>موسم الخبر</strong> موسم ترفيهي وسياحي يسلّط الضوء على مدينة الخبر كإحدى أجمل مدن
+            الخليج العربي، من خلال فعاليات بحرية، مهرجانات، حفلات، أسواق، وتجارب مطاعم ومقاهي على الواجهة
+            البحرية.  
+            يهدف الموسم إلى إبراز جمال كورنيش الخبر وبرج الخبر والواجهات الحديثة، وتحويل المدينة إلى
+            وجهة رئيسية للعائلات والشباب والزوار من داخل المملكة وخارجها.
+        </p>
+    </div>
+</section>
+
+<!-- متى يُقام -->
+<section class="containerimg flex-containerimg1">
+    <img src="images/متى يُقام موسم الخبر.jpeg" alt="موعد موسم الخبر" class="side-image">
+    <div class="text-content">
+        <h2 class="titleright">متى يُقام موسم الخبر؟</h2>
+        <p class="titleright">يُقام موسم الخبر غالبًا خلال <strong>الخريف والشتاء</strong>، في فترة تمتد لأسابيع متتالية
+ليتيح للزوار الاستمتاع بأجواء ألطف على البحر بعيدًا عن حرارة الصيف. 
+يتم الإعلان عن المواعيد والتفاصيل لكل نسخة عبر المنصات الرسمية للموسم والجهات المنظمة.
+        </p>
+    </div>
+</section>
+
+<!-- روح الخبر البحرية -->
+<section class="containerimg flex-containerimg2">
+    <img src="images/كورنيش الخبر – قلب الموسم.jpeg" alt="كورنيش الخبر" class="side-image">
+    <div class="text-content">
+        <h2 class="titleright">كورنيش الخبر – قلب الموسم</h2>
+        <p class="titleright">
+            كورنيش الخبر هو القلب النابض للموسم، حيث تمتد الفعاليات على طول الواجهة البحرية:
+        </p>
+        <ul class="titleright">
+            <li>ممشى طويل للجلسات والمشي والرياضة.</li>
+            <li>جلسات مفتوحة تطل مباشرة على البحر.</li>
+            <li>أكشاك أطعمة ومقاهي متنقلة.</li>
+            <li>عروض موسيقية خفيفة وأجواء ليلية مضيئة.</li>
+            <li>ألعاب للأطفال ومناطق ترفيه للعائلات.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- الفعاليات الرئيسية -->
+<section class="containerimg flex-containerimg1">
+    <img src="images/أبرز فعاليات موسم الخبر.jpeg" alt="فعاليات موسم الخبر" class="side-image">
+    <div class="text-content">
+        <h2 class="titleright">أبرز فعاليات موسم الخبر</h2>
+        <p class="titleright">
+            يجمع موسم الخبر بين المتعة والترفيه والتسوق في مزيج واحد من الفعاليات، مثل:
+        </p>
+        <ul class="titleright">
+            <li>حفلات غنائية وعروض فنية على مسارح قريبة من البحر.</li>
+            <li>عروض ترفيهية متنقلة في الممشى (استعراضات، شخصيات، موسيقى حية).</li>
+            <li>قرية ترفيهية تضم ألعابًا، أكشاك أكل، ومتاجر صغيرة.</li>
+            <li>أسواق تراثية وحرف يدوية تعكس هوية المنطقة الشرقية.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- الأنشطة البحرية -->
+<section class="containerimg flex-containerimg2">
+    <img src="images/الأنشطة البحرية في موسم الخبر.jpeg" alt="الأنشطة البحرية في موسم الخبر" class="side-image">
+    <div class="text-content">
+        <h2 class="titleright">الأنشطة البحرية في موسم الخبر</h2>
+        <p class="titleright">
+            كون الخبر مدينة بحرية، فإن جزءًا مهمًا من الموسم يركّز على البحر والأنشطة المرتبطة به:
+        </p>
+        <ul class="titleright">
+            <li>رحلات بحرية عند الغروب مع جلسات هادئة على سطح القارب.</li>
+            <li>تجارب دبابات بحرية وقوارب سريعة.</li>
+            <li>أنشطة شاطئية تناسب الشباب والعائلات.</li>
+            <li>جلسات على الرمال أو قرب الموج مع أجواء موسيقية خفيفة.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- الأسواق والتجارب -->
+<section class="containerimg flex-containerimg1">
+        <img src="images/الأسواق والتجارب في موسم الخبر.jpeg" alt="الأسواق والتجارب في موسم الخبر" class="side-image">
+    <div class="text-content">
+        <h2 class="titleright">الأسواق والتجارب في موسم الخبر</h2>
+        <p class="titleright">
+            يوفّر موسم الخبر مساحات للتسوّق والتجارب المتنوعة، منها:
+        </p>
+        <ul class="titleright">
+            <li>أسواق خارجية تعرض منتجات محلية، ملابس، إكسسوارات وهدايا.</li>
+            <li>أركان للحرفيين والحرف اليدوية من المنطقة الشرقية.</li>
+            <li>مناطق خاصة بالمأكولات العالمية والمحلية.</li>
+            <li>فعاليات عائلية وورش خفيفة للأطفال والشباب.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- المطاعم والمقاهي -->
+<section class="containerimg flex-containerimg2">
+    <img src="images/المطاعم والمقاهي في موسم الخبر.jpeg" alt="مطاعم ومقاهي الخبر" class="side-image">
+    <div class="text-content">
+        <h2 class="titleright">المطاعم والمقاهي في موسم الخبر</h2>
+        <p class="titleright">
+            الخبر معروفة أساسًا بمطاعمها وكافيهاتها على البحر، وخلال الموسم تزداد الخيارات:
+        </p>
+        <ul class="titleright">
+            <li>مطاعم بحرية تقدّم أطباقًا من الخليج العربي.</li>
+            <li>مطاعم عالمية بمطابخ متنوعة على الواجهة البحرية.</li>
+            <li>كوفيهات وجلسات خارجية بإطلالات على الكورنيش.</li>
+            <li>عربات طعام (فود تركس) بنكهة شبابية وعصرية.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- تجربة الزائر -->
+<section class="containerimg flex-containerimg1">
+    <div class="text-content">
+        <h2 class="titleright">تجربة الزائر في موسم الخبر</h2>
+        <p class="titleright">
+            زيارة موسم الخبر تعني قضاء وقت ممتع بين البحر والأضواء والفعاليات والكوفيهات، في مدينة
+            <br> تجمع بين هدوء البحر وحيوية الفعاليات. يمكن للعائلة قضاء يوم كامل بين التمشية، الأكل، التسوق،
+            <br> واللعب، بينما يستمتع الشباب بالأجواء الليلية والأنشطة البحرية والمقاهي المطلة على الخليج.
+        </p>
+    </div>
+</section>
+
+<!-- نصائح -->
+<section class="containerimg flex-containerimg1">
+    <div class="text-content">
+        <h2 class="titleright">نصائح للاستمتاع بموسم الخبر</h2>
+        <ul class="titleright">
+            <li>اختيار أوقات المساء أو الصباح الباكر للأنشطة الخارجية على الكورنيش.</li>
+            <li>ارتداء ملابس مريحة ومناسبة للمشي على الواجهة البحرية.</li>
+            <li>حجز المطاعم المطلة على البحر مسبقًا في أوقات الذروة.</li>
+            <li>تخصيص وقت لزيارة أكثر من منطقة في الخبر وعدم الاكتفاء بالكورنيش فقط.</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 رحّول - جميع الحقوق محفوظة</p>
+    <div>
+        <a href="#">فيسبوك</a> | 
+        <a href="#">تويتر</a> | 
+        <a href="#">إنستجرام</a>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

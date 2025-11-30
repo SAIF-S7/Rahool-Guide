@@ -1,0 +1,615 @@
+<!DOCTYPE html> <!-- تعريف نوع المستند HTML5 -->
+<html lang="ar" dir="rtl"> <!-- بداية صفحة HTML، اللغة عربية واتجاه من اليمين لليسار -->
+<head> <!-- رأس الصفحة (معلومات لا تظهر للمستخدم مباشرة) -->
+    <meta charset="UTF-8"> <!-- ترميز الحروف UTF-8 لدعم العربية -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- جعل التصميم متجاوب مع الشاشات -->
+    <title>الأحساء </title> <!-- عنوان الصفحة في المتصفح -->
+    <link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيقات CSS -->
+</head> <!-- نهاية رأس الصفحة -->
+<body> <!-- بداية جسم الصفحة الذي يحتوي على المحتوى -->
+
+<!-- Navbar --> <!-- تعليق يوضح أن هذا القسم خاص بشريط التنقل -->
+<nav class="navbar"> <!-- بداية شريط التنقل العلوي -->
+    <div class="navbar-left"> <!-- جزء يسار النافبار (في الكود) -->
+       <a href="index.html" class="brand"> <!-- شعار الموقع كرابط يعود للصفحة الرئيسية -->
+    <img src="images/logo.png" alt="شعار موقع رحول" style="height: 60px; margin-left: 5px; vertical-align: middle;"> <!-- صورة شعار الموقع -->
+    </a> <!-- نهاية رابط الشعار -->
+    
+</div> <!-- نهاية قسم اليسار في النافبار -->
+
+     <ul class="nav-links"> <!-- قائمة روابط النافبار -->
+        <li class="dropdown-dest"> <!-- عنصر قائمة يحتوي على قائمة منسدلة للوجهات -->
+    <a href="#" id="destBtn">الوجهات</a> <!-- زر الوجهات الذي يفتح القائمة المنسدلة -->
+    <ul class="dropdown-menu" id="destMenu"> <!-- قائمة الوجهات المنسدلة -->
+        <li><a href="riyadh.html">الرياض</a></li> <!-- رابط صفحة الرياض -->
+        <li><a href="jeddah.html">جدة</a></li> <!-- رابط صفحة جدة -->
+        <li><a href="alula.html">العلا</a></li> <!-- رابط صفحة العلا -->
+        <li><a href="diriyah.html">الدرعية</a></li> <!-- رابط صفحة الدرعية -->
+        <li><a href="abha.html">أبها</a> <a href="View all.html">عرض الكل </a></li> <!-- رابط أبها + رابط عرض كل الوجهات -->
+    </li> <!-- إغلاق عنصر القائمة (زائد لكن المتصفح يتجاوزه) -->
+    </ul> <!-- نهاية القائمة المنسدلة للوجهات -->
+        <li><a href="Trip planner.html">مخطط الرحلات</a></li> <!-- رابط صفحة مخطط الرحلات -->
+        <li><a href="Interactive map.html">الخريطة التفاعلية</a></li> <!-- رابط صفحة الخريطة التفاعلية -->
+        <li ><a href="religious.html">السياحة الدينية</a> <!-- رابط صفحة السياحة الدينية -->
+        <li><a href="#">المراجعات</a></li> <!-- رابط صفحة المراجعات (حاليًا فارغ) -->
+    </ul> <!-- نهاية قائمة روابط النافبار -->
+
+    <!-- زر اللغة وتسجيل الدخول --> <!-- تعليق يوضح قسم اللغة وتسجيل الدخول -->
+    <div class="nav-actions"> <!-- قسم الأزرار الإضافية في النافبار -->
+    <button class="circle-btn" onclick="location.href='favorites.html'"><svg class="fav-icon" viewBox="0 0 24 24" fill="none"> <!-- زر المفضلة بشكل دائري -->
+        <path 
+            d="M12 20.3c-.3-.2-5.9-3.9-8.4-7.4C1.2 9.1 2 5 5.2 3.4c1.7-.9 4-.5 5.5 1.3.3.4.6.7.8 1 .2-.3.5-.6.8-1 1.5-1.9 3.8-2.3 5.5-1.3C22 5 22.8 9.1 20.4 12.9c-2.4 3.5-8.1 7.2-8.4 7.4z"
+            stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> <!-- أيقونة قلب SVG للمفضلة -->
+    </button> <!-- نهاية زر المفضلة -->
+        <div class="dropdown"> <!-- قائمة منسدلة لاختيار اللغة -->
+            <button class="dropbtn" id="langBtn">🌐 اللغة</button> <!-- زر فتح قائمة اللغة -->
+            <div class="dropdown-content" id="langMenu"> <!-- محتوى قائمة اللغات -->
+                <a href="#"> العربية</a> <!-- اختيار اللغة العربية -->
+                <a href="#"> English</a> <!-- اختيار اللغة الإنجليزية -->
+                <a href="#"> Türkçe</a> <!-- اختيار اللغة التركية -->
+            </div> <!-- نهاية محتوى قائمة اللغات -->
+        </div> <!-- نهاية حاوية قائمة اللغة -->
+        <button class="login-btn">تسجيل الدخول</button> <!-- زر تسجيل الدخول -->
+    </div> <!-- نهاية قسم أزرار النافبار -->
+</nav> <!-- نهاية شريط التنقل -->
+
+<!-- Carousel --> <!-- تعليق يوضح أن هذا القسم خاص بالسلايدر -->
+<div class="carousel"> <!-- حاوية السلايدر الرئيسي -->
+    <img src="images/الأحساء.webp" class="active" alt="الاحساء " style="height: 750px; object-fit: cover;"> <!-- صورة السلايدر الأولى النشطة -->
+    <div class="carousel-text"><h2 class="titleright title">الاحساء </h2><p>الأحساء هي واحة تاريخية في شرق السعودية تشتهر بعيونها المائية ونخيلها الوفيرة وتراثها العريق </p>  </div> <!-- نص فوق السلايدر يصف الأحساء -->
+</div> <!-- نهاية حاوية السلايدر -->
+
+<section class="container"> <!-- قسم عن الأحساء داخل حاوية عامة -->
+  <h1 class="titleright">عن الأحساء</h1> <!-- عنوان القسم: عن الأحساء -->
+  <p class="titleright read-more-text"> <!-- فقرة قابلة للتمديد بزر "اقرأ المزيد" -->
+    <br>      هي عبارة عن واحة زراعية شاسعة تحيط بها الصحراء الممّتدة. يوجد بها حوالي أربعة ملايين نخلة <!-- وصف مختصر للأحساء -->
+    <br> تنتج ألذ أنواع التمور في العالم وهو "الخلاص". تتميز الأحساء بطبيعتها الخلابة.  <!-- سطر إضافي من الوصف -->
+    <span class="dots">...</span> <!-- نقاط تظهر قبل فتح المزيد من النص -->
+    <span class="more"> <!-- النص الإضافي الذي يظهر عند الضغط على اقرأ المزيد -->
+             وخصوبة اراضيها 
+      <br> ووفرة عيونها الجوفية ومياهها العذبة <!-- وصف للعيون الجوفية والمياه -->
+      ومواقعها التاريخية التي تقف شاهدة على تاريخ حضارات كثيرة. <!-- وصف للمواقع التاريخية -->
+    </span> <!-- نهاية النص الإضافي -->
+  </p> <!-- نهاية الفقرة -->
+  <button class="read-more-btn titleright" onclick="toggleText(this)">اقرأ المزيد</button> <!-- زر لعرض/إخفاء النص الإضافي -->
+</section> <!-- نهاية قسم عن الأحساء -->
+
+
+<!-- أبرزالفعاليات --> <!-- تعليق يوضح قسم أبرز الفعاليات -->
+<section class="container"> <!-- بداية قسم أبرز الفعاليات -->
+    <h2 class="titleright">أبرزالفعاليات</h2>      <!-- عنوان قسم أبرز الفعاليات -->
+    <div class="slider-wrapper"> <!-- حاوية السلايدر للكروت -->
+        <!-- زر التحريك لليسار --> <!-- تعليق يوضح زر السهم لليسار -->
+        <button class="slide-btn left">&#10094;</button> <!-- زر تحريك السلايدر لليسار -->
+        <!-- مسار الكروت --> <!-- تعليق يوضح حاوية بطاقات الفعاليات -->
+        <div class="cards-track"> <!-- حاوية لبطاقات الفعاليات داخل السلايدر -->
+
+        <div class="card" data-id="غرفة الاحساء"
+             data-link="https://www.hcci.org.sa/events/%d9%88%d8%b1%d8%b4%d8%a9-%d8%b9%d9%85%d9%84%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d9%8a%d9%81-%d8%a8%d8%ae%d8%af%d9%85%d8%a9-%d8%a7%d9%84%d8%aa%d8%a3%d9%87%d9%8a%d9%84-%d9%88%d8%a2%d9%84%d9%8a%d8%a9-%d8%a7/"> <!-- بطاقة فعالية غرفة الأحساء مع بيانات مخصصة -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة قلب لإضافة الفعالية للمفضلة -->
+            <img src="images/غرفة الاحساء.jpg" alt="التعريف بخدمة التأهيل"> <!-- صورة تخص الفعالية -->
+            <div class="card-body"> <!-- جسم البطاقة (المحتوى النصي) -->
+                <div class="card-title">التعريف بخدمة التأهيل</div> <!-- عنوان الفعالية -->
+                <div class="card-text">
+                    بتنظيم من غرفة الأحساء ممثلة بإدارة اللجان القطاعية وبالتعاون مع وزارة البلديات والإسكان التعريف بخدمة التأهيل آلية التقديم عبر منصة بلدي أعمال  <!-- وصف الفعالية -->
+                </div>
+                <a href="https://www.hcci.org.sa/events/%d9%88%d8%b1%d8%b4%d8%a9-%d8%b9%d9%85%d9%84%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d9%8a%d9%81-%d8%a8%d8%ae%d8%af%d9%85%d8%a9-%d8%a7%d9%84%d8%aa%d8%a3%d9%87%d9%8a%d9%84-%d9%88%d8%a2%d9%84%d9%8a%d8%a9-%d8%a7/" target="_blank" class="btn">احجز الأن</a> <!-- زر حجز الفعالية -->
+            </div> <!-- نهاية محتوى البطاقة -->
+        </div> <!-- نهاية بطاقة الفعالية الأولى -->
+
+        <div class="card" data-id="رحله الى كهف القارة"
+             data-link="https://www.ootlah.com/ar/attractions-saephof-oth2577-algarah-or-judas-caves-trip.html"> <!-- بطاقة رحلة إلى كهف القارة -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة مفضلة -->
+            <img src="images/كهف القارة.jpeg" alt="رحله الى كهف القارة "> <!-- صورة للفعالية -->
+            <div class="card-body"> <!-- محتوى البطاقة النصي -->
+                <div class="card-title">رحله الى كهف القارة</div> <!-- عنوان الفعالية -->
+                <div class="card-text">
+                    استمتع معنا بجولة مثالية في كهف القاره تجعلك تعرف المزيد عن ثقافة المدينة. مساحة جميلة للاستمتاع بالطبيعة والاستلهام من المواقع والثقافة الرائعة. سوف تستمتع بقضاء الوقت. <!-- وصف الفعالية -->
+                </div>
+                <a href="https://www.ootlah.com/ar/attractions-saephof-oth2577-algarah-or-judas-caves-trip.html" target="_blank" class="btn">احجز الأن</a> <!-- رابط حجز الرحلة -->
+            </div> <!-- نهاية محتوى البطاقة -->
+        </div>  <!-- نهاية بطاقة رحلة كهف القارة -->
+
+        <div class="card" data-id="اكستريم ليز"
+             data-link="https://www.ootlah.com/ar/attractions-saephof-oth5911-xtreme-laser-ticket-in-al-othaim-mall-al-ahsa.html"> <!-- بطاقة فعالية إكستريم ليز -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- زر مفضلة -->
+            <img src="images/اكستريم ليز.jpeg" alt="إكستريم ليز"> <!-- صورة للفعالية -->
+            <div class="card-body"> <!-- محتوى البطاقة -->
+                <div class="card-title">إكستريم ليز</div> <!-- عنوان الفعالية -->
+                <div class="card-text">
+                    اجمع أصدقاءك وعائلتك للاستمتاع بإكستريم ليزر ودع مستوى الإثارة الخاص بك يذهب بعيدًا مع هذه اللعبة المميزة، ولكن أولاً ارتدي سترة الأمان الخاصة بك واحصل على سلاحك الدخول <!-- وصف الفعالية -->
+                </div>
+                <a href="https://www.ootlah.com/ar/attractions-saephof-oth5911-xtreme-laser-ticket-in-al-othaim-mall-al-ahsa.html" target="_blank" class="btn">احجز الأن</a> <!-- زر الحجز -->
+            </div> <!-- نهاية محتوى البطاقة -->
+        </div>  <!-- نهاية بطاقة إكستريم ليز -->
+
+        <div class="card" data-id="مهرجان تمور الأحساء"
+             data-link="https://alhasa.gov.sa/ar/Pages/DatesMarketingGuide.aspx"> <!-- بطاقة مهرجان تمور الأحساء -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- مفضلة -->
+            <img src="images/مهرجان تمور الأحساء المصنعة.jpg" alt="مهرجان تمور الأحساء المصنعة"> <!-- صورة المهرجان -->
+            <div class="card-body"> <!-- نص البطاقة -->
+                <div class="card-title">مهرجان تمور الأحساء المصنعة</div> <!-- عنوان المهرجان -->
+                <div class="card-text">
+                    استمتعوا بتجربة استثنائية تجمع بين عبق التراث وأصالة تمور الأحساء، مع لمسات من الابتكار تبرز الهوية الثقافية والتاريخية لهذا الإرث العريق. <!-- وصف المهرجان -->
+                </div>
+                <a href="https://alhasa.gov.sa/ar/Pages/DatesMarketingGuide.aspx" target="_blank" class="btn">احجز الأن</a> <!-- زر الحجز -->
+            </div> <!-- نهاية محتوى البطاقة -->
+        </div> <!-- نهاية بطاقة مهرجان التمور -->
+        
+        <div class="card" data-id="مدينة جواثا السياحية"
+             data-link="https://jawathacity-tickets.com/%D8%AA%D8%B0%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D8%AE%D9%88%D9%84"> <!-- بطاقة مدينة جواثا -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- مفضلة -->
+            <img src="images/مدينة جواثا السياحية.jpg" alt="مدينة جواثا السياحية"> <!-- صورة جواثا -->
+            <div class="card-body"> <!-- محتوى جواثا -->
+                <div class="card-title">مدينة جواثا السياحية</div> <!-- عنوان المدينة السياحية -->
+                <div class="card-text">
+                    إذ كانت من أوائل الأماكن التي اُستُقِر فيها بالمنطقة الشرقية، وذلك ما قبل الإسلام، إذ احتوت على أدوات حجرية صغيرة الحجم <!-- وصف تاريخي لجواثا -->
+                </div>
+                <a href="https://jawathacity-tickets.com/%D8%AA%D8%B0%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D8%AE%D9%88%D9%84" target="_blank" class="btn">احجز الان</a> <!-- زر الحجز -->
+            </div> <!-- نهاية محتوى البطاقة -->
+        </div> <!-- نهاية بطاقة جواثا -->
+
+        <div class="card" data-id="سفاري على البحيرة الصفراء"
+             data-link="https://www.ootlah.com/ar/attractions-saephof-oth5226-have-a-unique-experience-in-safari-tour.html"> <!-- بطاقة سفاري على البحيرة الصفراء -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة مفضلة -->
+            <img src="images/سفاري على البحيرة الصفراء في الأحساء.jpg" alt="سفاري  على البحيرة الصفراء في الأحساء"> <!-- صورة للسفاري -->
+            <div class="card-body"> <!-- محتوى البطاقة -->
+                <div class="card-title">سفاري على البحيرة الصفراء في الأحساء</div> <!-- عنوان النشاط -->
+                <div class="card-text">
+                    ستتمتع بجولة بسيارات الدفع الرباعي (الجيوب) مع مرشد وسائق محترف في صحراء الأحساء الذهبية استمتع بجلسة رائعة على البحيرة الصفراء <!-- وصف تجربة السفاري -->
+                </div>
+                <a href="https://www.ootlah.com/ar/attractions-saephof-oth5226-have-a-unique-experience-in-safari-tour.html" target="_blank" class="btn">احجز الان</a> <!-- زر حجز السفاري -->
+            </div> <!-- نهاية محتوى البطاقة -->
+        </div> <!-- نهاية بطاقة السفاري -->
+
+        <div class="card" data-id="جولة في حي الكوت"
+             data-link="https://www.ootlah.com/ar/attractions-saephof-oth2972-el-ahsaa-tour-in-el-koot-district-with-lunch.html"> <!-- بطاقة جولة حي الكوت -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- مفضلة -->
+            <img src="images/جولة في حي الكوت.jpg" alt="جولة في حي الكوت"> <!-- صورة للجولة -->
+            <div class="card-body"> <!-- محتوى البطاقة -->
+                <div class="card-title">جولة في حي الكوت</div> <!-- العنوان -->
+                <div class="card-text">
+                    استمتع بجولة في حي الكوت القديم وزيارة العديد من الأماكن السياحية وتناول الغداء في أحد المطاعم التراثية. ابدأ جولتك بالإنتقال إلى حي الكوت القديم. <!-- وصف الجولة -->
+                </div>
+                <a href="https://www.ootlah.com/ar/attractions-saephof-oth2972-el-ahsaa-tour-in-el-koot-district-with-lunch.html" target="_blank" class="btn">احجز الان</a> <!-- زر الحجز -->
+            </div> <!-- نهاية المحتوى -->
+        </div> <!-- نهاية بطاقة حي الكوت -->
+        
+        <div class="card" data-id="ركوب الخيل"
+             data-link="https://www.ootlah.com/ar/attractions-saephof-oth4565-horse-riding-lessons-in-al-ahsa.html"> <!-- بطاقة ركوب الخيل -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- مفضلة -->
+            <img src="images/دروس ركوب الخيل العربي في الاحساء.jpg" alt="دروس ركوب الخيل العربي في الاحساء"> <!-- صورة ركوب الخيل -->
+            <div class="card-body"> <!-- جسم البطاقة -->
+                <div class="card-title">دروس ركوب الخيل العربي في الاحساء</div> <!-- عنوان النشاط -->
+                <div class="card-text">
+                    في أي وقت تريد أن تتعلم كيفية ركوب الخيل؟ ها هي فرصتك لإتقان ركوب الخيل. مدربونا المحبوبون موجودون هنا لتعليمك اساسيات ركوب الخيل العربي <!-- وصف الدروس -->
+                </div>
+                <a href="https://www.ootlah.com/ar/attractions-saephof-oth4565-horse-riding-lessons-in-al-ahsa.html" target="_blank" class="btn">احجز الان</a> <!-- زر الحجز -->
+            </div> <!-- نهاية محتوى البطاقة -->
+        </div>         <!-- نهاية بطاقة ركوب الخيل -->
+
+     </div> <!-- نهاية حاوية بطاقات الفعاليات -->
+
+        <!-- زر التحريك لليمين --> <!-- تعليق يوضح زر السهم لليمين -->
+        <button class="slide-btn right">&#10095;</button> <!-- زر لتحريك السلايدر لليمين -->
+    </div> <!-- نهاية حاوية السلايدر -->
+</section> <!-- نهاية قسم أبرز الفعاليات -->
+
+<!-- الانشطة السياحية--> <!-- تعليق يوضح أن القسم للأنشطة السياحية -->
+<section class="container"> <!-- قسم الأنشطة السياحية -->
+    <h2 class="titleright">الانشطة السياحية </h2>      <!-- عنوان قسم الأنشطة -->
+    <div class="slider-wrapper"> <!-- حاوية السلايدر -->
+        <!-- زر التحريك لليسار --> <!-- سهم لليسار -->
+        <button class="slide-btn left">&#10094;</button> <!-- زر السهم لليسار -->
+        <!-- مسار الكروت --> <!-- حاوية بطاقات الأنشطة -->
+        <div class="cards-track"> <!-- مسار البطاقات -->
+
+        <div class="card" data-id="بحيرة الأصفر"
+             data-link="https://saudipedia.com/article/10511/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7/%D8%A8%D9%8A%D8%A6%D8%A9/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D8%B5%D9%81%D8%B1"> <!-- بطاقة بحيرة الأصفر -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة مفضلة -->
+            <img src="images/بحيرة الأصفر.webp" alt="بحيرة الأصفر"> <!-- صورة بحيرة الأصفر -->
+            <div class="card-body"> <!-- محتوى البطاقة -->
+                <div class="card-title">بحيرة الأصفر</div> <!-- عنوان البطاقة -->
+                <div class="card-text">
+                    وسط الكثبان الرملية الذهبية وفي مشهد ساحر، تظهر بحيرة الأصفر، التي تكونت بفعل الأمطار الموسمية طوال عقود، وتُسمى محليًا (كحل الصيف وبياض الشتاء) بسبب تغير لونها حسب الفصول <!-- وصف البحيرة -->
+                </div>
+                <a href="https://saudipedia.com/article/10511/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7/%D8%A8%D9%8A%D8%A6%D8%A9/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D8%B5%D9%81%D8%B1" target="_blank" class="btn">اعرف المزيد</a> <!-- زر اعرف المزيد -->
+            </div> <!-- نهاية المحتوى -->
+        </div> <!-- نهاية البطاقة -->
+
+        <div class="card" data-id="بيت البيعة"
+             data-link="https://www.bayut.sa/blog/%D8%A7%D9%83%D8%AA%D8%B4%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A8%D9%8A%D8%B9%D8%A9/"> <!-- بطاقة بيت البيعة -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- مفضلة -->
+            <img src="images/بيت البيعة.jpg" alt="بيت البيعة"> <!-- صورة بيت البيعة -->
+            <div class="card-body"> <!-- محتوى البطاقة -->
+                <div class="card-title">بيت البيعة</div> <!-- عنوان البيت -->
+                <div class="card-text">
+                    قصة الولاء والطراز المعماري العريق في عهد الدولة السعودية الأولى. يقع هذا البيت في حي الروضة بحي الكوت، وقد شهد مبايعة أهل الأحساء للملك عبدالعزيز آل سعود ليلة الخامس من جمادى الآخرة عام 1331هـ <!-- وصف البيت -->
+                </div>
+                <a href="https://www.bayut.sa/blog/%D8%A7%D9%83%D8%AA%D8%B4%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A8%D9%8A%D8%B9%D8%A9/" target="_blank" class="btn">اعرف المزيد</a> <!-- زر اعرف المزيد -->
+            </div> <!-- نهاية المحتوى -->
+        </div> <!-- نهاية البطاقة -->
+
+        <div class="card" data-id="جبل القارة"
+             data-link="https://fokharia.sa/landmarks_places/%d8%ac%d8%a8%d9%84-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%a9/"> <!-- بطاقة جبل القارة -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- مفضلة -->
+            <img src="images/جبل القارة.jpeg" alt="جبل القارة"> <!-- صورة جبل القارة -->
+            <div class="card-body"> <!-- محتوى البطاقة -->
+                <div class="card-title">جبل القارة</div> <!-- عنوان الجبل -->
+                <div class="card-text">
+                    اكتشف الكهوف الآسرة في جبل القارة، التي تشكلت عبر قرون بفعل عوامل طبيعية مثل إذابة الصخور القابلة للذوبان، والتآكل، وفوالق الزلازل. تتميز هذه الكهوف بـ28 ممرًا طوليًا شاهقًا تمتد لمسافة 1.5 كيلومتر. <!-- وصف الجبل والكهوف -->
+                </div>
+                <a href="https://fokharia.sa/landmarks_places/%d8%ac%d8%a8%d9%84-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%a9/" target="_blank" class="btn">اعرف المزيد</a> <!-- زر اعرف المزيد -->
+            </div> <!-- نهاية المحتوى -->
+        </div>        <!-- نهاية البطاقة -->
+
+        <div class="card" data-id="قلعة الحرفيين"
+             data-link="https://aawsat.com/home/article/3857261/%C2%AB%D9%82%D9%84%D8%B9%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D9%81%D9%8A%D9%8A%D9%86%C2%BB-%D8%B5%D8%B1%D8%AD-%D9%8A%D8%AD%D9%81%D8%B8-%D8%AD%D9%90%D8%B1%D9%8E%D9%81-%D8%A7%D9%84%D8%A3%D8%AD%D8%B3%D8%A7%D8%A1-%D9%85%D9%86-%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D9%84"> <!-- بطاقة قلعة الحرفيين -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- مفضلة -->
+            <img src="images/قلعة الحرفيين.jpg" alt="قلعة الحرفيين"> <!-- صورة القلعة -->
+            <div class="card-body"> <!-- محتوى البطاقة -->
+                <div class="card-title">قلعة الحرفيين</div> <!-- عنوان القلعة -->
+                <div class="card-text">
+                    إحدى أهم معالم مدينة الأحساء، وتأتي امتداداً لانضمامها لشبكة المدن الإبداعية بمنظمة اليونسكو العالمية في المجال الإبداعي الخاص بالحرف اليدوية والفنون الشعبية تتميز قلعة الحرفيين بتصميمها الأخاذ المستمد من العمارة الأحسائية. <!-- وصف القلعة -->
+                </div>
+                <a href="https://aawsat.com/home/article/3857261/%C2%AB%D9%82%D9%84%D8%B9%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D9%81%D9%8A%D9%8A%D9%86%C2%BB-%D8%B5%D8%B1%D8%AD-%D9%8A%D8%AD%D9%81%D8%B8-%D8%AD%D9%90%D8%B1%D9%8E%D9%81-%D8%A7%D9%84%D8%A3%D8%AD%D8%B3%D8%A7%D8%A1-%D9%85%D9%86-%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D9%84" target="_blank" class="btn">اعرف المزيد</a> <!-- زر اعرف المزيد -->
+            </div> <!-- نهاية المحتوى -->
+        </div> <!-- نهاية البطاقة -->
+
+        <div class="card" data-id="قصر صاهود التاريخي"
+             data-link="https://also3odyah.com/%d8%a7%d9%83%d8%aa%d8%b4%d9%81-%d9%82%d8%b5%d8%b1-%d8%b5%d8%a7%d9%87%d9%88%d8%af-%d8%a7%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae%d9%8a/"> <!-- بطاقة قصر صاهود -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- مفضلة -->
+            <img src="images/قصر صاهود التاريخي.jpeg" alt="قصر صاهود التاريخي"> <!-- صورة القصر -->
+            <div class="card-body"> <!-- محتوى البطاقة -->
+                <div class="card-title">قصر صاهود التاريخي</div> <!-- عنوان القصر -->
+                <div class="card-text">
+                    شُرع في بناء قصر صاهود في الأحساء عام 1790م وانتهى عام 1800م، وسُميّ بصاهود نسبةً لمدفع كبير كان منصوبًا فيه، وشكّل القصر حصنًا منيعًا ضد الأخطار الخارجية، بسوره المنيع المهيب، وسبعة أبراج دائرية للمراقبة <!-- وصف القصر -->
+                </div>
+                <a href="https://also3odyah.com/%d8%a7%d9%83%d8%aa%d8%b4%d9%81-%d9%82%d8%b5%d8%b1-%d8%b5%d8%a7%d9%87%d9%88%d8%af-%d8%a7%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae%d9%8a/" target="_blank" class="btn">اعرف المزيد</a> <!-- زر اعرف المزيد -->
+            </div> <!-- نهاية المحتوى -->
+        </div> <!-- نهاية البطاقة -->
+
+        <div class="card" data-id="قصر إبراهيم"
+             data-link="https://www.bayut.sa/blog/%D8%A7%D9%83%D8%AA%D8%B4%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A/"> <!-- بطاقة قصر إبراهيم -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- مفضلة -->
+            <img src="images/قصر إبراهيم.jpeg" alt="قصر إبراهيم"> <!-- صورة القصر -->
+            <div class="card-body"> <!-- محتوى البطاقة -->
+                <div class="card-title">قصر إبراهيم</div> <!-- عنوان القصر -->
+                <div class="card-text">
+                    شُرع في بناء قصر صاهود في الأحساء عام 1790م وانتهى عام 1800م، وسُميّ بصاهود نسبةً لمدفع كبير كان منصوبًا فيه، وشكّل القصر حصنًا منيعًا ضد الأخطار الخارجية، بسوره المنيع المهيب، وسبعة أبراج دائرية للمراقبة <!-- نص مكرر كوصف -->
+                </div>
+                <a href="https://www.bayut.sa/blog/%D8%A7%D9%83%D8%AA%D8%B4%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A/" target="_blank" class="btn">اعرف المزيد</a> <!-- زر اعرف المزيد -->
+            </div> <!-- نهاية المحتوى -->
+        </div> <!-- نهاية البطاقة -->
+
+     </div> <!-- نهاية مسار بطاقات الأنشطة -->
+
+        <!-- زر التحريك لليمين --> <!-- سهم لليمين -->
+        <button class="slide-btn right">&#10095;</button> <!-- زر تحريك لليمين -->
+    </div> <!-- نهاية حاوية السلايدر -->
+</section> <!-- نهاية قسم الأنشطة السياحية -->
+
+
+<!-- اشهر خيارات الإقامة --> <!-- تعليق لقسم خيارات الإقامة -->
+<section class="container"> <!-- قسم خيارات الإقامة -->
+    <h2 class="titleright">اشهر خيارات الإقامة </h2>      <!-- عنوان القسم -->
+    <div class="slider-wrapper"> <!-- حاوية السلايدر -->
+        <!-- زر التحريك لليسار --> <!-- سهم لليسار -->
+        <button class="slide-btn left">&#10094;</button> <!-- زر يسار -->
+        <!-- مسار الكروت --> <!-- حاوية بطاقات الفنادق -->
+        <div class="cards-track"> <!-- مسار البطاقات -->
+
+        <div class="card" data-id="فندق سموير الأحساء"
+             data-link="https://www.booking.com/hotel/sa/somewhere-bliss-al-ahsa.ar.html?aid=325251&label=somewhere-bliss-al-ahsa-E0D28ZOD2MVxsuxy7DBkpAS438051948628%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-449972051404%3Alp9076731%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YXL5GV3cgz10cbuxf2iLPDA&sid=a8ce1a17506792d12181d99e01ea77ff&dest_id=-3091837&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763709488&srpvid=385d334f60b4026c&type=total&ucfs=1&"> <!-- بطاقة فندق سموير -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- مفضلة -->
+            <img src="images/فندق سموير الأحساء.jpg" alt="فندق سموير الأحساء"> <!-- صورة الفندق -->
+            <div class="card-body"> <!-- محتوى البطاقة -->
+                <div class="card-title">فندق سموير الأحساء </div> <!-- اسم الفندق -->
+                <div class="card-text">
+                    يوفر فندق وشقق سموير الأحساء غرفاً في الأحساء، ويُقدم هذا الفندق المصنف 5 نجوم تجربة سبا مع حوض استحمام ساخن ومركزاً للياقة البدنية، فيما تتوفر مواقف خاصة للسيارات في الموقع وخدمة الواي فاي مجاناً. <!-- وصف الفندق -->
+                </div>
+                <a href="https://www.booking.com/hotel/sa/somewhere-bliss-al-ahsa.ar.html?aid=325251&label=somewhere-bliss-al-ahsa-E0D28ZOD2MVxsuxy7DBkpAS438051948628%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-449972051404%3Alp9076731%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YXL5GV3cgz10cbuxf2iLPDA&sid=a8ce1a17506792d12181d99e01ea77ff&dest_id=-3091837&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763709488&srpvid=385d334f60b4026c&type=total&ucfs=1&" target="_blank" class="btn">احجز الان </a> <!-- زر حجز الفندق -->
+            </div> <!-- نهاية المحتوى -->
+        </div> <!-- نهاية بطاقة الفندق -->
+
+        <div class="card" data-id="بريرا الاحساء"
+             data-link="https://www.booking.com/hotel/sa/braira-al-ahsa.ar.html?aid=325250&label=al-ahsa-nhUMBbAmAffoFha8PZw_KwS393520136844%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-347011846950%3Alp9076731%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&dest_id=900040985&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763709913&srpvid=79a13429df8f014d&type=total&ucfs=1&"> <!-- بطاقة فندق بريرا -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- مفضلة -->
+            <img src="images/يريرا الاحساء.jpg" alt="بريرا الأحساء"> <!-- صورة الفندق -->
+            <div class="card-body"> <!-- محتوى البطاقة -->
+                <div class="card-title"> بريرا الأحساء</div> <!-- اسم الفندق -->
+                <div class="card-text">
+                    ويتميز بمسبح خارجي ومركز للياقة البدنية ومطعم وبار. يوفر هذا الفندق المصنف 4 نجوم واي فاي مجاني، وخدمة الغرف، ومكتب استقبال يعمل على مدار الساعة. <!-- وصف الفندق -->
+                </div>
+                <a href="https://www.booking.com/hotel/sa/braira-al-ahsa.ar.html?aid=325250&label=al-ahsa-nhUMBbAmAffoFha8PZw_KwS393520136844%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-347011846950%3Alp9076731%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&dest_id=900040985&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763709913&srpvid=79a13429df8f014d&type=total&ucfs=1&" target="_blank" class="btn">احجز الان </a>          <!-- زر حجز الفندق -->
+            </div> <!-- نهاية المحتوى -->
+        </div> <!-- نهاية بطاقة بريرا -->
+
+        <div class="card" data-id="إنتركونتننتال الأحساء"
+             data-link="https://www.booking.com/hotel/sa/al-ahsa-intercontinental.ar.html?aid=325250&label=al-ahsa-nhUMBbAmAffoFha8PZw_KwS393520136844%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-347011846950%3Alp9076731%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&dest_id=900040985&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=2&hpos=2&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763710846&srpvid=79a13429df8f014d&type=total&ucfs=1&"> <!-- بطاقة إنتركونتننتال -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- مفضلة -->
+            <img src="images/إنتركونتننتال الأحساء.jpg" alt="إنتركونتننتال الأحساء"> <!-- صورة الفندق -->
+            <div class="card-body"> <!-- محتوى البطاقة -->
+                <div class="card-title">إنتركونتننتال الأحساء </div> <!-- اسم الفندق -->
+                <div class="card-text">
+                    يتميز إنتركونتننتال الأحساء ذو الـ 5 نجوم بتصميم على طراز قلعة من القرن 16 ويوفر أماكن إقامة فسيحة ومريحة مطلة على واحة من أشجار النخيل. <!-- وصف الفندق -->
+                </div>
+                <a href="https://www.booking.com/hotel/sa/al-ahsa-intercontinental.ar.html?aid=325250&label=al-ahsa-nhUMBbAmAffoFha8PZw_KwS393520136844%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-347011846950%3Alp9076731%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&dest_id=900040985&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=2&hpos=2&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763710846&srpvid=79a13429df8f014d&type=total&ucfs=1&" target="_blank" class="btn">احجز الان </a>        <!-- زر الحجز -->
+            </div> <!-- نهاية المحتوى -->
+        </div> <!-- نهاية بطاقة إنتركونتننتال -->
+
+        <div class="card" data-id="جراند داي"
+             data-link="https://www.booking.com/hotel/sa/grand-day-hs.ar.html?aid=325251&label=grand-day-hs-sjSmeGe8wXpy19gzh_%2A5mgS704401107975%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-2429855905909%3Alp9076731%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YXL5GV3cgz10cbuxf2iLPDA&sid=a8ce1a17506792d12181d99e01ea77ff&age=0&all_sr_blocks=924912202_384089410_2_0_0&checkin=2025-12-10&checkout=2025-12-11&dest_id=-3091837&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=924912202_384089410_2_0_0&hpos=1&matching_block_id=924912202_384089410_2_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=924912202_384089410_2_0_0__30000&srepoch=1763719648&srpvid=a8c8472b5b9506e2&type=total&ucfs=1&"> <!-- بطاقة فندق جراند داي -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- مفضلة -->
+            <img src="images/جراند داي.jpg" alt="فندق جراند داي"> <!-- صورة الفندق -->
+            <div class="card-body"> <!-- محتوى البطاقة -->
+                <div class="card-title">فندق جراند داي </div> <!-- اسم الفندق -->
+                <div class="card-text">
+                    ويتميز ببار. تشمل المرافق المتوفرة في مكان الإقامة هذا خدمة الغرف وخدمة كونسيرج، بالإضافة إلى واي فاي مجاني في جميع أنحاء مكان الإقامة. <!-- وصف الفندق -->
+                </div>
+                <a href="https://www.booking.com/hotel/sa/grand-day-hs.ar.html?aid=325251&label=grand-day-hs-sjSmeGe8wXpy19gzh_%2A5mgS704401107975%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-2429855905909%3Alp9076731%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YXL5GV3cgz10cbuxf2iLPDA&sid=a8ce1a17506792d12181d99e01ea77ff&age=0&all_sr_blocks=924912202_384089410_2_0_0&checkin=2025-12-10&checkout=2025-12-11&dest_id=-3091837&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=924912202_384089410_2_0_0&hpos=1&matching_block_id=924912202_384089410_2_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=924912202_384089410_2_0_0__30000&srepoch=1763719648&srpvid=a8c8472b5b9506e2&type=total&ucfs=1&" target="_blank" class="btn">احجز الان </a>       <!-- زر الحجز -->
+            </div> <!-- نهاية المحتوى -->
+        </div> <!-- نهاية بطاقة جراند داي -->
+
+        <div class="card" data-id="لي لي النخيل"
+             data-link="https://www.almosafer.com/ar/hotel/details/atg/%D9%84%D9%8A-%D9%84%D9%8A-%D8%A7%D9%84%D9%86%D8%AE%D9%8A%D9%84-%D9%84%D9%84%D9%88%D8%AD%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%83%D9%86%D9%8A%D8%A9-1492969"> <!-- بطاقة فندق لي لي النخيل -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- مفضلة -->
+            <img src="images/لي لي النخيل.webp" alt="فندق لي لي النخيل"> <!-- صورة الفندق -->
+            <div class="card-body"> <!-- محتوى البطاقة -->
+                <div class="card-title"> فندق لي لي النخيل</div> <!-- اسم الفندق -->
+                <div class="card-text">
+                    أهم المزايا في فندق لي لي النخيل للوحدات السكنية هي مجاناً واي فاي، رسوم اضافية نقل إلى المطار، مكتب استقبال، منطقة تدخين، مصاعد. <!-- وصف المزايا -->
+                </div>
+                <a href="https://www.almosafer.com/ar/hotel/details/atg/%D9%84%D9%8A-%D9%84%D9%8A-%D8%A7%D9%84%D9%86%D8%AE%D9%8A%D9%84-%D9%84%D9%84%D9%88%D8%AD%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%83%D9%86%D9%8A%D8%A9-1492969" target="_blank" class="btn">احجز الان </a>       <!-- زر الحجز -->
+            </div> <!-- نهاية المحتوى -->
+        </div> <!-- نهاية بطاقة لي لي النخيل -->
+
+        <div class="card" data-id="فندق اسدان الاحساء"
+             data-link="https://www.booking.com/hotel/sa/asdan-lhs.ar.html?aid=325250&label=al-ahsa-yUNe6GxcxI5lYBBu7Nen9AS393520136844%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-2278766772455%3Alp9076731%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1395794901_412239682_2_0_0_1204735&checkin=2025-12-10&checkout=2025-12-11&dest_id=900040985&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=1395794901_412239682_2_0_0_1204735&hpos=1&matching_block_id=1395794901_412239682_2_0_0_1204735&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1395794901_412239682_2_0_0_1204735_29925&srepoch=1763720251&srpvid=26dd485b6ecf0594&type=total&ucfs=1&"> <!-- بطاقة فندق أسدان -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- مفضلة -->
+            <img src="images/فندق اسدان الاحساء.jpg" alt="فندق اسدان الاحساء"> <!-- صورة الفندق -->
+            <div class="card-body"> <!-- محتوى البطاقة -->
+                <div class="card-title">فندق اسدان الاحساء</div> <!-- اسم الفندق -->
+                <div class="card-text">
+                    يقع مكان إقامة "Asdan Hotel" في الأحساء في المنطقة الشرقية ويوفر إقامة مع واي فاي مجاني ومواقف خاصة للسيارات مجاناً. <!-- وصف الفندق -->
+                </div>
+                <a href="https://www.booking.com/hotel/sa/asdan-lhs.ar.html?aid=325250&label=al-ahsa-yUNe6GxcxI5lYBBu7Nen9AS393520136844%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-2278766772455%3Alp9076731%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1395794901_412239682_2_0_0_1204735&checkin=2025-12-10&checkout=2025-12-11&dest_id=900040985&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=1395794901_412239682_2_0_0_1204735&hpos=1&matching_block_id=1395794901_412239682_2_0_0_1204735&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1395794901_412239682_2_0_0_1204735_29925&srepoch=1763720251&srpvid=26dd485b6ecf0594&type=total&ucfs=1&" target="_blank" class="btn">احجز الان </a>       <!-- زر الحجز -->
+            </div> <!-- نهاية المحتوى -->
+        </div>        <!-- نهاية بطاقة أسدان -->
+        
+        <div class="card" data-id="المهيدب ريزيدنس"
+             data-link="https://www.booking.com/hotel/sa/garden-plaza-salmaniah.ar.html?aid=325250&label=al-ahsa-_HTUEYQMxbmP_3H3ZRcDuwS393520136844%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-53736687798%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=223830101_0_2_1_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=900040985&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=5&highlighted_blocks=223830101_0_2_1_0&hpos=5&matching_block_id=223830101_0_2_1_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=223830101_0_2_1_0__23650&srepoch=1763974504&srpvid=d5b23e8d491804e9&type=total&ucfs=1&"> <!-- بطاقة المهيدب -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- مفضلة -->
+            <img src="images/المهيدب ريزيدنس.jpg" alt="المهيدب ريزيدنس"> <!-- صورة الفندق -->
+            <div class="card-body"> <!-- محتوى البطاقة -->
+                <div class="card-title">المهيدب ريزيدنس</div> <!-- اسم الفندق -->
+                <div class="card-text">
+                    ويتميز بمركز للياقة البدنية ومطعم وبار وواي فاي مجاني. تتوفر مواقف خاصة للسيارات مجاناً ويوفر الفندق أيضاً إمكانية استئجار السيارات للضيوف <!-- وصف الفندق -->
+                </div>
+                <a href="https://www.booking.com/hotel/sa/garden-plaza-salmaniah.ar.html?aid=325250&label=al-ahsa-_HTUEYQMxbmP_3H3ZRcDuwS393520136844%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-53736687798%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=223830101_0_2_1_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=900040985&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=5&highlighted_blocks=223830101_0_2_1_0&hpos=5&matching_block_id=223830101_0_2_1_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=223830101_0_2_1_0__23650&srepoch=1763974504&srpvid=d5b23e8d491804e9&type=total&ucfs=1&" target="_blank" class="btn">اعرف المزيد</a> <!-- زر اعرف المزيد -->
+            </div> <!-- نهاية المحتوى -->
+        </div>        <!-- نهاية بطاقة المهيدب -->
+        
+        <div class="card" data-id="حلول"
+             data-link="https://www.booking.com/hotel/sa/hlwl-skny-llshqq-lmkhdwmh-lhs.ar.html?aid=325250&label=al-ahsa-_HTUEYQMxbmP_3H3ZRcDuwS393520136844%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-53736687798%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1238049001_395683287_2_0_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=900040985&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=13&highlighted_blocks=1238049001_395683287_2_0_0&hpos=13&matching_block_id=1238049001_395683287_2_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1238049001_395683287_2_0_0__28000&srepoch=1763974789&srpvid=d5b23e8d491804e9&type=total&ucfs=1&"> <!-- بطاقة حلول سكني -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- مفضلة -->
+            <img src="images/حلول.jpg" alt="حلول"> <!-- صورة الشقق -->
+            <div class="card-body"> <!-- محتوى البطاقة -->
+                <div class="card-title">حلول</div> <!-- اسم المكان -->
+                <div class="card-text">
+                    يقع مكان إقامة "حلول سكني للشقق المخدومه" في الأحساء في المنطقة الشرقية ويوفر إقامة مع واي فاي مجاني ومواقف خاصة للسيارات مجاناً <!-- وصف المكان -->
+                </div>
+                <a href="https://www.booking.com/hotel/sa/hlwl-skny-llshqq-lmkhdwmh-lhs.ar.html?aid=325250&label=al-ahsa-_HTUEYQMxbmP_3H3ZRcDuwS393520136844%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-53736687798%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1238049001_395683287_2_0_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=900040985&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=13&highlighted_blocks=1238049001_395683287_2_0_0&hpos=13&matching_block_id=1238049001_395683287_2_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1238049001_395683287_2_0_0__28000&srepoch=1763974789&srpvid=d5b23e8d491804e9&type=total&ucfs=1&" target="_blank" class="btn">اعرف المزيد</a> <!-- زر اعرف المزيد -->
+            </div> <!-- نهاية المحتوى -->
+        </div>        <!-- نهاية البطاقة الأخيرة -->
+
+     </div> <!-- نهاية مسار بطاقات الإقامة -->
+
+        <!-- زر التحريك لليمين --> <!-- سهم لليمين -->
+        <button class="slide-btn right">&#10095;</button> <!-- زر تحريك السلايدر لليمين -->
+    </div> <!-- نهاية حاوية السلايدر -->
+</section> <!-- نهاية قسم خيارات الإقامة -->
+
+
+
+
+
+<section class="containerimg"> <!-- قسم يحتوي على الخريطة التفاعلية -->
+    
+    <h2 >الخريطة التفاعلية</h2> <!-- عنوان قسم الخريطة -->
+
+<div class="map-wrapper"> <!-- حاوية تجمع القائمة الجانبية مع الخريطة -->
+
+    <!-- القائمة الجانبية --> <!-- تعليق لقائمة المواقع الجانبية -->
+    <div class="map-sidebar"> <!-- بداية الشريط الجانبي لبطاقات المواقع -->
+        <a href="https://www.hcci.org.sa/events/%d9%88%d8%b1%d8%b4%d8%a9-%d8%b9%d9%85%d9%84%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d9%8a%d9%81-%d8%a8%d8%ae%d8%af%d9%85%d8%a9-%d8%a7%d9%84%d8%aa%d8%a3%d9%87%d9%8a%d9%84-%d9%88%d8%a2%d9%84%d9%8a%d8%a9-%d8%a7/" class="card-link">  <!-- رابط يحيط ببطاقة خدمة التأهيل --> 
+
+        <div class="map-card" data-lat="25.411257967609775" data-lng="49.57509496017216" data-name="خدمة التأهيل" data-zoom="13"> <!-- بطاقة موقع خدمة التأهيل مع إحداثيات -->
+            <img src="images/غرفة الاحساء.jpg" alt="خدمة التأهيل"> <!-- صورة الموقع -->
+            <span> خدمة التأهيل</span> <!-- اسم الموقع -->
+        </div> <!-- نهاية البطاقة -->
+ </a> <!-- نهاية الرابط -->
+        
+          
+        <a href="https://www.ootlah.com/ar/attractions-saephof-oth2577-algarah-or-judas-caves-trip.html" class="card-link">  <!-- رابط كهف القارة --> 
+        <div class="map-card" data-lat="25.41272280893866" data-lng="49.69268572314173" data-name="كهف في جبل القارة" data-zoom="12" > <!-- بطاقة كهف القارة -->
+            <img src="images/رحله الى كهف القارة.jpg" alt=" كهف في جبل القارة"> <!-- صورة الكهف -->
+            <span>كهف في جبل القارة</span> <!-- اسم الموقع -->
+        </div>
+</a> <!-- نهاية الرابط -->
+
+        <a href="https://www.ootlah.com/ar/attractions-saephof-oth5911-xtreme-laser-ticket-in-al-othaim-mall-al-ahsa.html" class="card-link">  <!-- رابط إكستريم ليزر --> 
+        <div class="map-card" data-lat="25.400678269863914" data-lng="49.577790715992904" data-name=" إكستريم ليزر" data-zoom="13"> <!-- بطاقة إكستريم ليزر -->
+            <img src="images/اكستريم ليز.jpg" alt=" إكستريم ليزر "> <!-- صورة للموقع -->
+            <span>إكستريم ليزر</span> <!-- اسم المكان -->
+        </div>
+</a> <!-- نهاية الرابط -->
+
+         <a href="https://alhasa.gov.sa/ar/Pages/DatesMarketingGuide.aspx" class="card-link">  <!-- رابط مهرجان التمور --> 
+         <div class="map-card" data-lat="25.389813343687628" data-lng="49.55639963318829" data-name="مهرجان تمور الأحساء" data-zoom="13"> <!-- بطاقة مهرجان التمور -->
+            <img src="images/مهرجان تمور الأحساء المصنعة.jpg" alt="مهرجان تمور الأحساء"> <!-- صورة المهرجان -->
+            <span>مهرجان تمور الأحساء</span> <!-- اسم المهرجان -->
+        </div>
+ </a> <!-- نهاية الرابط -->
+
+           <a href="https://jawathacity-tickets.com/%D8%AA%D8%B0%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D8%AE%D9%88%D9%84" class="card-link">  <!-- رابط جواثا السياحية --> 
+        <div class="map-card" data-lat="25.46994344153668" data-lng="49.67850207551363" data-name="جواثا السياحية" data-zoom="16"> <!-- بطاقة جواثا السياحية -->
+            <img src="images/مدينة جواثا السياحية.jpg" alt="جواثا السياحية"> <!-- صورة جواثا -->
+            <span>جواثا السياحية</span> <!-- اسم الموقع -->
+        </div>
+</a> <!-- نهاية الرابط -->
+
+
+        <a href="https://www.ootlah.com/ar/attractions-saephof-oth5226-have-a-unique-experience-in-safari-tour.html" class="card-link">  <!-- رابط سفاري البحيرة --> 
+         <div class="map-card" data-lat="25.54540997645899" data-lng="49.801583279576505" data-name="سفاري على البحيرة الصفراء" data-zoom="16"> <!-- بطاقة سفاري البحيرة -->
+            <img src="images/سفاري على البحيرة الصفراء في الأحساء.jpg" alt="سفاري على البحيرة الصفراء"> <!-- صورة السفاري -->
+            <span>سفاري على البحيرة الصفراء</span> <!-- اسم النشاط -->
+        </div>
+</a> <!-- نهاية الرابط -->
+
+
+        <a href="https://www.ootlah.com/ar/attractions-saephof-oth2972-el-ahsaa-tour-in-el-koot-district-with-lunch.html" class="card-link">  <!-- رابط جولة حي الكوت --> 
+         <div class="map-card" data-lat="25.37790914981535" data-lng="49.58585112334007" data-name="جولة في حي الكوت" data-zoom="16"> <!-- بطاقة جولة الكوت -->
+            <img src="images/جولة في حي الكوت.jpg" alt="جولة في حي الكوت"> <!-- صورة الجولة -->
+            <span>جولة في حي الكوت</span> <!-- اسم الجولة -->
+        </div>
+</a> <!-- نهاية الرابط -->
+
+        <a href="https://www.ootlah.com/ar/attractions-saephof-oth4565-horse-riding-lessons-in-al-ahsa.html" class="card-link">  <!-- رابط ركوب الخيل --> 
+        <div class="map-card" data-lat="25.30767025265825" data-lng="49.717821438817225" data-name=" ركوب الخيل" data-zoom="12"> <!-- بطاقة ركوب الخيل -->
+            <img src="images/دروس ركوب الخيل العربي في الاحساء.jpg" alt=" ركوب الخيل"> <!-- صورة ركوب الخيل -->
+            <span> ركوب الخيل</span> <!-- عنوان البطاقة -->
+        </div>
+ </a> <!-- نهاية الرابط -->
+
+        <a href="https://www.bayut.sa/blog/%D8%A7%D9%83%D8%AA%D8%B4%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A8%D9%8A%D8%B9%D8%A9/" class="card-link">  <!-- رابط بيت البيعة --> 
+        <div class="map-card" data-lat="25.376782613635758" data-lng="49.58494897551687" data-name="بيت البيعة" data-zoom="13"> <!-- بطاقة بيت البيعة -->
+            <img src="images/بيت البيعة.jpg" alt="بيت البيعة"> <!-- صورة البيت -->
+            <span> بيت البيعة</span> <!-- اسم البيت -->
+        </div>
+ </a> <!-- نهاية الرابط -->
+        
+
+        <a href="https://saudipedia.com/article/10511/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7/%D8%A8%D9%8A%D8%A6%D8%A9/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D8%B5%D9%81%D8%B1" class="card-link">  <!-- رابط بحيرة الأصفر --> 
+         <div class="map-card" data-lat="25.533288929883724" data-lng="49.79008308991106" data-name="بحيرة الأصفر" data-zoom="16"> <!-- بطاقة بحيرة الأصفر -->
+            <img src="images/بحيرة الأصفر.webp" alt="بحيرة الأصفر"> <!-- صورة البحيرة -->
+            <span> بحيرة الأصفر</span> <!-- اسم البحيرة -->
+        </div>
+</a> <!-- نهاية الرابط -->
+
+        <a href="https://fokharia.sa/landmarks_places/%d8%ac%d8%a8%d9%84-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%a9/" class="card-link">  <!-- رابط جبل القارة --> 
+         <div class="map-card" data-lat="25.412257653772215" data-lng="49.6928144691725" data-name="جبل القارة" data-zoom="14"> <!-- بطاقة جبل القارة -->
+            <img src="images/جبل القارة.jpeg" alt=" جبل القارة"> <!-- صورة الجبل -->
+            <span> جبل القارة</span> <!-- اسم الجبل -->
+        </div>
+ </a> <!-- نهاية الرابط -->
+
+        <a href="https://aawsat.com/home/article/3857261/%C2%AB%D9%82%D9%84%D8%B9%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D9%81%D9%8A%D9%8A%D9%86%C2%BB-%D8%B5%D8%B1%D8%AD-%D9%8A%D8%AD%D9%81%D8%B8-%D8%AD%D9%90%D8%B1%D9%8E%D9%81-%D8%A7%D9%84%D8%A3%D8%AD%D8%B3%D8%A7%D8%A1-%D9%85%D9%86-%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D9%84" class="card-link">  <!-- رابط قلعة الحرفيين --> 
+         <div class="map-card" data-lat="25.376497050211814" data-lng="49.59402857736821" data-name="قلعة الحرفيين" data-zoom="13"> <!-- بطاقة قلعة الحرفيين -->
+            <img src="images/قلعة الحرفيين.jpg" alt=" قلعة الحرفيين"> <!-- صورة القلعة -->
+            <span> قلعة الحرفيين</span> <!-- اسم القلعة -->
+        </div>
+</a> <!-- نهاية الرابط -->
+         
+        <a href="https://also3odyah.com/%d8%a7%d9%83%d8%aa%d8%b4%d9%81-%d9%82%d8%b5%d8%b1-%d8%b5%d8%a7%d9%87%d9%88%d8%af-%d8%a7%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae%d9%8a/" class="card-link">  <!-- رابط قصر صاهود --> 
+         <div class="map-card" data-lat="25.41431410824736" data-lng="49.58358913503863" data-name=" قصر صاهود التاريخي" data-zoom="12"> <!-- بطاقة قصر صاهود -->
+            <img src="images/قصر صاهود التاريخي.jpeg" alt=" قصر صاهود التاريخي"> <!-- صورة القصر -->
+            <span> قصر صاهود التاريخي</span> <!-- اسم القصر -->
+        </div>
+ </a> <!-- نهاية الرابط -->
+
+        <a href="https://www.bayut.sa/blog/%D8%A7%D9%83%D8%AA%D8%B4%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A/" class="card-link">  <!-- رابط قصر إبراهيم --> 
+         <div class="map-card" data-lat="25.37907963292913" data-lng="49.5869366196964" data-name="قصر إبراهيم" data-zoom="13"> <!-- بطاقة قصر إبراهيم -->
+            <img src="images/قصر إبراهيم.jpeg" alt="قصر إبراهيم"> <!-- صورة القصر -->
+            <span> قصر إبراهيم</span> <!-- اسم القصر -->
+        </div>
+ </a> <!-- نهاية الرابط -->
+
+        <a href="https://www.booking.com/hotel/sa/somewhere-bliss-al-ahsa.ar.html?aid=325251&label=somewhere-bliss-al-ahsa-E0D28ZOD2MVxsuxy7DBkpAS438051948628%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-449972051404%3Alp9076731%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YXL5GV3cgz10cbuxf2iLPDA&sid=a8ce1a17506792d12181d99e01ea77ff&dest_id=-3091837&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763709488&srpvid=385d334f60b4026c&type=total&ucfs=1&" class="card-link">  <!-- رابط فندق سموير في الخريطة --> 
+         <div class="map-card" data-lat="25.40494526504863" data-lng="49.56730440435193" data-name="  سموير الأحساء " data-zoom="13"> <!-- بطاقة موقع فندق سموير -->
+            <img src="images/فندق سموير الأحساء.jpg" alt="  سموير الأحساء"> <!-- صورة الفندق -->
+            <span>  سموير الأحساء</span> <!-- اسم الفندق -->
+        </div>
+ </a> <!-- نهاية الرابط -->
+
+        <a href="https://www.booking.com/hotel/sa/braira-al-ahsa.ar.html?aid=325250&label=al-ahsa-nhUMBbAmAffoFha8PZw_KwS393520136844%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-347011846950%3Alp9076731%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&dest_id=900040985&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763709913&srpvid=79a13429df8f014d&type=total&ucfs=1&" class="card-link">  <!-- رابط فندق بريرا في الخريطة --> 
+        <div class="map-card" data-lat="25.344225701997285" data-lng="49.54733003318976" data-name=" بريرا الأحساء" data-zoom="17"> <!-- بطاقة موقع بريرا -->
+            <img src="images/يريرا الاحساء.jpg" alt="بريرا الأحساء"> <!-- صورة الفندق -->
+            <span>بريرا الأحساء</span> <!-- اسم الفندق -->
+        </div>
+</a> <!-- نهاية الرابط -->
+
+        <a href="https://www.booking.com/hotel/sa/al-ahsa-intercontinental.ar.html?aid=325250&label=al-ahsa-nhUMBbAmAffoFha8PZw_KwS393520136844%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-347011846950%3Alp9076731%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&dest_id=900040985&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=2&hpos=2&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763710846&srpvid=79a13429df8f014d&type=total&ucfs=1&" class="card-link">  <!-- رابط إنتركونتننتال في الخريطة --> 
+         <div class="map-card" data-lat="25.387808074777727" data-lng="49.58177232313183" data-name=" نتركونتننتال الأحساء" data-zoom="17"> <!-- بطاقة موقع الإنتركونتننتال -->
+            <img src="images/إنتركونتننتال الأحساء.jpg" alt=" نتركونتننتال الأحساء"> <!-- صورة الفندق -->
+            <span> نتركونتننتال الأحساء</span> <!-- اسم الفندق -->
+        </div>
+</a> <!-- نهاية الرابط -->
+
+        <a href="https://www.booking.com/hotel/sa/grand-day-hs.ar.html?aid=325251&label=grand-day-hs-sjSmeGe8wXpy19gzh_%2A5mgS704401107975%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-2429855905909%3Alp9076731%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YXL5GV3cgz10cbuxf2iLPDA&sid=a8ce1a17506792d12181d99e01ea77ff&age=0&all_sr_blocks=924912202_384089410_2_0_0&checkin=2025-12-10&checkout=2025-12-11&dest_id=-3091837&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=924912202_384089410_2_0_0&hpos=1&matching_block_id=924912202_384089410_2_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=924912202_384089410_2_0_0__30000&srepoch=1763719648&srpvid=a8c8472b5b9506e2&type=total&ucfs=1&" class="card-link">  <!-- رابط جراند داي في الخريطة --> 
+        <div class="map-card" data-lat="25.384142830959036" data-lng="49.593652233188344" data-name=" فندق جراند داي" data-zoom="16"> <!-- بطاقة موقع جراند داي -->
+            <img src="images/جراند داي.jpg" alt=" فندق جراند داي"> <!-- صورة الفندق -->
+            <span> فندق جراند داي</span> <!-- اسم الفندق -->
+        </div>
+</a> <!-- نهاية الرابط -->
+
+        <a href="https://www.almosafer.com/ar/hotel/details/atg/%D9%84%D9%8A-%D9%84%D9%8A-%D8%A7%D9%84%D9%86%D8%AE%D9%8A%D9%84-%D9%84%D9%84%D9%88%D8%AD%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%83%D9%86%D9%8A%D8%A9-1492969" class="card-link"> <!-- رابط لي لي النخيل في الخريطة -->
+        <div class="map-card" data-lat="25.38550398535706" data-lng="49.57904354668059" data-name=" فندق لي لي النخيل" data-zoom="17"> <!-- بطاقة موقع لي لي النخيل -->
+            <img src="images/لي لي النخيل.webp" alt="فندق لي لي النخيل"> <!-- صورة الفندق -->
+            <span> فندق لي لي النخيل</span> <!-- اسم الفندق -->
+        </div>
+ </a> <!-- نهاية الرابط -->
+
+        <a href="https://www.booking.com/hotel/sa/asdan-lhs.ar.html?aid=325250&label=al-ahsa-yUNe6GxcxI5lYBBu7Nen9AS393520136844%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-2278766772455%3Alp9076731%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1395794901_412239682_2_0_0_1204735&checkin=2025-12-10&checkout=2025-12-11&dest_id=900040985&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=1395794901_412239682_2_0_0_1204735&hpos=1&matching_block_id=1395794901_412239682_2_0_0_1204735&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1395794901_412239682_2_0_0_1204735_29925&srepoch=1763720251&srpvid=26dd485b6ecf0594&type=total&ucfs=1&" class="card-link">  <!-- رابط أسدان في الخريطة --> 
+        <div class="map-card" data-lat="25.322874232102524" data-lng="49.55156890435459" data-name=" فندق اسدان الاحساء" data-zoom="14"> <!-- بطاقة موقع أسدان -->
+            <img src="images/فندق اسدان الاحساء.jpg" alt=" فندق اسدان الاحساء"> <!-- صورة الفندق -->
+            <span> فندق اسدان الاحساء</span> <!-- اسم الفندق -->
+        </div>
+</a> <!-- نهاية الرابط -->
+
+        <a href="https://www.booking.com/hotel/sa/garden-plaza-salmaniah.ar.html?aid=325250&label=al-ahsa-_HTUEYQMxbmP_3H3ZRcDuwS393520136844%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-53736687798%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=223830101_0_2_1_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=900040985&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=5&highlighted_blocks=223830101_0_2_1_0&hpos=5&matching_block_id=223830101_0_2_1_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=223830101_0_2_1_0__23650&srepoch=1763974504&srpvid=d5b23e8d491804e9&type=total&ucfs=1&" class="card-link">  <!-- رابط المهيدب في الخريطة --> 
+        <div class="map-card" data-lat="25.426997626262036" data-lng="49.566518090047126" data-name=" المهيدب ريزيدنس" data-zoom="16"> <!-- بطاقة موقع المهيدب -->
+            <img src="images/المهيدب ريزيدنس.jpg" alt="المهيدب ريزيدنس"> <!-- صورة الفندق -->
+            <span> المهيدب ريزيدنس</span> <!-- اسم الفندق -->
+        </div>
+ </a> <!-- نهاية الرابط -->
+
+        <a href="https://www.booking.com/hotel/sa/hlwl-skny-llshqq-lmkhdwmh-lhs.ar.html?aid=325250&label=al-ahsa-_HTUEYQMxbmP_3H3ZRcDuwS393520136844%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-53736687798%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1238049001_395683287_2_0_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=900040985&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=13&highlighted_blocks=1238049001_395683287_2_0_0&hpos=13&matching_block_id=1238049001_395683287_2_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1238049001_395683287_2_0_0__28000&srepoch=1763974789&srpvid=d5b23e8d491804e9&type=total&ucfs=1&" class="card-link">  <!-- رابط حلول سكني في الخريطة --> 
+        <div class="map-card" data-lat="25.32500591942454" data-lng="49.5702115927136" data-name=" حلول سكني" data-zoom="14"> <!-- بطاقة موقع حلول سكني -->
+            <img src="images/حلول.jpg" alt=" حلول سكني"> <!-- صورة المكان -->
+            <span> حلول سكني</span> <!-- اسم المكان -->
+        </div>
+</a> <!-- نهاية الرابط -->
+
+    </div> <!-- نهاية القائمة الجانبية -->
+
+    <!-- صندوق الخريطة --> <!-- تعليق يوضح عنصر الخريطة -->
+    <div id="map" data-first-zoom="11"></div> <!-- حاوية الخريطة التي تستخدمها Leaflet -->
+
+
+</div> <!-- نهاية حاوية map-wrapper -->
+
+
+<!-- مكتبة Leaflet --> <!-- ربط مكتبة الخرائط -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" /> <!-- استيراد ملف CSS لـ Leaflet -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script> <!-- استيراد ملف JS لـ Leaflet -->
+
+<!-- ملف JS واحد لكل الصفحات --> <!-- تعليق يوضح أن ملف الجافاسكربت مشترك -->
+<script src="js/map.js"></script> <!-- ربط ملف map.js الخاص بالخريطة -->
+
+
+</section> <!-- نهاية قسم الخريطة التفاعلية -->
+
+
+<footer> <!-- تذييل الموقع -->
+    <p>&copy; 2025 رحّول - جميع الحقوق محفوظة</p> <!-- نص حقوق النشر -->
+    <div> <!-- روابط مواقع التواصل -->
+        <a href="#">فيسبوك</a> |  <!-- رابط فيسبوك (حاليًا لا يؤدي لصفحة حقيقية) -->
+        <a href="#">تويتر</a> |  <!-- رابط تويتر -->
+        <a href="#">إنستجرام</a> <!-- رابط إنستجرام -->
+    </div> <!-- نهاية روابط التواصل -->
+</footer> <!-- نهاية الفوتر -->
+
+<script src="script.js"></script> <!-- ربط ملف الجافاسكربت العام للموقع -->
+</body> <!-- نهاية جسم الصفحة -->
+</html>   <!-- نهاية مستند HTML -->

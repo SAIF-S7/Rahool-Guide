@@ -1,0 +1,778 @@
+
+
+
+<!DOCTYPE html> <!-- تعريف نوع مستند الصفحة بأنه HTML5 -->
+<html lang="ar" dir="rtl"> <!-- بداية الصفحة، اللغة عربية واتجاه النص من اليمين لليسار -->
+<head> <!-- بداية ترويسة (رأس) الصفحة التي تحتوي إعدادات عامة -->
+    <meta charset="UTF-8"> <!-- تحديد ترميز النص UTF-8 لدعم العربية -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- لجعل التصميم متجاوب مع الجوال والأجهزة المختلفة -->
+    <title>الرياض | عاصمة التفوق والعراقة، مدينة المستقبل التي تزهو بتاريخها العريق</title> <!-- عنوان الصفحة الذي يظهر في تبويب المتصفح -->
+    <link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيقات الخارجية CSS -->
+</head> <!-- نهاية ترويسة الصفحة -->
+<body> <!-- بداية جسم الصفحة الذي يحتوي المحتوى المرئي للمستخدم -->
+
+<!-- Navbar -->
+<nav class="navbar"> <!-- شريط التنقل العلوي للصفحة -->
+    <div class="navbar-left"> <!-- القسم الأيسر من شريط التنقل -->
+       <a href="index.html" class="brand"> <!-- رابط يعيد المستخدم للصفحة الرئيسية مع كلاس للشعار -->
+    <img src="images/logo.png" alt="شعار موقع رحول" style="height: 60px; margin-left: 5px; vertical-align: middle;"> <!-- صورة شعار الموقع مع بعض التنسيقات الداخلية -->
+    </a> <!-- نهاية رابط الشعار -->
+    
+</div> <!-- نهاية القسم الأيسر من شريط التنقل -->
+
+     <ul class="nav-links"> <!-- قائمة روابط شريط التنقل -->
+        <li class="dropdown-dest"> <!-- عنصر قائمة يحتوي قائمة منسدلة للوجهات -->
+    <a href="#" id="destBtn">الوجهات</a> <!-- زر/رابط يفتح القائمة المنسدلة للوجهات -->
+    <ul class="dropdown-menu" id="destMenu"> <!-- القائمة المنسدلة التي تحتوي على روابط الوجهات -->
+        <li><a href="riyadh.html">الرياض</a></li> <!-- رابط صفحة الرياض -->
+        <li><a href="jeddah.html">جدة</a></li> <!-- رابط صفحة جدة -->
+        <li><a href="alula.html">العلا</a></li> <!-- رابط صفحة العلا -->
+        <li><a href="diriyah.html">الدرعية</a></li> <!-- رابط صفحة الدرعية -->
+        <li><a href="abha.html">أبها</a> <a href="View all.html">عرض الكل </a></li> <!-- رابط أبها + رابط عرض كل الوجهات -->
+    </li> <!-- إغلاق عنصر القائمة (يوجد هنا إغلاق زائد قليلاً لكنه لا يزال يعمل غالباً) -->
+    </ul> <!-- نهاية القائمة المنسدلة للوجهات -->
+        <li><a href="Trip planner.html">مخطط الرحلات</a></li> <!-- رابط صفحة مخطط الرحلات -->
+        <li><a href="Interactive map.html">الخريطة التفاعلية</a></li> <!-- رابط صفحة الخريطة التفاعلية -->
+        <li ><a href="religious.html">السياحة الدينية</a> <!-- رابط صفحة السياحة الدينية (مفتوح بدون إغلاق li في نفس السطر) -->
+        <li><a href="#">المراجعات</a></li> <!-- رابط صفحة المراجعات (حاليًا # بدون صفحة فعلية) -->
+    </ul> <!-- نهاية قائمة روابط شريط التنقل -->
+
+    <!-- زر اللغة وتسجيل الدخول -->
+    <div class="nav-actions"> <!-- قسم أزرار العمليات في شريط التنقل مثل المفضلة واللغة والدخول -->
+    <button class="circle-btn" onclick="location.href='favorites.html'"><svg class="fav-icon" viewBox="0 0 24 24" fill="none"> <!-- زر دائري ينقل لصفحة المفضلة ويحتوي أيقونة SVG -->
+        <path 
+            d="M12 20.3c-.3-.2-5.9-3.9-8.4-7.4C1.2 9.1 2 5 5.2 3.4c1.7-.9 4-.5 5.5 1.3.3.4.6.7.8 1 .2-.3.5-.6.8-1 1.5-1.9 3.8-2.3 5.5-1.3C22 5 22.8 9.1 20.4 12.9c-2.4 3.5-8.1 7.2-8.4 7.4z"
+            stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> <!-- مسار الأيقونة (قلب) مع خصائص الرسم -->
+    </button> <!-- نهاية زر المفضلة -->
+        <div class="dropdown"> <!-- حاوية قائمة منسدلة لاختيار اللغة -->
+            <button class="dropbtn" id="langBtn">🌐 اللغة</button> <!-- زر فتح قائمة اللغات مع أيقونة الكرة الأرضية -->
+            <div class="dropdown-content" id="langMenu"> <!-- محتوى القائمة المنسدلة للغات -->
+                <a href="#"> العربية</a> <!-- خيار اللغة العربية -->
+                <a href="#"> English</a> <!-- خيار اللغة الإنجليزية -->
+                <a href="#"> Türkçe</a> <!-- خيار اللغة التركية -->
+            </div> <!-- نهاية محتوى قائمة اللغات -->
+        </div> <!-- نهاية حاوية القائمة المنسدلة للغات -->
+        <button class="login-btn">تسجيل الدخول</button> <!-- زر تسجيل الدخول -->
+    </div> <!-- نهاية قسم أزرار شريط التنقل -->
+</nav> <!-- نهاية شريط التنقل -->
+
+<!-- Carousel -->
+<div class="carousel"> <!-- قسم السلايدر/العرض المتحرك للصور -->
+    <img src="images/الصورة الرئيسية للمدينة المنورة.jpeg" class="active" alt=" المدينة  " style="height: 750px; object-fit: cover;"> <!-- صورة الخلفية الرئيسية للسلايدر مع كونها نشطة -->
+    <div class="carousel-text"><h2 class="titleright title">المدينة المنورة</h2><p>الأرضٌ المباركة اختارها الله دارًا لنبيه ﷺ، وفيها تتنزّل الرحمة وتُجاب الدعوات وتطمئن القلوب بذكر الله.</p></div> <!-- نص فوق السلايدر: عنوان وفقرة وصفية عن المدينة المنورة -->
+
+</div> <!-- نهاية قسم السلايدر -->
+
+
+<section class="container"> <!-- مقطع يحتوي محتوى نصي عن المدينة -->
+  <h1 class="titleright">عن المدينة</h1> <!-- عنوان القسم: عن المدينة -->
+  <p class="titleright read-more-text"> <!-- فقرة نصية مع كلاس لتنسيق النص وإظهار/إخفاء المزيد -->
+    المدينة المنوّرة هي ثاني أقدس مدن الإسلام، وفيها عاش النبي محمد ﷺ واحتضنت رسالته بعد الهجرة. تحتضن المسجد
+    <br>      النبوي الذي يشعّ روحانية وسكينة لا تُوصف. تمتاز أحياؤها بعبق التاريخ ونقائها وطابعها الهادئ الذي يجذب الزائرين. <!-- سطر نص عن المسجد النبوي مع كسر سطر -->
+    <span class="dots">...</span> <!-- نقاط الحذف التي تظهر قبل النّص الإضافي في وضع "اقرأ المزيد" -->
+    <span class="more"> <!-- جزء النص الإضافي الذي يتم إظهاره عند الضغط على اقرأ المزيد -->
+      <br> 
+وهي مدينة تجمع بين قدسيتها وتراثها ونموّها الحديث في انسجام جميل.    </span> <!-- تكملة وصف المدينة -->
+  </p> <!-- نهاية الفقرة النصية -->
+  <button class="read-more-btn titleright" onclick="toggleText(this)">اقرأ المزيد</button> <!-- زر يقوم بنداء دالة JS لإظهار/إخفاء النص الإضافي -->
+</section> <!-- نهاية قسم "عن المدينة" -->
+
+<!-- الأماكن الدينية -->
+<section class="container"> <!-- قسم خاص بالأماكن الدينية -->
+    <h2 class="titleright">الأماكن الدينية</h2>      <!-- عنوان القسم: الأماكن الدينية -->
+    <div class="slider-wrapper"> <!-- حاوية للسلايدر الذي يحتوي كروت الأماكن -->
+        <!-- زر التحريك لليسار -->
+        <button class="slide-btn left">&#10094;</button> <!-- زر سهم لتمرير السلايدر لليسار -->
+        <!-- مسار الكروت -->
+        <div class="cards-track"> <!-- مسار يحتوي على مجموعة من الكروت، يتم تحريكها أفقياً -->
+
+        <div class="card" data-id="المسجد النبوي" data-link="https://www.haj.gov.sa/MakkahAndMadinah/Madinah/GatesOfTheMosque"> <!-- كرت (بطاقة) يمثل موقع المسجد النبوي مع بيانات مخصصة -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>  <!-- أيقونة قلب لإضافة المكان إلى المفضلة -->
+            <img src="images/صورة كرت المسجد النبوي.jpeg" alt="المسجد النبوي"> <!-- صورة المكان -->
+            <div class="card-body"> <!-- جسم الكرت الذي يحتوي النص -->
+                <div class="card-title">المسجد النبوي الشريف </div> <!-- عنوان الكرت -->
+                <div class="card-text">قلب المدينة المنوّرة وأهم موقع ديني فيها.</div> <!-- وصف قصير للموقع -->
+                <a href="https://www.haj.gov.sa/MakkahAndMadinah/Madinah/GatesOfTheMosque" class="btn"> اعرف المزيد</a> <!-- زر لمعرفة المزيد (حاليًا رابط فارغ #) -->
+            </div> <!-- نهاية جسم الكرت -->
+        </div> <!-- نهاية الكرت الأول -->
+
+        <div class="card" data-id="مسجد القبلتين" data-link="https://visitmadinahsa.com/sa-ar/destinations/%D9%85%D8%B3%D8%AC%D8%AF-%D8%A7%D9%84%D9%82%D8%A8%D9%84%D8%AA%D9%8A%D9%86"> <!-- كرت لمسجد القبلتين -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت مسجد القبلتين.jpeg" alt=" مسجد القبلتين"> <!-- صورة مسجد القبلتين -->
+            <div class="card-body">
+                <div class="card-title"> مسجد القُبَيْلَتين</div> <!-- عنوان الكرت -->
+                <div class="card-text">المسجد الذي فيه نزل أمر تغيير القبلة.</div> <!-- وصف قصير -->
+                <a href="https://visitmadinahsa.com/sa-ar/destinations/%D9%85%D8%B3%D8%AC%D8%AF-%D8%A7%D9%84%D9%82%D8%A8%D9%84%D8%AA%D9%8A%D9%86" class="btn"> اعرف المزيد</a> <!-- زر اعرف المزيد -->
+            </div>
+        </div> <!-- نهاية كرت مسجد القبلتين -->
+
+        <div class="card" data-id="مسجد قباء" data-link="https://saudipedia.com/article/4805/%D8%B4%D8%A4%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D9%8A%D8%A9/%D9%85%D8%B3%D8%A7%D8%AC%D8%AF/%D9%85%D8%B3%D8%AC%D8%AF-%D9%82%D8%A8%D8%A7%D8%A1"> <!-- كرت لمسجد قباء -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت مسجد قباء.jpeg" alt="مسجد قباء">
+            <div class="card-body">
+                <div class="card-title"> مسجد قباء</div>
+                <div class="card-text">أول مسجد بُني بعد الهجرة، وله فضل كبير.</div>
+                <a href="https://saudipedia.com/article/4805/%D8%B4%D8%A4%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D9%8A%D8%A9/%D9%85%D8%B3%D8%A7%D8%AC%D8%AF/%D9%85%D8%B3%D8%AC%D8%AF-%D9%82%D8%A8%D8%A7%D8%A1" class="btn"> اعرف المزيد</a>
+            </div>
+        </div> <!-- نهاية كرت مسجد قباء -->
+
+        <div class="card" data-id="مسجد الغمامة" data-link="https://visitmadinahsa.com/sa-ar/destinations/%D9%85%D8%B3%D8%AC%D8%AF-%D8%A7%D9%84%D8%BA%D9%85%D8%A7%D9%85%D8%A9"> <!-- كرت لمسجد الغمامة -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت مسجد الغمامة.jpeg" alt="مسجد الغمامة">
+            <div class="card-body">
+                <div class="card-title"> مسجد الغمامة</div>
+                <div class="card-text">المكان الذي صلى فيه النبي ﷺ صلاة العيد والاستسقاء.</div>
+                <a href="https://visitmadinahsa.com/sa-ar/destinations/%D9%85%D8%B3%D8%AC%D8%AF-%D8%A7%D9%84%D8%BA%D9%85%D8%A7%D9%85%D8%A9" class="btn"> اعرف المزيد</a>
+            </div>
+        </div> <!-- نهاية كرت مسجد الغمامة -->
+
+        <div class="card" data-id="مسجد ابي بكر" data-link="https://saudipedia.com/article/13981/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE/%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D9%88-%D8%A2%D8%AB%D8%A7%D8%B1/%D9%85%D8%B3%D8%AC%D8%AF-%D8%A3%D8%A8%D9%8A-%D8%A8%D9%83%D8%B1-%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9"> <!-- كرت لمسجد أبي بكر -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت مسجد ابي بكر.jpeg" alt="مسجد ابي بكر">
+            <div class="card-body">
+                <div class="card-title"> مسجد أبي بكر الصديق</div>
+                <div class="card-text">من أقدم مساجد المدينة.</div>
+                <a href="https://saudipedia.com/article/13981/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE/%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D9%88-%D8%A2%D8%AB%D8%A7%D8%B1/%D9%85%D8%B3%D8%AC%D8%AF-%D8%A3%D8%A8%D9%8A-%D8%A8%D9%83%D8%B1-%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9" class="btn"> اعرف المزيد</a>
+            </div>
+        </div> <!-- نهاية كرت مسجد أبي بكر -->
+
+        <div class="card" data-id="مسجد منارتين" data-link="https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B1%D8%AA%D9%8A%D9%86"> <!-- كرت لمسجد منارتين -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت مسجد منارتين.jpeg" alt="مسجد منارتين">
+            <div class="card-body">
+                <div class="card-title">مسجد منارتين </div>
+                <div class="card-text">يقع بين جبلين وله طابع تاريخي.</div>
+                <a href="https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B1%D8%AA%D9%8A%D9%86" class="btn"> اعرف المزيد</a>
+            </div>
+        </div> <!-- نهاية كرت مسجد منارتين -->
+
+        <div class="card" data-id="مسجد المستراح" data-link="https://mawsuea.mrsc.org.sa/ar/milestones/87"> <!-- كرت لمسجد المستراح -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت مسجد المستراح.jpeg" alt="مسجد المستراح">
+            <div class="card-body">
+                <div class="card-title">مسجد بني حارثة (المستراح) </div>
+                <div class="card-text">موضع استراحة النبي ﷺ بعد غزوات.</div>
+                <a href="https://mawsuea.mrsc.org.sa/ar/milestones/87" class="btn"> اعرف المزيد</a>
+            </div>
+        </div> <!-- نهاية كرت مسجد المستراح -->
+
+        <div class="card" data-id="مسجد علي بن ابي طالب" data-link="https://visitmadinahsa.com/sa-ar/destinations/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B9%D9%84%D9%8A-%D8%A8%D9%86-%D8%A3%D8%A8%D9%8A-%D8%B7%D8%A7%D9%84%D8%A8"> <!-- كرت لمسجد علي بن أبي طالب -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت مسجد علي بن ابي طالب.jpeg" alt="مسجد علي بن ابي طالب">
+            <div class="card-body">
+                <div class="card-title"> مسجد علي بن ابي طالب</div>
+                <div class="card-text">مسجد تاريخي بالمدينة المنوّرة مرتبط بصلاة العيد.</div>
+                <a href="https://visitmadinahsa.com/sa-ar/destinations/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B9%D9%84%D9%8A-%D8%A8%D9%86-%D8%A3%D8%A8%D9%8A-%D8%B7%D8%A7%D9%84%D8%A8" class="btn"> اعرف المزيد</a>
+            </div>
+        </div> <!-- نهاية كرت مسجد علي بن أبي طالب -->
+
+        <div class="card" data-id="مسجد الميقات" data-link="https://saudipedia.com/article/15168/%D8%B4%D8%A4%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D9%8A%D8%A9/%D8%A7%D9%84%D8%AD%D8%AC-%D9%88%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A9/%D9%85%D9%8A%D9%82%D8%A7%D8%AA-%D8%B0%D9%8A-%D8%A7%D9%84%D8%AD%D9%84%D9%8A%D9%81%D8%A9"> <!-- كرت لمسجد الميقات -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة كرت مسجد الميقات.jpeg" alt="مسجد الميقات">
+            <div class="card-body">
+                <div class="card-title">مسجد ذي الحليفة  </div>
+                <div class="card-text">ميقات الإحرام من المدينة المنوّرة للحج والعمرة.</div>
+                <a href="https://saudipedia.com/article/15168/%D8%B4%D8%A4%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D9%8A%D8%A9/%D8%A7%D9%84%D8%AD%D8%AC-%D9%88%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A9/%D9%85%D9%8A%D9%82%D8%A7%D8%AA-%D8%B0%D9%8A-%D8%A7%D9%84%D8%AD%D9%84%D9%8A%D9%81%D8%A9" class="btn">اعرف المزيد </a>
+            </div>
+        </div> <!-- نهاية كرت مسجد الميقات -->
+
+     </div> <!-- نهاية مسار الكروت للأماكن الدينية -->
+
+        <!-- زر التحريك لليمين -->
+        <button class="slide-btn right">&#10095;</button> <!-- زر تمرير السلايدر لليمين -->
+    </div> <!-- نهاية غلاف السلايدر -->
+</section> <!-- نهاية قسم الأماكن الدينية -->
+
+<!--  الأماكن التاريخية -->
+<section class="container"> <!-- قسم خاص بالأماكن التاريخية -->
+    <h2 class="titleright">الأماكن التاريخية</h2>      <!-- عنوان القسم: الأماكن التاريخية -->
+    <div class="slider-wrapper"> <!-- حاوية السلايدر -->
+        <!-- زر التحريك لليسار -->
+        <button class="slide-btn left">&#10094;</button> <!-- زر التمرير لليسار -->
+        <!-- مسار الكروت -->
+        <div class="cards-track"> <!-- مسار يحتوي الكروت الخاصة بالأماكن التاريخية -->
+
+        <div class="card" data-id="متحف دار المدينة" data-link="https://visitmadinahsa.com/sa-ar/destinations/%D9%85%D8%AA%D8%AD%D9%81-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9"> <!-- كرت لمتحف دار المدينة -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/متحف دار المدينة.jpeg" alt="متحف دار المدينة">
+            <div class="card-body">
+                <div class="card-title">متحف المدينة (دار المدينة) </div>
+                <div class="card-text">يعرض تراث المدينة المنورة ومقتنيات أثرية وتاريخية.</div>
+                <a href="https://visitmadinahsa.com/sa-ar/destinations/%D9%85%D8%AA%D8%AD%D9%81-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9" class="btn"> اعرف المزيد</a>
+            </div>
+        </div> <!-- نهاية كرت متحف دار المدينة -->
+
+        <div class="card" data-id="متحف سكة الحجاز" data-link="https://waditrip.sa/ar/tour/%D9%85%D8%AA%D8%AD%D9%81-%D8%B3%D9%83%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF/"> <!-- كرت لمتحف سكة الحجاز -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة متحف سكة الحجاز.jpeg" alt="متحف سكة الحجاز">
+            <div class="card-body">
+                <div class="card-title"> متحف سكة الحجاز</div>
+                <div class="card-text">مبنى محطة قطار الحجاز القديمة تحول إلى متحف يعرض القطارات القديمة والمخطوطات.</div>
+                <a href="https://waditrip.sa/ar/tour/%D9%85%D8%AA%D8%AD%D9%81-%D8%B3%D9%83%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF/" class="btn">اعرف المزيد </a>
+            </div>
+        </div> <!-- نهاية كرت متحف سكة الحجاز -->
+
+        <div class="card" data-id="متحف وبستان الصافية" data-link="https://hihala.com/ar/c/safiyya-park/"> <!-- كرت لمتحف وبستان الصافية -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة متحف وبستان الصافية.jpeg" alt="متحف وبستان الصافية">
+            <div class="card-body">
+                <div class="card-title"> متحف وبستان الصافية</div>
+                <div class="card-text">جمع بين التراث الطبيعي والثقافي، ويعرض تاريخ الزراعة التقليدية في المنطقة.</div>
+                <a href="https://hihala.com/ar/c/safiyya-park/" class="btn">اعرف المزيد </a>
+            </div>
+        </div> <!-- نهاية كرت متحف وبستان الصافية -->
+
+        <div class="card" data-id="متحف سلامة الجهني" data-link="https://www.qpedia.org/topics/10561.html"> <!-- كرت لمتحف سلامة الجهني -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/متحف سلامة الجهني.jpeg" alt="متحف سلامة الجهني">
+            <div class="card-body">
+                <div class="card-title"> متحف سلامة الجهني</div>
+                <div class="card-text">متحف تراثي يعرض أدوات قديمة مثل النحاسيات، الملابس، الأسلحة، المخطوطات، وغير ذلك.</div>
+                <a href="https://www.qpedia.org/topics/10561.html" class="btn"> اعرف المزيد</a>
+            </div>
+        </div> <!-- نهاية كرت متحف سلامة الجهني -->
+
+        <div class="card" data-id="جبل احد" data-link="https://saudipedia.com/article/10020/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7/%D8%AC%D8%A8%D8%A7%D9%84/%D8%AC%D8%A8%D9%84-%D8%A3%D8%AD%D8%AF"> <!-- كرت لجبل أحد -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة جبل احد.jpeg" alt=" جبل احد">
+            <div class="card-body">
+                <div class="card-title"> جبل احد</div>
+                <div class="card-text">موقع أثري مهم، مرتبط بغزوة أحد وله مكانته التاريخية والدينية.</div>
+                <a href="https://saudipedia.com/article/10020/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7/%D8%AC%D8%A8%D8%A7%D9%84/%D8%AC%D8%A8%D9%84-%D8%A3%D8%AD%D8%AF" class="btn"> اعرف المزيد</a>
+            </div>
+        </div> <!-- نهاية كرت جبل أحد -->
+
+        <div class="card" data-id="قصر عروة بن الزبير" data-link="https://saudipedia.com/article/11017/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE/%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D9%88-%D8%A2%D8%AB%D8%A7%D8%B1/%D9%82%D8%B5%D8%B1-%D8%B9%D8%B1%D9%88%D8%A9-%D8%A8%D9%86-%D8%A7%D9%84%D8%B2%D8%A8%D9%8A%D8%B1"> <!-- كرت لقصر عروة بن الزبير -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة قصر عروة بن الزبير.jpeg" alt=" قصر عروة بن الزبير">
+            <div class="card-body">
+                <div class="card-title"> قصر عروة بن الزبير</div>
+                <div class="card-text">من المعالم التاريخية التي تستقبل الزوار ضمن المواقع الأثرية في المدينة.</div>
+                <a href="https://saudipedia.com/article/11017/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE/%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D9%88-%D8%A2%D8%AB%D8%A7%D8%B1/%D9%82%D8%B5%D8%B1-%D8%B9%D8%B1%D9%88%D8%A9-%D8%A8%D9%86-%D8%A7%D9%84%D8%B2%D8%A8%D9%8A%D8%B1" class="btn">اعرف المزيد </a>
+            </div>
+        </div> <!-- نهاية كرت قصر عروة -->
+
+        <div class="card" data-id="قلعة قباء التاريخية" data-link="https://experiencemedina.com/%D9%82%D9%84%D8%B9%D8%A9-%D9%82%D8%A8%D8%A7%D8%A1/"> <!-- كرت لقلعة قباء التاريخية -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/قلعة قباء التاريخية.jpeg" alt="قلعة قباء التاريخية">
+            <div class="card-body">
+                <div class="card-title"> قلعة قباء التاريخية</div>
+                <div class="card-text">موقع أثري يعود للعصور القديمة، تشتهر بعمارتها الدفاعية، وتُعد من المعالم التاريخية الهامة.</div>
+                <a href="https://experiencemedina.com/%D9%82%D9%84%D8%B9%D8%A9-%D9%82%D8%A8%D8%A7%D8%A1/" class="btn">اعرف المزيد </a>
+            </div>
+        </div> <!-- نهاية كرت قلعة قباء التاريخية -->
+
+        <div class="card" data-id="الحي التراثي" data-link="https://saudipedia.com/article/13114/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE/%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D9%88-%D8%A2%D8%AB%D8%A7%D8%B1/%D8%A7%D9%84%D8%AD%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D9%8A"> <!-- كرت الحي التراثي المديني -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة الحي التراثي.jpeg" alt="الحي التراثي">
+            <div class="card-body">
+                <div class="card-title">الحي التراثي المديني </div>
+                <div class="card-text">نافذة على الماضي، حيث تتجسد أصالة العمارة القديمة وروح الحياة التقليدية.</div>
+                <a href="https://saudipedia.com/article/13114/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE/%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D9%88-%D8%A2%D8%AB%D8%A7%D8%B1/%D8%A7%D9%84%D8%AD%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D9%8A" class="btn"> اعرف المزيد</a>
+            </div>
+        </div> <!-- نهاية كرت الحي التراثي -->
+
+        <div class="card" data-id="بئر الفقير" data-link="https://visitmadinahsa.com/sa-ar/destinations/%D8%A8%D8%A6%D8%B1-%D8%A7%D9%84%D9%81%D9%8F%D9%82%D9%8E%D9%8A%D8%B1"> <!-- كرت بئر الفقير -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة بئر الفقير.jpeg" alt="بئر الفقير">
+            <div class="card-body">
+                <div class="card-title"> بئر الفقير</div>
+                <div class="card-text">بئر تاريخية يعود ذكرها إلى عهد النبي ﷺ، ارتبطت ببعض أحداث السيرة النبوية وتعد من المعالم التراثية المهمة في المدينة.</div>
+                <a href="https://visitmadinahsa.com/sa-ar/destinations/%D8%A8%D8%A6%D8%B1-%D8%A7%D9%84%D9%81%D9%8F%D9%82%D9%8E%D9%8A%D8%B1" class="btn"> اعرف المزيد</a>
+            </div>
+        </div> <!-- نهاية كرت بئر الفقير -->
+
+        <div class="card" data-id="بئر غرس" data-link="https://www.amana-md.gov.sa/Madina/AboutUsSubDetails1"> <!-- كرت بئر غرس -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/صورة بئر غرس.jpeg" alt=" بئر غرس">
+            <div class="card-body">
+                <div class="card-title">بئر غرس </div>
+                <div class="card-text">بئر تاريخية في المدينة المنوّرة استخدمها النبي ﷺ وأصحابه، وتعد من معالم المدينة التراثية المهمة.</div>
+                <a href="https://www.amana-md.gov.sa/Madina/AboutUsSubDetails1" class="btn"> اعرف المزيد</a>
+            </div>
+        </div> <!-- نهاية كرت بئر غرس -->
+
+        <div class="card" data-id="شهداء احد" data-link="https://www.spa.gov.sa/N2277781"> <!-- كرت ساحة شهداء أحد -->
+            <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+            <img src="images/ساحة شهداء احد.jpeg" alt=" شهداء احد">
+            <div class="card-body">
+                <div class="card-title"> ساحة شهداء أحد</div>
+                <div class="card-text">الموقع التاريخي لغزوة أحد، حيث استشهد عدد من صحابة النبي ﷺ، وتُعد اليوم معلماً دينيًا وتراثيًا يزوره الحجاج والزوار للتأمل في تاريخ الإسلام.</div>
+                <a href="https://www.spa.gov.sa/N2277781" class="btn">اعرف المزيد </a>
+            </div>
+        </div> <!-- نهاية كرت ساحة شهداء أحد -->
+
+     </div> <!-- نهاية مسار الكروت للأماكن التاريخية -->
+
+        <!-- زر التحريك لليمين -->
+        <button class="slide-btn right">&#10095;</button> <!-- زر تمرير السلايدر لليمين -->
+    </div> <!-- نهاية غلاف السلايدر -->
+</section> <!-- نهاية قسم الأماكن التاريخية -->
+
+
+<!-- الأنشطة الترفيهية -->
+<section class="container"> <!-- قسم خاص بالأنشطة الترفيهية -->
+    <h2 class="titleright">الأنشطة الترفيهية</h2> <!-- عنوان القسم: الأنشطة الترفيهية -->
+    <div class="slider-wrapper"> <!-- غلاف للسلايدر -->
+        <!-- زر التحريك لليسار -->
+        <button class="slide-btn left">&#10094;</button> <!-- زر تمرير السلايدر لليسار -->
+        <!-- مسار الكروت -->
+        <div class="cards-track"> <!-- مسار يحتوي كروت الأنشطة الترفيهية -->
+
+            <div class="card" data-id="سوشال فارم" data-link="https://experiencemedina.com/%D8%B3%D9%88%D8%B4%D9%84-%D9%81%D8%A7%D8%B1%D9%85-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9/"> <!-- كرت سوشال فارم -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/صورة سوشال فارم.jpeg" alt="سوشال فارم">
+                <div class="card-body">
+                    <div class="card-title"> سوشال فارم (Social Farm)</div>
+                    <div class="card-text">وجهة راقية بين الجبال والنخيل، تجمع بين طبيعة خلّابة وكافيهات ومطاعم فاخرة.</div>
+                    <a href="https://experiencemedina.com/%D8%B3%D9%88%D8%B4%D9%84-%D9%81%D8%A7%D8%B1%D9%85-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9/" class="btn">اعرف المزيد</a>
+                </div>
+            </div> <!-- نهاية كرت سوشال فارم -->
+
+            <div class="card" data-id="سوق العيون" data-link="https://sabq.org/saudia/culture/t0pnkqsmmp"> <!-- كرت سوق العيون -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/صورة سوق العيون.jpeg" alt="سوق العيون">
+                <div class="card-body">
+                    <div class="card-title"> سوق العيون</div>
+                    <div class="card-text">سوق تراثي في المدينة المنوّرة يضم الحرف اليدوية والتوابل والمنتجات المحلية، ويوفر أجواء تقليدية نابضة بالحياة.</div>
+                    <a href="https://sabq.org/saudia/culture/t0pnkqsmmp" class="btn">اعرف المزيد</a>
+                </div>
+            </div> <!-- نهاية كرت سوق العيون -->
+
+            <div class="card" data-id="سوق سويقة" data-link="https://visitmadinahsa.com/sa-ar/destinations/%D8%B3%D9%88%D9%82-%D8%B3%D9%88%D9%8A%D9%82%D8%A9-"> <!-- كرت سوق سويقة -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/صورة سوق سويقة.jpeg" alt="سوق سويقة">
+                <div class="card-body">
+                    <div class="card-title"> سوق سويقة</div>
+                    <div class="card-text">سوق شعبي يجمع بين التراث والحياة اليومية، يضم الحرف اليدوية والملابس التقليدية والأطعمة المحلية</div>
+                    <a href="https://visitmadinahsa.com/sa-ar/destinations/%D8%B3%D9%88%D9%82-%D8%B3%D9%88%D9%8A%D9%82%D8%A9-" class="btn">اعرف المزيد</a>
+                </div>
+            </div> <!-- نهاية كرت سوق سويقة -->
+
+            <div class="card" data-id="مزرعة المربد" data-link="https://sightscape.com/ar/Madinah/Al-Marbad-Farm"> <!-- كرت مزرعة المربد -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/صورة مزرعة المربد.jpeg" alt="مزرعة المربد">
+                <div class="card-body">
+                    <div class="card-title"> مزرعة المربد</div>
+                    <div class="card-text">مزرعة تراثية توفر أجواء ريفية هادئة وسط النخيل والبساتين، وتقدّم منتجات زراعية محلية طازجة للزوار</div>
+                    <a href="https://sightscape.com/ar/Madinah/Al-Marbad-Farm" class="btn">اعرف المزيد</a>
+                </div>
+            </div> <!-- نهاية كرت مزرعة المربد -->
+
+            <div class="card" data-id="ريف البستان" data-link="https://www.altar7al.com/al-bustan-reef-park-medina/"> <!-- كرت ريف البستان -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/صورة ريف البستان.jpeg" alt="ريف البستان">
+                <div class="card-body">
+                    <div class="card-title"> ريف البستان</div>
+                    <div class="card-text">منتزه ريفي جميل يقدم جلسات طبيعية ونشاطات مثل ركوب الخيل.</div>
+                    <a href="https://www.altar7al.com/al-bustan-reef-park-medina/" class="btn">اعرف المزيد</a>
+                </div>
+            </div> <!-- نهاية كرت ريف البستان -->
+
+            <div class="card" data-id="حديقة الملك فهد المركزية" data-link="https://saudipedia.com/article/13497/%D9%85%D8%AC%D8%AA%D9%85%D8%B9/%D8%AA%D8%B1%D9%81%D9%8A%D9%87/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D9%81%D9%87%D8%AF-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9"> <!-- كرت منتزه الملك فهد المركزي -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/صورة حديقة الملك فهد المركزية.jpeg" alt="حديقة الملك فهد المركزية">
+                <div class="card-body">
+                    <div class="card-title"> منتزه الملك فهد المركزي</div>
+                    <div class="card-text">حديقة كبيرة خضراء تضم مساحات للجلوس والرياضة وألعاب للأطفال.</div>
+                    <a href="https://saudipedia.com/article/13497/%D9%85%D8%AC%D8%AA%D9%85%D8%B9/%D8%AA%D8%B1%D9%81%D9%8A%D9%87/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D9%81%D9%87%D8%AF-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9" class="btn">اعرف المزيد</a>
+                </div>
+            </div> <!-- نهاية كرت منتزه الملك فهد -->
+
+        </div> <!-- نهاية مسار كروت الأنشطة الترفيهية -->
+        <!-- زر التحريك لليمين -->
+        <button class="slide-btn right">&#10095;</button> <!-- زر تمرير السلايدر لليمين -->
+    </div> <!-- نهاية غلاف السلايدر -->
+</section> <!-- نهاية قسم الأنشطة الترفيهية -->
+
+<!-- اشهر خيارات الإقامة-->
+<section class="container"> <!-- قسم أشهر خيارات الإقامة (الفنادق) -->
+    <h2 class="titleright">اشهر خيارات الإقامة </h2>      <!-- عنوان القسم: أشهر خيارات الإقامة -->
+    <div class="slider-wrapper"> <!-- غلاف للسلايدر الخاص بالفنادق -->
+        <!-- زر التحريك لليسار -->
+        <button class="slide-btn left">&#10094;</button> <!-- زر تمرير السلايدر لليسار -->
+        <!-- مسار الكروت -->
+        <div class="cards-track"> <!-- مسار يحتوي كروت الفنادق -->
+
+            <div class="card" data-id="انوار المدينة موفنبيك" data-link="https://www.booking.com/hotel/sa/anwar-al-madinah-movenpick.ar.html"> <!-- كرت فندق أنوار المدينة موفنبيك مع رابط خارجي -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/انوار المدينة موفنبيك.jpeg" alt="فندق أنوار المدينة موڤنبيك">
+                <div class="card-body">
+                    <div class="card-title">  فندق أنوار المدينة موڤنبيك </div>
+                    <div class="card-text">فندق 5 نجوم قريب جدًا من المسجد النبوي</div>
+                    <a href="https://www.booking.com/hotel/sa/anwar-al-madinah-movenpick.ar.html" target="_blank" class="btn"> احجز الآن</a> <!-- زر حجز الآن يفتح في تبويب جديد -->
+                </div>
+            </div> <!-- نهاية كرت أنوار المدينة موفنبيك -->
+
+            <div class="card" data-id="فندق دار الايمان" data-link="https://www.booking.com/hotel/sa/dar-al-iman-intercontinental.ar.html?aid=325251&label=dar-al-iman-intercontinental-baurpWVFminLWfZDYaF_IgS749406907890%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-308154038814%3Alp9209579%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YXL5GV3cgz10cbuxf2iLPDA&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601185&srpvid=7ee3088c97640119&type=total&ucfs=1&"> <!-- كرت فندق دار الإيمان إنتركونتيننتال مع رابط كامل -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/فندق دار الايمان.jpeg" alt="فندق دار الإيمان إنتركونتيننتال">
+                <div class="card-body">
+                    <div class="card-title"> فندق دار الإيمان إنتركونتيننتال</div>
+                    <div class="card-text">فندق فخم قريب من الحرم، من مجموعة فنادق إنتركونتيننتال</div>
+                    <a href="https://www.booking.com/hotel/sa/dar-al-iman-intercontinental.ar.html?aid=325251&label=dar-al-iman-intercontinental-baurpWVFminLWfZDYaF_IgS749406907890%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-308154038814%3Alp9209579%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YXL5GV3cgz10cbuxf2iLPDA&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601185&srpvid=7ee3088c97640119&type=total&ucfs=1&" target="_blank" class="btn">احجز الآن  </a> <!-- زر حجز فندق دار الإيمان -->
+                </div>
+            </div> <!-- نهاية كرت فندق دار الإيمان -->
+
+            <div class="card" data-id="فندق المدينة هيلتون" data-link="https://www.booking.com/hotel/sa/madinah-hilton.ar.html?aid=356980&label=gog235jc-10CAsoxAFCDm1hZGluYWgtaGlsdG9uSAFYA2jEAYgBAZgBM7gBF8gBDNgBA-gBAfgBAYgCAagCAbgC2df5yAbAAgHSAiQyOTJjNmU1Ny1hMjMwLTRiMDAtYTM5NS1iYTk2YzA4MGQ5YTHYAgHgAgE&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601376&srpvid=d4b208edce9001b8&type=total&ucfs=1&"> <!-- كرت فندق المدينة هيلتون -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/فندق المدينة هيلتون.jpeg" alt="فندق المدينة هيلتون">
+                <div class="card-body">
+                    <div class="card-title"> فندق المدينة هيلتون</div>
+                    <div class="card-text">من فنادق 5 نجوم معروفة بالخدمة الجيدة والموقع القريب من المسجد النبوي</div>
+                    <a href="https://www.booking.com/hotel/sa/madinah-hilton.ar.html?aid=356980&label=gog235jc-10CAsoxAFCDm1hZGluYWgtaGlsdG9uSAFYA2jEAYgBAZgBM7gBF8gBDNgBA-gBAfgBAYgCAagCAbgC2df5yAbAAgHSAiQyOTJjNmU1Ny1hMjMwLTRiMDAtYTM5NS1iYTk2YzA4MGQ5YTHYAgHgAgE&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601376&srpvid=d4b208edce9001b8&type=total&ucfs=1&" target="_blank" class="btn">احجز الآن</a> <!-- زر حجز فندق المدينة هيلتون -->
+                </div>
+            </div> <!-- نهاية كرت فندق المدينة هيلتون -->
+
+            <div class="card" data-id="فندق سوفيتيل المدينة" data-link="https://www.booking.com/hotel/sa/shahd-al-madina-managed-by-accor.ar.html?aid=356980&label=gog235jc-10CAsoxAFCIHNoYWhkLWFsLW1hZGluYS1tYW5hZ2VkLWJ5LWFjY29ySAFYA2jEAYgBAZgBM7gBF8gBDNgBA-gBAfgBAYgCAagCAbgCkdj5yAbAAgHSAiRjMDVlYTg3OS1jNzI1LTQ0NzAtOGY2ZS02YjdmYmQ2MDZlNzDYAgHgAgE&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601432&srpvid=b72a0909b0830381&type=total&ucfs=1&"> <!-- كرت فندق سوفيتل شهد المدينة -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/فندق سوفيتيل المدينة.jpeg" alt="فندق سوفيتل شهد المدينة">
+                <div class="card-body">
+                    <div class="card-title"> فندق سوفيتل شهد المدينة</div>
+                    <div class="card-text">تصميم أنيق جدًا وتجربة فاخرة</div>
+                    <a href="https://www.booking.com/hotel/sa/shahd-al-madina-managed-by-accor.ar.html?aid=356980&label=gog235jc-10CAsoxAFCIHNoYWhkLWFsLW1hZGluYS1tYW5hZ2VkLWJ5LWFjY29ySAFYA2jEAYgBAZgBM7gBF8gBDNgBA-gBAfgBAYgCAagCAbgCkdj5yAbAAgHSAiRjMDVlYTg3OS1jNzI1LTQ0NzAtOGY2ZS02YjdmYmQ2MDZlNzDYAgHgAgE&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601432&srpvid=b72a0909b0830381&type=total&ucfs=1&" target="_blank" class="btn"> احجز الآن</a> <!-- زر حجز سوفيتل شهد المدينة -->
+                </div>
+            </div> <!-- نهاية كرت فندق سوفيتل شهد المدينة -->
+
+            <div class="card" data-id="فندق زمزم المدينة" data-link="https://www.booking.com/hotel/sa/pullman-zamzam-madina.ar.html?aid=356980&label=gog235jc-10CAsoxAFCFXB1bGxtYW4temFtemFtLW1hZGluYUgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AsTY-cgGwAIB0gIkZjMxN2I4MTMtOGRmOC00N2QxLTliNzgtM2JmNDE2OTg3Mzgy2AIB4AIB&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601481&srpvid=e26e09225b36038b&type=total&ucfs=1&"> <!-- كرت زمزم بولمان المدينة -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/فندق زمزم المدينة.jpeg" alt="فندق بولمان زمزم المدينة">
+                <div class="card-body">
+                    <div class="card-title"> فندق بولمان زمزم المدينة</div>
+                    <div class="card-text">فندق فاخر جدًا بالقرب من الساحة المركزية</div>
+                    <a href="https://www.booking.com/hotel/sa/pullman-zamzam-madina.ar.html?aid=356980&label=gog235jc-10CAsoxAFCFXB1bGxtYW4temFtemFtLW1hZGluYUgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AsTY-cgGwAIB0gIkZjMxN2I4MTMtOGRmOC00N2QxLTliNzgtM2JmNDE2OTg3Mzgy2AIB4AIB&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601481&srpvid=e26e09225b36038b&type=total&ucfs=1&" target="_blank" class="btn"> احجز الآن</a>
+                </div>
+            </div> <!-- نهاية كرت زمزم بولمان -->
+
+            <div class="card" data-id="فندق مادن المدينة" data-link="https://www.booking.com/hotel/sa/royal-dyar.ar.html?aid=325251&label=royal-dyar-0rkmNaOCm6qhlY8iC2EgHwS438051826501%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-1635709676370%3Alp9209579%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YXL5GV3cgz10cbuxf2iLPDA&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601521&srpvid=97a909364ddf0329&type=total&ucfs=1&"> <!-- كرت فندق مادن -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/فندق مادن المدينة.jpeg" alt="فندق مادن">
+                <div class="card-body">
+                    <div class="card-title"> فندق مادن</div>
+                    <div class="card-text">فندق فاخر ذو 5 نجوم بوسط المدينة المنورة</div>
+                    <a href="https://www.booking.com/hotel/sa/royal-dyar.ar.html?aid=325251&label=royal-dyar-0rkmNaOCm6qhlY8iC2EgHwS438051826501%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-1635709676370%3Alp9209579%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YXL5GV3cgz10cbuxf2iLPDA&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601521&srpvid=97a909364ddf0329&type=total&ucfs=1&" target="_blank" class="btn">احجز الآن</a>
+                </div>
+            </div> <!-- نهاية كرت فندق مادن -->
+
+            <div class="card" data-id="فندق دار التقوى" data-link="https://www.booking.com/hotel/sa/dar-al-taqwa.ar.html?aid=356980&label=gog235jc-10CAsoxAFCDGRhci1hbC10YXF3YUgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4ApnZ-cgGwAIB0gIkM2VlZTlkMGMtYTY2MC00ZDU3LThmNGQtMzZmNDgwNDIyYjdk2AIB4AIB&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601566&srpvid=f10c094d0d570063&type=total&ucfs=1&"> <!-- كرت فندق دار التقوى -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/فندق دار التقوى.jpeg" alt="فندق دار التقوى">
+                <div class="card-body">
+                    <div class="card-title">  فندق دار التقوى </div>
+                    <div class="card-text">فندق فخم جدًا ويبعد خطوات قليلة جدًا من المسجد النبوي</div>
+                    <a href="https://www.booking.com/hotel/sa/dar-al-taqwa.ar.html?aid=356980&label=gog235jc-10CAsoxAFCDGRhci1hbC10YXF3YUgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4ApnZ-cgGwAIB0gIkM2VlZTlkMGMtYTY2MC00ZDU3LThmNGQtMzZmNDgwNDIyYjdk2AIB4AIB&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601566&srpvid=f10c094d0d570063&type=total&ucfs=1&" target="_blank" class="btn">احجز الآن</a>
+                </div>
+            </div> <!-- نهاية كرت فندق دار التقوى -->
+
+            <div class="card" data-id="فندق مايسن الحارثية" data-link="https://www.booking.com/hotel/sa/western-alharithia-madina.ar.html?aid=356980&label=gog235jc-10CAsoxAFCGXdlc3Rlcm4tYWxoYXJpdGhpYS1tYWRpbmFIAVgDaMQBiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAK_2fnIBsACAdICJDQwZjNkZGZhLTFhNzMtNDAwOS05ZDdjLWU3YjM3NzU1OTdjZdgCAeACAQ&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601604&srpvid=72b409604be30f5a&type=total&ucfs=1&"> <!-- كرت فندق مايسن الحارثية -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/فندق مايسن الحارثية.jpeg" alt="فندق مايسن الحارثية">
+                <div class="card-body">
+                    <div class="card-title"> فندق مايسن الحارثية</div>
+                    <div class="card-text">فندق 5 نجوم مقابل بوابة عمر بن الخطاب</div>
+                    <a href="https://www.booking.com/hotel/sa/western-alharithia-madina.ar.html?aid=356980&label=gog235jc-10CAsoxAFCGXdlc3Rlcm4tYWxoYXJpdGhpYS1tYWRpbmFIAVgDaMQBiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAK_2fnIBsACAdICJDQwZjNkZGZhLTFhNzMtNDAwOS05ZDdjLWU3YjM3NzU1OTdjZdgCAeACAQ&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601604&srpvid=72b409604be30f5a&type=total&ucfs=1&" target="_blank" class="btn">احجز الآن</a>
+                </div>
+            </div> <!-- نهاية كرت فندق مايسن الحارثية -->
+
+            <div class="card" data-id="فندق كراون بلازا" data-link="https://www.booking.com/hotel/sa/crown-plaza-medina.ar.html?aid=356980&label=gog235jc-10CAsoxAFCEmNyb3duLXBsYXphLW1lZGluYUgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AuLZ-cgGwAIB0gIkZjg3ZGQ3YTUtNDIxZi00Y2I4LWIxZGItZTgwZTY2ZGIzOGJk2AIB4AIB&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601639&srpvid=27c009712aae0225&type=total&ucfs=1&"> <!-- كرت فندق كراون بلازا المدينة -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> 
+                <img src="images/فندق كراون بلازا.jpeg" alt="فندق كراون بلازا المدينة">
+                <div class="card-body">
+                    <div class="card-title"> فندق كراون بلازا المدينة</div>
+                    <div class="card-text">فندق كراون بلازا</div>
+                    <a href="https://www.booking.com/hotel/sa/crown-plaza-medina.ar.html?aid=356980&label=gog235jc-10CAsoxAFCEmNyb3duLXBsYXphLW1lZGluYUgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AuLZ-cgGwAIB0gIkZjg3ZGQ3YTUtNDIxZi00Y2I4LWIxZGItZTgwZTY2ZGIzOGJk2AIB4AIB&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601639&srpvid=27c009712aae0225&type=total&ucfs=1&" target="_blank" class="btn">احجز الآن</a>
+                </div>
+            </div> <!-- نهاية كرت فندق كراون بلازا -->
+
+        </div> <!-- نهاية مسار كروت الفنادق -->
+
+        <!-- زر التحريك لليمين -->
+        <button class="slide-btn right">&#10095;</button> <!-- زر تمرير السلايدر لليمين -->
+    </div> <!-- نهاية غلاف السلايدر -->
+</section> <!-- نهاية قسم أشهر خيارات الإقامة -->
+
+
+
+
+<section class="containerimg"> <!-- قسم خاص بالخريطة التفاعلية -->
+    <h2 >الخريطة التفاعلية</h2> <!-- عنوان القسم: الخريطة التفاعلية -->
+
+<div class="map-wrapper"> <!-- غلاف يحتوي على الخريطة والقائمة الجانبية -->
+
+    <!-- القائمة الجانبية -->
+    <div class="map-sidebar"> <!-- القسم الجانبي الذي يحتوي كروت الأماكن المرتبطة بالخريطة -->
+        <a href="https://www.haj.gov.sa/MakkahAndMadinah/Madinah/GatesOfTheMosque" class="card-link"> <!-- رابط يحيط بكرت مكان (يمكن استخدامه لاحقًا للتنقل) -->
+    <div class="map-card" data-lat="24.468037685319388" data-lng="39.61221112174665" data-name="المسجد النبوي الشريف" data-zoom="17"> <!-- كرت مكان على الخريطة مع إحداثياته واسمه -->
+        <img src="images/صورة كرت المسجد النبوي.jpeg" alt="المسجد النبوي الشريف"> <!-- صورة المسجد النبوي -->
+        <span>المسجد النبوي الشريف</span> <!-- اسم المكان أسفل الصورة -->
+    </div>
+</a> <!-- نهاية رابط الكرت الأول -->
+
+<a href="https://visitmadinahsa.com/sa-ar/destinations/%D9%85%D8%B3%D8%AC%D8%AF-%D8%A7%D9%84%D9%82%D8%A8%D9%84%D8%AA%D9%8A%D9%86" class="card-link"> <!-- كرت جديد في القائمة الجانبية -->
+    <div class="map-card" data-lat="24.48408294376314" data-lng="39.579149319720834" data-name="مسجد القُبَيْلَتين" data-zoom="17"> <!-- بيانات مسجد القبلتين -->
+        <img src="images/صورة كرت مسجد القبلتين.jpeg" alt="مسجد القُبَيْلَتين">
+        <span>مسجد القُبَيْلَتين</span>
+    </div>
+</a>
+
+<a href="https://saudipedia.com/article/4805/%D8%B4%D8%A4%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D9%8A%D8%A9/%D9%85%D8%B3%D8%A7%D8%AC%D8%AF/%D9%85%D8%B3%D8%AC%D8%AF-%D9%82%D8%A8%D8%A7%D8%A1" class="card-link"> <!-- كرت مسجد قباء -->
+    <div class="map-card" data-lat="24.439784295053485" data-lng="39.61784233754234" data-name="مسجد قباء" data-zoom="17">
+        <img src="images/صورة كرت مسجد قباء.jpeg" alt="مسجد قباء">
+        <span>مسجد قباء</span>
+    </div>
+</a>
+
+<a href="https://visitmadinahsa.com/sa-ar/destinations/%D9%85%D8%B3%D8%AC%D8%AF-%D8%A7%D9%84%D8%BA%D9%85%D8%A7%D9%85%D8%A9" class="card-link"> <!-- كرت مسجد الغمامة -->
+    <div class="map-card" data-lat="24.466121431041554" data-lng="39.60784781211054" data-name="مسجد الغمامة" data-zoom="17">
+        <img src="images/صورة كرت مسجد الغمامة.jpeg" alt="مسجد الغمامة">
+        <span>مسجد الغمامة</span>
+    </div>
+</a>
+
+<a href="https://saudipedia.com/article/13981/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE/%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D9%88-%D8%A2%D8%AB%D8%A7%D8%B1/%D9%85%D8%B3%D8%AC%D8%AF-%D8%A3%D8%A8%D9%8A-%D8%A8%D9%83%D8%B1-%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9" class="card-link"> <!-- كرت مسجد أبي بكر الصديق -->
+    <div class="map-card" data-lat="24.466415058718336" data-lng="39.608131000291756" data-name="مسجد أبي بكر الصديق" data-zoom="17">
+        <img src="images/صورة كرت مسجد ابي بكر.jpeg" alt="مسجد أبي بكر الصديق">
+        <span>مسجد أبي بكر الصديق</span>
+    </div>
+</a>
+
+<a href="https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B1%D8%AA%D9%8A%D9%86" class="card-link"> <!-- كرت مسجد منارتين -->
+    <div class="map-card" data-lat="24.455797003055256" data-lng="39.59437128819233" data-name="مسجد منارتين" data-zoom="17">
+        <img src="images/صورة كرت مسجد منارتين.jpeg" alt="مسجد منارتين">
+        <span>مسجد منارتين</span>
+    </div>
+</a>
+
+<a href="https://mawsuea.mrsc.org.sa/ar/milestones/87" class="card-link"> <!-- كرت مسجد بني حارثة (المستراح) -->
+    <div class="map-card" data-lat="24.492088510706427" data-lng="39.60976376589909" data-name="مسجد بني حارثة (المستراح)" data-zoom="17">
+        <img src="images/صورة كرت مسجد المستراح.jpeg" alt="مسجد بني حارثة (المستراح)">
+        <span>مسجد بني حارثة (المستراح)</span>
+    </div>
+</a>
+
+<a href="https://visitmadinahsa.com/sa-ar/destinations/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B9%D9%84%D9%8A-%D8%A8%D9%86-%D8%A3%D8%A8%D9%8A-%D8%B7%D8%A7%D9%84%D8%A8" class="card-link"> <!-- كرت مسجد علي بن أبي طالب -->
+    <div class="map-card" data-lat="24.477310777904076" data-lng="39.59961321684005" data-name="مسجد علي بن ابي طالب" data-zoom="17">
+        <img src="images/صورة كرت مسجد علي بن ابي طالب.jpeg" alt="مسجد علي بن ابي طالب">
+        <span>مسجد علي بن ابي طالب</span>
+    </div>
+</a>
+
+<a href="https://saudipedia.com/article/15168/%D8%B4%D8%A4%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D9%8A%D8%A9/%D8%A7%D9%84%D8%AD%D8%AC-%D9%88%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A9/%D9%85%D9%8A%D9%82%D8%A7%D8%AA-%D8%B0%D9%8A-%D8%A7%D9%84%D8%AD%D9%84%D9%8A%D9%81%D8%A9" class="card-link"> <!-- كرت مسجد ذي الحليفة (الميقات) -->
+    <div class="map-card" data-lat="24.413970997651287" data-lng="39.54362550708208" data-name="مسجد ذي الحليفة (الميقات)" data-zoom="17">
+        <img src="images/صورة كرت مسجد الميقات.jpeg" alt="مسجد ذي الحليفة (الميقات)">
+        <span>مسجد ذي الحليفة (الميقات)</span>
+    </div>
+</a>
+
+<a href="https://visitmadinahsa.com/sa-ar/destinations/%D9%85%D8%AA%D8%AD%D9%81-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9" class="card-link"> <!-- كرت متحف المدينة (دار المدينة) -->
+    <div class="map-card" data-lat="24.477397848959093" data-lng="39.68893566873312" data-name="متحف المدينة (دار المدينة)" data-zoom="17">
+        <img src="images/متحف دار المدينة.jpeg" alt="متحف المدينة (دار المدينة)">
+        <span>متحف المدينة (دار المدينة)</span>
+    </div>
+</a>
+
+<a href="https://waditrip.sa/ar/tour/%D9%85%D8%AA%D8%AD%D9%81-%D8%B3%D9%83%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF/" class="card-link"> <!-- كرت متحف سكة الحجاز -->
+    <div class="map-card" data-lat="24.462261719547357" data-lng="39.60142650064275" data-name="متحف سكة الحجاز" data-zoom="17">
+        <img src="images/صورة متحف سكة الحجاز.jpeg" alt="متحف سكة الحجاز">
+        <span>متحف سكة الحجاز</span>
+    </div>
+</a>
+
+<a href="https://hihala.com/ar/c/safiyya-park/" class="card-link"> <!-- كرت متحف وبستان الصافية -->
+    <div class="map-card" data-lat="24.463824368534713" data-lng="39.610994362750894" data-name="متحف وبستان الصافية" data-zoom="17">
+        <img src="images/صورة متحف وبستان الصافية.jpeg" alt="متحف وبستان الصافية">
+        <span>متحف وبستان الصافية</span>
+    </div>
+</a>
+
+<a href="https://www.qpedia.org/topics/10561.html" class="card-link"> 
+    <div class="map-card" data-lat="24.44070392601614" data-lng="39.53530690337348" data-name="متحف سلامة الجهني" data-zoom="17">
+        <img src="images/متحف سلامة الجهني.jpeg" alt="متحف سلامة الجهني">
+        <span>متحف سلامة الجهني</span>
+    </div>
+</a>
+
+<a href="https://saudipedia.com/article/10020/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7/%D8%AC%D8%A8%D8%A7%D9%84/%D8%AC%D8%A8%D9%84-%D8%A3%D8%AD%D8%AF" class="card-link"> <!-- كرت جبل أحد -->
+    <div class="map-card" data-lat="24.523909577027048" data-lng="39.63044318700974" data-name="جبل احد" data-zoom="17">
+        <img src="images/صورة جبل احد.jpeg" alt="جبل احد">
+        <span>جبل احد</span>
+    </div>
+</a>
+
+<a href="https://saudipedia.com/article/11017/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE/%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D9%88-%D8%A2%D8%AB%D8%A7%D8%B1/%D9%82%D8%B5%D8%B1-%D8%B9%D8%B1%D9%88%D8%A9-%D8%A8%D9%86-%D8%A7%D9%84%D8%B2%D8%A8%D9%8A%D8%B1" class="card-link"> <!-- كرت قصر عروة بن الزبير -->
+    <div class="map-card" data-lat="24.450679003903947" data-lng="39.58298812432401" data-name="قصر عروة بن الزبير" data-zoom="17">
+        <img src="images/صورة قصر عروة بن الزبير.jpeg" alt="قصر عروة بن الزبير">
+        <span>قصر عروة بن الزبير</span>
+    </div>
+</a>
+
+<a href="https://experiencemedina.com/%D9%82%D9%84%D8%B9%D8%A9-%D9%82%D8%A8%D8%A7%D8%A1/" class="card-link"> <!-- كرت قلعة قباء التاريخية -->
+    <div class="map-card" data-lat="24.447950139545085" data-lng="39.61355655860028" data-name="قلعة قباء التاريخية" data-zoom="17">
+        <img src="images/قلعة قباء التاريخية.jpeg" alt="قلعة قباء التاريخية">
+        <span>قلعة قباء التاريخية</span>
+    </div>
+</a>
+
+<a href="https://saudipedia.com/article/13114/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE/%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D9%88-%D8%A2%D8%AB%D8%A7%D8%B1/%D8%A7%D9%84%D8%AD%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D9%8A" class="card-link"> <!-- كرت الحي التراثي المديني (ملاحظة: إحداثيات lng هنا 9.62 قد تكون خطأ) -->
+    <div class="map-card" data-lat="24.423786953625267" data-lng="9.62690442984039" data-name="الحي التراثي المديني" data-zoom="17">
+        <img src="images/صورة الحي التراثي.jpeg" alt="الحي التراثي المديني">
+        <span>الحي التراثي المديني</span>
+    </div>
+</a>
+
+<a href="https://visitmadinahsa.com/sa-ar/destinations/%D8%A8%D8%A6%D8%B1-%D8%A7%D9%84%D9%81%D9%8F%D9%82%D9%8E%D9%8A%D8%B1" class="card-link"> <!-- كرت بئر الفقير -->
+    <div class="map-card" data-lat="24.444741973679605" data-lng="39.633534894089586" data-name="بئر الفقير" data-zoom="17">
+        <img src="images/صورة بئر الفقير.jpeg" alt="بئر الفقير">
+        <span>بئر الفقير</span>
+    </div>
+</a>
+
+
+<a href="https://www.amana-md.gov.sa/Madina/AboutUsSubDetails1" class="card-link"> <!-- كرت بئر غرس -->
+    <div class="map-card" data-lat="24.445275313813358" data-lng="39.62745598980832" data-name="بئر غرس" data-zoom="17">
+        <img src="images/صورة بئر غرس.jpeg" alt="بئر غرس">
+        <span>بئر غرس</span>
+    </div>
+</a>
+
+<a href="https://www.spa.gov.sa/N2277781" class="card-link"> <!-- كرت ساحة شهداء أحد -->
+    <div class="map-card" data-lat="24.502749560078943" data-lng="39.61166982230054" data-name="ساحة شهداء أحد" data-zoom="17">
+        <img src="images/ساحة شهداء احد.jpeg" alt="ساحة شهداء أحد">
+        <span>ساحة شهداء أحد</span>
+    </div>
+</a>
+
+<a href="https://experiencemedina.com/%D8%B3%D9%88%D8%B4%D9%84-%D9%81%D8%A7%D8%B1%D9%85-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9/" class="card-link"> <!-- كرت سوشال فارم في الخريطة -->
+    <div class="map-card" data-lat="24.415437463839456" data-lng="39.61433991593545" data-name="سوشال فارم (Social Farm)" data-zoom="17">
+        <img src="images/صورة سوشال فارم.jpeg" alt="سوشال فارم (Social Farm)">
+        <span>سوشال فارم </span>
+    </div>
+</a>
+
+<a href="https://sabq.org/saudia/culture/t0pnkqsmmp" class="card-link"> <!-- كرت سوق العيون -->
+    <div class="map-card" data-lat="24.518709361802685" data-lng="39.60215345976863" data-name="سوق العيون" data-zoom="17">
+        <img src="images/صورة سوق العيون.jpeg" alt="سوق العيون">
+        <span>سوق العيون</span>
+    </div>
+</a>
+
+<a href="https://visitmadinahsa.com/sa-ar/destinations/%D8%B3%D9%88%D9%82-%D8%B3%D9%88%D9%8A%D9%82%D8%A9-" class="card-link"> <!-- كرت سوق سويقة -->
+    <div class="map-card" data-lat="24.416968808299938" data-lng="39.60991169651777" data-name="سوق سويقة" data-zoom="17">
+        <img src="images/صورة سوق سويقة.jpeg" alt="سوق سويقة">
+        <span>سوق سويقة</span>
+    </div>
+</a>
+
+<a href="https://sightscape.com/ar/Madinah/Al-Marbad-Farm" class="card-link"> <!-- كرت مزرعة المربد -->
+    <div class="map-card" data-lat="24.441915975360093" data-lng="39.62885114498673" data-name="مزرعة المربد" data-zoom="17">
+        <img src="images/صورة مزرعة المربد.jpeg" alt="مزرعة المربد">
+        <span>مزرعة المربد</span>
+    </div>
+</a>
+
+<a href="https://www.altar7al.com/al-bustan-reef-park-medina/" class="card-link"> <!-- كرت ريف البستان -->
+    <div class="map-card" data-lat="24.497734856924406" data-lng="39.60685461868494" data-name="ريف البستان" data-zoom="17">
+        <img src="images/صورة ريف البستان.jpeg" alt="ريف البستان">
+        <span>ريف البستان</span>
+    </div>
+</a>
+
+<a href="https://saudipedia.com/article/13497/%D9%85%D8%AC%D8%AA%D9%85%D8%B9/%D8%AA%D8%B1%D9%81%D9%8A%D9%87/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D9%81%D9%87%D8%AF-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9" class="card-link"> <!-- كرت منتزه الملك فهد المركزي -->
+    <div class="map-card" data-lat="24.420413712455126" data-lng="39.60673076778871" data-name="منتزه الملك فهد المركزي" data-zoom="17">
+        <img src="images/صورة حديقة الملك فهد المركزية.jpeg" alt="منتزه الملك فهد المركزي">
+        <span>منتزه الملك فهد المركزي</span>
+    </div>
+</a>
+
+<a href="https://www.booking.com/hotel/sa/anwar-al-madinah-movenpick.ar.html" class="card-link"> <!-- كرت فندقي مرتبط بخريطة: أنوار المدينة موفنبيك -->
+    <div class="map-card" data-lat="24.47158734829488" data-lng="39.608366480628426" data-name="فندق أنوار المدينة موڤنبيك" data-zoom="17">
+        <img src="images/انوار المدينة موفنبيك.jpeg" alt="فندق أنوار المدينة موڤنبيك">
+        <span>فندق أنوار المدينة موڤنبيك</span>
+    </div>
+</a>
+
+<a href="https://www.booking.com/hotel/sa/dar-al-iman-intercontinental.ar.html?aid=325251&label=dar-al-iman-intercontinental-baurpWVFminLWfZDYaF_IgS749406907890%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-308154038814%3Alp9209579%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YXL5GV3cgz10cbuxf2iLPDA&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601185&srpvid=7ee3088c97640119&type=total&ucfs=1&" class="card-link"> <!-- كرت دار الإيمان إنتركونتيننتال في الخريطة -->
+    <div class="map-card" data-lat="24.47195005661364" data-lng="39.60952106486653" data-name="دار الإيمان إنتركونتيننتال" data-zoom="17">
+        <img src="images/فندق دار الايمان.jpeg" alt="دار الإيمان إنتركونتيننتال">
+        <span>دار الإيمان إنتركونتيننتال</span>
+    </div>
+</a>
+
+<a href="https://www.booking.com/hotel/sa/madinah-hilton.ar.html?aid=356980&label=gog235jc-10CAsoxAFCDm1hZGluYWgtaGlsdG9uSAFYA2jEAYgBAZgBM7gBF8gBDNgBA-gBAfgBAYgCAagCAbgC2df5yAbAAgHSAiQyOTJjNmU1Ny1hMjMwLTRiMDAtYTM5NS1iYTk2YzA4MGQ5YTHYAgHgAgE&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601376&srpvid=d4b208edce9001b8&type=total&ucfs=1&" class="card-link"> <!-- كرت فندق هيلتون المدينة في الخريطة -->
+    <div class="map-card" data-lat="24.47219754975831" data-lng="39.61195030107085" data-name="فندق هيلتون المدينة" data-zoom="17">
+        <img src="images/فندق المدينة هيلتون.jpeg" alt="فندق هيلتون المدينة">
+        <span>فندق هيلتون المدينة</span>
+    </div>
+</a>
+
+<a href="https://www.booking.com/hotel/sa/shahd-al-madina-managed-by-accor.ar.html?aid=356980&label=gog235jc-10CAsoxAFCIHNoYWhkLWFsLW1hZGluYS1tYW5hZ2VkLWJ5LWFjY29ySAFYA2jEAYgBAZgBM7gBF8gBDNgBA-gBAfgBAYgCAagCAbgCkdj5yAbAAgHSAiRjMDVlYTg3OS1jNzI1LTQ0NzAtOGY2ZS02YjdmYmQ2MDZlNzDYAgHgAgE&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601432&srpvid=b72a0909b0830381&type=total&ucfs=1&" class="card-link"> <!-- كرت سوفيتل شهد المدينة في الخريطة -->
+    <div class="map-card" data-lat="24.47236544463936" data-lng="39.6125722144756" data-name="سوفيتل شهد المدينة" data-zoom="17">
+        <img src="images/فندق سوفيتيل المدينة.jpeg" alt="سوفيتل شهد المدينة">
+        <span>سوفيتل شهد المدينة</span>
+    </div>
+</a>
+
+<a href="https://www.booking.com/hotel/sa/pullman-zamzam-madina.ar.html?aid=356980&label=gog235jc-10CAsoxAFCFXB1bGxtYW4temFtemFtLW1hZGluYUgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AsTY-cgGwAIB0gIkZjMxN2I4MTMtOGRmOC00N2QxLTliNzgtM2JmNDE2OTg3Mzgy2AIB4AIB&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601481&srpvid=e26e09225b36038b&type=total&ucfs=1&" class="card-link"> <!-- كرت زمزم بولمان المدينة في الخريطة -->
+    <div class="map-card" data-lat="24.464665972537343" data-lng="39.612042096877346" data-name=" زمزم بولمان المدينة" data-zoom="17">
+        <img src="images/فندق زمزم المدينة.jpeg" alt=" زمزم بولمان المدينة">
+        <span> زمزم بولمان المدينة</span>
+    </div>
+</a>
+
+<a href="https://www.booking.com/hotel/sa/royal-dyar.ar.html?aid=325251&label=royal-dyar-0rkmNaOCm6qhlY8iC2EgHwS438051826501%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-1635709676370%3Alp9209579%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YXL5GV3cgz10cbuxf2iLPDA&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601521&srpvid=97a909364ddf0329&type=total&ucfs=1&" class="card-link"> <!-- كرت فندق مادن على الخريطة -->
+    <div class="map-card" data-lat="24.473105906951773" data-lng="39.61127907650709" data-name="فندق مادن" data-zoom="17">
+        <img src="images/فندق مادن المدينة.jpeg" alt="فندق مادن">
+        <span>فندق مادن</span>
+    </div>
+</a>
+
+<a href="https://www.booking.com/hotel/sa/dar-al-taqwa.ar.html?aid=356980&label=gog235jc-10CAsoxAFCDGRhci1hbC10YXF3YUgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4ApnZ-cgGwAIB0gIkM2VlZTlkMGMtYTY2MC00ZDU3LThmNGQtMzZmNDgwNDIyYjdk2AIB4AIB&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601566&srpvid=f10c094d0d570063&type=total&ucfs=1&" class="card-link"> <!-- كرت فندق دار التقوى على الخريطة -->
+    <div class="map-card" data-lat="24.47142652673303" data-lng="39.61312362542106" data-name="فندق دار التقوى" data-zoom="17">
+        <img src="images/فندق دار التقوى.jpeg" alt="فندق دار التقوى">
+        <span>فندق دار التقوى</span>
+    </div>
+</a>
+
+<a href="https://www.booking.com/hotel/sa/western-alharithia-madina.ar.html?aid=356980&label=gog235jc-10CAsoxAFCGXdlc3Rlcm4tYWxoYXJpdGhpYS1tYWRpbmFIAVgDaMQBiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAK_2fnIBsACAdICJDQwZjNkZGZhLTFhNzMtNDAwOS05ZDdjLWU3YjM3NzU1OTdjZdgCAeACAQ&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601604&srpvid=72b409604be30f5a&type=total&ucfs=1&" class="card-link"> <!-- كرت فندق ميسان الحارثية على الخريطة -->
+    <div class="map-card" data-lat="24.472446334445028" data-lng="39.609592825384134" data-name="فندق ميسان الحارثية" data-zoom="17">
+        <img src="images/فندق مايسن الحارثية.jpeg" alt="فندق ميسان الحارثية">
+        <span>فندق ميسان الحارثية</span>
+    </div>
+</a>
+
+<a href="https://www.booking.com/hotel/sa/crown-plaza-medina.ar.html?aid=356980&label=gog235jc-10CAsoxAFCEmNyb3duLXBsYXphLW1lZGluYUgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AuLZ-cgGwAIB0gIkZjg3ZGQ3YTUtNDIxZi00Y2I4LWIxZGItZTgwZTY2ZGIzOGJk2AIB4AIB&sid=73acef4ffb7b49e076e994b81a1d6f2f&dest_id=-3092186&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1763601639&srpvid=27c009712aae0225&type=total&ucfs=1&" class="card-link"> <!-- كرت فندق كراون بلازا المدينة على الخريطة -->
+    <div class="map-card" data-lat="24.464076084278275" data-lng="39.61054097378406" data-name="فندق كراون بلازا المدينة" data-zoom="17">
+        <img src="images/فندق كراون بلازا.jpeg" alt="فندق كراون بلازا المدينة">
+        <span>فندق كراون بلازا المدينة</span>
+    </div>
+</a>
+    </div> <!-- نهاية القائمة الجانبية map-sidebar -->
+
+    <!-- صندوق الخريطة -->
+    <div id="map" data-first-zoom="10"></div> <!-- عنصر الخريطة الفعلي الذي ستقوم مكتبة Leaflet برسم الخريطة عليه، مع مستوى تقريب ابتدائي -->
+
+</div> <!-- نهاية غلاف الخريطة والتقسيم الجانبي -->
+
+
+<!-- مكتبة Leaflet -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" /> <!-- استيراد ملف CSS الخاص بمكتبة Leaflet لتنسيق الخريطة -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script> <!-- استيراد ملف JS الخاص بمكتبة Leaflet للتحكم بالخريطة -->
+
+<!-- ملف JS واحد لكل الصفحات -->
+<script src="js/map.js"></script> <!-- ربط ملف map.js الذي يحتوي كود الخريطة التفاعلية -->
+
+</section> <!-- نهاية قسم الخريطة التفاعلية -->
+
+<footer> <!-- تذييل أسفل الصفحة -->
+    <p>&copy; 2025 رحّول - جميع الحقوق محفوظة</p> <!-- نص حقوق النشر -->
+    <div>
+        <a href="#">فيسبوك</a> |  <!-- رابط لحساب فيسبوك (حاليًا بدون عنوان فعلي) -->
+        <a href="#">تويتر</a> |  <!-- رابط لحساب تويتر -->
+        <a href="#">إنستجرام</a> <!-- رابط لحساب إنستجرام -->
+    </div>
+</footer>
+
+<script src="script.js"></script> <!-- ربط ملف JavaScript العام للموقع -->
+</body> <!-- نهاية جسم الصفحة -->
+</html> <!-- نهاية مستند HTML -->
+

@@ -1,0 +1,128 @@
+<!DOCTYPE html> <!-- إعلان نوع المستند HTML5 -->
+<html lang="ar" dir="rtl"> <!-- بداية صفحة HTML مع لغة عربية واتجاه من اليمين لليسار -->
+<head> <!-- بداية قسم الرأس -->
+    <meta charset="UTF-8"> <!-- ترميز الحروف UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- يجعل الصفحة متجاوبة مع الجوال -->
+    <title>عيد الاضحى</title> <!-- عنوان الصفحة -->
+    <link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيقات CSS -->
+</head> <!-- نهاية الرأس -->
+
+<body> <!-- بداية جسم الصفحة -->
+
+<!-- Navbar -->
+<nav class="navbar"> <!-- بداية شريط التنقل -->
+    <div class="navbar-left"> <!-- قسم يسار الناف بار (في RTL يظهر يمين) -->
+       <a href="index.html" class="brand"> <!-- رابط للصفحة الرئيسية -->
+    <img src="images/logo.png" alt="شعار موقع رحول" style="height: 60px; margin-left: 5px; vertical-align: middle;"> <!-- شعار الموقع -->
+    </a>
+</div>
+
+     <ul class="nav-links"> <!-- قائمة الروابط -->
+        <li class="dropdown-dest"> <!-- عنصر منسدِل للوجهات -->
+    <a href="#" id="destBtn">الوجهات</a> <!-- زر القائمة المنسدلة -->
+    <ul class="dropdown-menu" id="destMenu"> <!-- قائمة الوجهات -->
+        <li><a href="riyadh.html">الرياض</a></li> <!-- رابط الرياض -->
+        <li><a href="jeddah.html">جدة</a></li> <!-- رابط جدة -->
+        <li><a href="alula.html">العلا</a></li> <!-- رابط العلا -->
+        <li><a href="diriyah.html">الدرعية</a></li> <!-- رابط الدرعية -->
+        <li><a href="abha.html">أبها</a> <a href="View all.html">عرض الكل </a></li> <!-- أبها + عرض الكل -->
+    </li>
+    </ul>
+
+        <li><a href="Trip planner.html">مخطط الرحلات</a></li> <!-- صفحة مخطط الرحلات -->
+        <li><a href="Interactive map.html">الخريطة التفاعلية</a></li> <!-- صفحة الخريطة -->
+        <li ><a href="religious.html">السياحة الدينية</a> <!-- صفحة السياحة الدينية -->
+        <li><a href="#">المراجعات</a></li> <!-- صفحة المراجعات -->
+    </ul>
+
+    <!-- زر اللغة وتسجيل الدخول -->
+    <div class="nav-actions"> <!-- قسم الأزرار في الناف بار -->
+
+    <button class="circle-btn" onclick="location.href='favorites.html'"> <!-- زر المفضلة -->
+    <svg class="fav-icon" viewBox="0 0 24 24" fill="none"> <!-- أيقونة قلب -->
+        <path 
+            d="M12 20.3c-.3-.2-5.9-3.9-8.4-7.4C1.2 9.1 2 5 5.2 3.4c1.7-.9 4-.5 5.5 1.3.3.4.6.7.8 1 .2-.3.5-.6.8-1 1.5-1.9 3.8-2.3 5.5-1.3C22 5 22.8 9.1 20.4 12.9c-2.4 3.5-8.1 7.2-8.4 7.4z"
+            stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+        <div class="dropdown"> <!-- قائمة اختيار اللغة -->
+            <button class="dropbtn" id="langBtn">🌐 اللغة</button> <!-- زر اللغة -->
+            <div class="dropdown-content" id="langMenu"> <!-- قائمة اللغات -->
+                <a href="#"> العربية</a>
+                <a href="#"> English</a>
+                <a href="#"> Türkçe</a>
+            </div>
+        </div>
+
+        <button class="login-btn">تسجيل الدخول</button> <!-- زر تسجيل الدخول -->
+    </div>
+</nav> <!-- نهاية شريط التنقل -->
+
+<!-- Carousel -->
+<div class="carousel"> <!-- السلايدر الرئيسي -->
+    <img src="images/صورت كرت عيد الاضحى.jpeg" class="active" alt="عسير " style="height: 750px; object-fit: cover;"> <!-- الصورة الرئيسية -->
+    <div class="carousel-text"> <!-- النص فوق السلايدر -->
+        <h2 class="title" style="font-size:60px; font-weight:bold;">  عيد الاضحى  </h2> <!-- عنوان كبير -->
+        <p>سيعود مرة أخرى </p>  <!-- نص بسيط -->
+    </div>
+</div>
+
+<section class="containerimg flex-containerimg1"> <!-- مقطع يحتوي نص -->
+<div class="text-content"> <!-- محتوى النص -->
+    <p class="titleright"> <!-- فقرة تعريف العيد -->
+        عيد الأضحى هو أحد أهم الأعياد الإسلامية، ويعرف أيضاً  <strong>  بـ عيد النحر،</strong> ويحتفل به المسلمون في اليوم العاشر من شهر ذو
+      <br>الحجة حسب التقويم الهجري. يمثل هذا العيد ذكرى استعداد النبي إبراهيم للتضحية بابنه طاعةً لأمر الله، ويعكس قيم
+      <br> الطاعة، العطاء، والتضحية.
+    </p>
+</section>
+
+<section class="containerimg flex-containerimg1"> <!-- مقطع آخر -->
+    <div class="text-content">
+    <h2 class="titleright">تاريخ عيد الأضحى</h2> <!-- عنوان -->
+    <p class="titleright">عيد الأضحى مرتبط بالتقويم الهجري الإسلامي، ويبدأ في اليوم العاشر من شهر ذو الحجة، الذي يتزامن مع الحج في مكة المكرمة.
+        <br> يختلف تاريخ العيد كل عام عند مقارنته بالتقويم الميلادي، لأن التقويم الهجري قمري ويعتمد على رؤية الهلال.</p>
+
+    <h4 class="titleright">مدة الإجازة في السعودية</h4> <!-- عنوان صغير -->
+    <p class="titleright">في السعودية، تمنح الحكومة إجازة رسمية بمناسبة عيد الأضحى للقطاع الحكومي والخاص، وغالباً تستمر 4 إلى 5 أيام، حسب أيام العيد وعطلة نهاية الأسبوع.
+         <br> خلال هذه الأيام، تُغلق المصالح الحكومية ويحتفل الناس مع عائلاتهم وأصدقائهم، مع تنظيم فعاليات عامة وأسواق خاصة بالعيد.
+   <br><br>        نصيحة: ينصح بمراجعة التقويم الرسمي أو الموقع الحكومي قبل التخطيط للرحلات أو الزيارات،
+        لأن مدة الإجازة قد تختلف حسب القطاع أو الشركة.
+    </p>    
+    </div>
+</section>
+
+<section class="containerimg flex-containerimg1"> <!-- مقطع المظاهر -->
+    <img src="images/مظاهر الاحتفال بعيد الاضحى.jpeg" alt="الألعاب النارية" class="side-image"> <!-- صورة -->
+    <div class="text-content">
+     <h2 class="titleright">مظاهر الاحتفال بعيد الأضحى في السعودية</h2> <!-- عنوان -->
+
+    <h3 class="titleright">1. صلاة العيد</h3>
+    <p class="titleright">يؤدي المسلمون صلاة العيد جماعة في المساجد أو الساحات المفتوحة، وهي من السنن المؤكدة.</p>
+
+    <h3 class="titleright">2. الأضاحي</h3>
+    <p class="titleright">يقوم المسلمون بذبح الأضحية، التي قد تكون شاة أو بقرة أو جمل، وتوزع اللحوم على الأقارب والفقراء والمحتاجين.</p>
+
+    <h3 class="titleright">3. الزيارات العائلية</h3>
+    <p class="titleright">تبادل التهاني وزيارة الأقارب والأصدقاء، وتقديم الهدايا والحلويات الخاصة بالعيد.</p>
+
+    <h3 class="titleright">4. الأطعمة والحلويات</h3>
+    <p class="titleright">يشتهر عيد الأضحى بأطباق اللحم المشوي والمقبلات والحلويات المحلية.</p>
+
+    <h3 class="titleright">5. الفعاليات العامة</h3>
+    <p class="titleright">تنظيم مهرجانات وأسواق خاصة بالعيد، وعروض للأطفال والأنشطة الثقافية.</p>
+
+    </div>
+</section>
+
+<footer> <!-- فوتر الموقع -->
+    <p>&copy; 2025 رحّول - جميع الحقوق محفوظة</p> <!-- حقوق -->
+    <div>
+        <a href="#">فيسبوك</a> | 
+        <a href="#">تويتر</a> | 
+        <a href="#">إنستجرام</a>
+    </div>
+</footer>
+
+<script src="script.js"></script> <!-- ربط ملف الجافاسكربت -->
+</body> <!-- نهاية الجسم -->
+</html> <!-- نهاية الوثيقة -->

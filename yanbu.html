@@ -1,0 +1,617 @@
+<!DOCTYPE html> <!-- تعريف نوع المستند على أنه HTML5 -->
+<html lang="ar" dir="rtl"> <!-- بداية صفحة HTML، اللغة عربية واتجاه الصفحة من اليمين لليسار -->
+<head> <!-- بداية قسم الرأس الذي يحتوي على بيانات وإعدادات الصفحة -->
+    <meta charset="UTF-8"> <!-- ضبط ترميز الأحرف ليكون UTF-8 لدعم العربية -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- جعل الصفحة متجاوبة مع شاشات الجوال والأجهزة المختلفة -->
+    <title>  ينبع  </title> <!-- عنوان الصفحة الذي يظهر في تبويب المتصفح -->
+    <link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيقات الخارجية style.css بالصفحة -->
+</head> <!-- نهاية قسم الرأس -->
+<body> <!-- بداية جسم الصفحة الذي يحتوي على كل العناصر المرئية للمستخدم -->
+
+<!-- Navbar --> <!-- تعليق يوضح أن هذا القسم خاص بشريط التنقل -->
+<nav class="navbar"> <!-- بداية شريط التنقل العلوي وتطبيق تنسيقات كلاس navbar -->
+    <div class="navbar-left"> <!-- حاوية الجهة اليسرى/اليمنى من الشريط (حسب اتجاه الصفحة) -->
+       <a href="index.html" class="brand"> <!-- رابط الشعار المؤدي للصفحة الرئيسية -->
+    <img src="images/logo.png" alt="شعار موقع رحول" style="height: 60px; margin-left: 5px; vertical-align: middle;"> <!-- صورة شعار الموقع مع تنسيقات داخلية -->
+    </a> <!-- نهاية رابط الشعار -->
+    
+</div> <!-- نهاية حاوية جهة الشعار -->
+
+     <ul class="nav-links"> <!-- قائمة روابط شريط التنقل الرئيسية -->
+        <li class="dropdown-dest"> <!-- عنصر قائمة يحتوي على قائمة منسدلة للوجهات -->
+    <a href="#" id="destBtn">الوجهات</a> <!-- زر/رابط لفتح القائمة المنسدلة للوجهات -->
+    <ul class="dropdown-menu" id="destMenu"> <!-- قائمة منسدلة تحتوي على روابط المدن -->
+        <li><a href="riyadh.html">الرياض</a></li> <!-- رابط صفحة الرياض -->
+        <li><a href="jeddah.html">جدة</a></li> <!-- رابط صفحة جدة -->
+        <li><a href="alula.html">العلا</a></li> <!-- رابط صفحة العلا -->
+        <li><a href="diriyah.html">الدرعية</a></li> <!-- رابط صفحة الدرعية -->
+        <li><a href="abha.html">أبها</a> <a href="View all.html">عرض الكل </a></li> <!-- رابط صفحة أبها مع رابط إضافي لعرض كل الوجهات -->
+    </li> <!-- إغلاق عنصر القائمة (وجوده هنا زائد لكنه لا يمنع عمل الكود) -->
+    </ul> <!-- نهاية القائمة المنسدلة للوجهات -->
+        <li><a href="Trip planner.html">مخطط الرحلات</a></li> <!-- رابط صفحة مخطط الرحلات -->
+        <li><a href="Interactive map.html">الخريطة التفاعلية</a></li> <!-- رابط صفحة الخريطة التفاعلية العامة -->
+        <li ><a href="religious.html">السياحة الدينية</a> <!-- رابط صفحة السياحة الدينية -->
+        <li><a href="#">المراجعات</a></li> <!-- رابط صفحة المراجعات (حاليا بدون صفحة محددة) -->
+    </ul> <!-- نهاية قائمة روابط شريط التنقل -->
+
+    <!-- زر اللغة وتسجيل الدخول --> <!-- تعليق يوضح أن الجزء التالي خاص بالأزرار في الشريط -->
+    <div class="nav-actions"> <!-- حاوية أزرار المفضلة واللغة وتسجيل الدخول -->
+    <button class="circle-btn" onclick="location.href='favorites.html'"><svg class="fav-icon" viewBox="0 0 24 24" fill="none"> <!-- زر دائري يأخذ المستخدم لصفحة المفضلة مع أيقونة SVG -->
+        <path 
+            d="M12 20.3c-.3-.2-5.9-3.9-8.4-7.4C1.2 9.1 2 5 5.2 3.4c1.7-.9 4-.5 5.5 1.3.3.4.6.7.8 1 .2-.3.5-.6.8-1 1.5-1.9 3.8-2.3 5.5-1.3C22 5 22.8 9.1 20.4 12.9c-2.4 3.5-8.1 7.2-8.4 7.4z"
+            stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> <!-- مسار رسم شكل القلب بلون أبيض وبدون تعبئة -->
+    </button> <!-- نهاية زر المفضلة -->
+        <div class="dropdown"> <!-- حاوية للقائمة المنسدلة الخاصة بتغيير اللغة -->
+            <button class="dropbtn" id="langBtn">🌐 اللغة</button> <!-- زر فتح قائمة اختيار اللغة -->
+            <div class="dropdown-content" id="langMenu"> <!-- قائمة اللغات المنسدلة -->
+                <a href="#"> العربية</a> <!-- اختيار اللغة العربية -->
+                <a href="#"> English</a> <!-- اختيار اللغة الإنجليزية -->
+                <a href="#"> Türkçe</a> <!-- اختيار اللغة التركية -->
+            </div> <!-- نهاية محتوى قائمة اللغة -->
+        </div> <!-- نهاية حاوية قائمة اللغة -->
+        <button class="login-btn">تسجيل الدخول</button> <!-- زر لنقل المستخدم لصفحة تسجيل الدخول -->
+    </div> <!-- نهاية حاوية أزرار الشريط -->
+</nav> <!-- نهاية شريط التنقل -->
+
+<!-- Carousel --> <!-- تعليق يوضح بداية قسم الكاروسل/السلايدر -->
+<div class="carousel"> <!-- حاوية الكاروسل الرئيسية في أعلى الصفحة -->
+    <img src="images/ينبع.jpg" class="active" alt="ينبع " style="height: 750px; object-fit: cover;"> <!-- صورة رئيسية لمدينة ينبع تظهر في الكاروسل -->
+    <div class="carousel-text"><h2 class="titleright title">ينبع </h2><p> ينبع مدينة ساحلية هادئة تجمع بين شواطئ بحرية رائعة ومياه صافية وأنشطة غوص مميزة </p>  </div> <!-- نص فوق الصورة يحتوي على العنوان والوصف القصير -->
+</div> <!-- نهاية قسم الكاروسل -->
+
+<section class="container"> <!-- قسم يحتوي على نص تعريفي عن ينبع داخل حاوية بعرض محدد -->
+  <h1 class="titleright">عن ينبع</h1> <!-- عنوان رئيسي لقسم "عن ينبع" بمحاذاة لليمين -->
+  <p class="titleright read-more-text"> <!-- فقرة معلومات مع كلاس read-more-text لتفعيل ميزة "اقرأ المزيد" -->
+    <br>    تمتدُ ينبع لأكثر من 1760 كيلومترًا على ساحل البحر الأحمر، وبها شعاب مرجانية خلابة ليس لها مثيل في العالم. وتعتبر ينبع وجدة أهم وجهتين في السعودية <!-- نص تعريفي عن ينبع ومساحتها وشعابها المرجانية -->
+    <br> لتجارب الغوص واكتشاف كنوز البحر الأحمر. تتوفر في ينبع عدة مواقع للغوص، كما يوجد بها شعاب مرجانية، وحطام سفن قديمة،   <!-- تكملة وصف الأماكن وتجارب الغوص -->
+    <span class="dots">...</span> <!-- ثلاث نقاط تظهر قبل عرض الجزء الإضافي المخفي من النص -->
+    <span class="more"> <!-- بداية النص الإضافي المخفي الذي سيظهر عند الضغط على "اقرأ المزيد" -->
+        وكهوف بحرية.
+      <br> 
+  جرّب الغوص في موقع يسمى ب "الأخوات السبع"، حيث تتوفر مستوطنات من الشعاب المرجانية ذات الألوان المبهرة كما يمكنك مشاهدة  <!-- معلومات إضافية عن موقع الغوص الشهير -->
+<br>  أسماك قرش المطرقة الشهيرة.أما إذا لم تكن من هواة الغوص، فيمكنك زيارة شاطئ ينبع للاسترخاء،أو التشمس، أو السباحة، <!-- خيارات أخرى للزوار غير هواة الغوص -->
+<br>  أو زيارة قرية "ينبع النخل"، وهي موقع أثري مهم يعود تاريخه إلى أكثر من 2000 عام.     </span> <!-- ختام النص الإضافي عن قرية ينبع النخل الأثرية -->
+  </p> <!-- نهاية الفقرة التعريفية -->
+  <button class="read-more-btn titleright" onclick="toggleText(this)">اقرأ المزيد</button> <!-- زر ينفذ دالة toggleText في جافاسكربت لإظهار/إخفاء الجزء الإضافي من النص -->
+</section> <!-- نهاية قسم التعريف عن ينبع -->
+
+
+<!-- أبرزالفعاليات --> <!-- تعليق يوضح بداية قسم أبرز الفعاليات -->
+<section class="container"> <!-- قسم جديد خاص بأبرز الفعاليات في ينبع -->
+    <h2 class="titleright">أبرزالفعاليات</h2>      <!-- عنوان فرعي لقسم الفعاليات -->
+    <div class="slider-wrapper"> <!-- حاوية عامة لسلايدر كروت الفعاليات -->
+        <!-- زر التحريك لليسار --> <!-- تعليق يوضح أن هذا زر السهم الأيسر -->
+        <button class="slide-btn left">&#10094;</button> <!-- زر لتحريك السلايدر باتجاه اليسار -->
+
+        <!-- مسار الكروت --> <!-- تعليق يوضح أن ما بداخل هذا الديف هو مسار الكروت المتحرك -->
+        <div class="cards-track"> <!-- حاوية للكروت التي تتحرك أفقياً داخل السلايدر -->
+
+            <div class="card" data-id="مهرجان الزهور والحدائق" data-link="https://ksaevent.com/events/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B2%D9%87%D9%88%D8%B1-%D9%88%D8%A7%D9%84%D8%AD%D8%AF%D8%A7%D8%A6%D9%82-2025/"> <!-- كرت فعالية مهرجان الزهور مع بيانات تعريفية -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة قلب لإضافة الفعالية للمفضلة عند الضغط -->
+                <img src="images/مهرجان الزهور والحدائق.jpg" alt="مهرجان الزهور والحدائق"> <!-- صورة تمثل فعالية مهرجان الزهور والحدائق -->
+                <div class="card-body"> <!-- جسم الكرت الذي يحتوي على النصوص -->
+                    <div class="card-title"> مهرجان الزهور والحدائق</div>  <!-- عنوان الفعالية -->
+                    <div class="card-text">
+                        يتمتع مهرجان الزهور والحدائق بتاريخ غني من المساهمة في النسيج الثقافي لمدينة ينبع الصناعية. مع الالتزام بالاستدامة والمشاركة المجتمعية.
+                    </div>  <!-- وصف قصير للفعالية -->
+                    <a href="https://ksaevent.com/events/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B2%D9%87%D9%88%D8%B1-%D9%88%D8%A7%D9%84%D8%AD%D8%AF%D8%A7%D8%A6%D9%82-2025/" target="_blank" class="btn"> احجز الان </a> <!-- زر رابط خارجي لحجز الفعالية في تبويب جديد -->
+                </div> <!-- نهاية محتوى الكرت -->
+            </div> <!-- نهاية كرت مهرجان الزهور والحدائق -->
+
+            <div class="card" data-id="آسيا بارك" data-link="https://asianparkfestival.com/altthakr"> <!-- كرت فعالية آسيا بارك -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة مفضلة -->
+                <img src="images/آسيا بارك.jpg" alt="آسيا بارك"> <!-- صورة تمثل فعالية آسيا بارك -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">آسيا بارك</div>  <!-- عنوان الفعالية -->
+                    <div class="card-text">
+                        استمتع بتجربة من التراث والمأكولات التقليدية من مختلف الثقافات.
+                        جاءت فكرة حديقة آسيا نتيجة لوجود عدد من الجاليات الهندية والباكستانية والإندونيسية والفلبينية والصينية في ينبع
+                    </div>   <!-- وصف نصي للفعالية -->
+                    <a href="https://asianparkfestival.com/altthakr" target="_blank" class="btn"> احجز الان </a> <!-- زر حجز الفعالية -->
+                </div> <!-- نهاية محتوى كرت آسيا بارك -->
+            </div>         <!-- نهاية كرت آسيا بارك -->
+
+            <div class="card" data-id="رحلة بحرية في ينبع" data-link="https://www.ootlah.com/ar/attractions-saampynb-oth5059-a-day-trip-in-yanbu-on-a-wonderful-boat-do-not-miss-this-chance.html"> <!-- كرت فعالية رحلة بحرية -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة مفضلة -->
+                <img src="images/رحلة بحرية في ينبع.jpeg" alt="رحلة بحرية في ينبع"> <!-- صورة للرحلة البحرية -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">رحلة بحرية في ينبع </div> <!-- عنوان الفعالية -->
+                    <div class="card-text">
+                        الاستمتاع بمشاهدة الشعب المرجانية مشاهدة السفينة الغرقانة الاستمتاع بالسباحة والتشميس على الجزيرة العائمة. جولة لزيارة أسماك الزينة
+                    </div>   <!-- وصف مختصر لبرنامج الرحلة -->
+                    <a href="https://www.ootlah.com/ar/attractions-saampynb-oth5059-a-day-trip-in-yanbu-on-a-wonderful-boat-do-not-miss-this-chance.html" target="_blank" class="btn"> احجز الان </a> <!-- زر حجز هذه الرحلة -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت رحلة بحرية في ينبع -->
+
+            <div class="card" data-id="الطيران المظلي" data-link="https://www.ootlah.com/ar/attractions-saampynb-oth5141-amazing-paratriking-experience-in-wadi-al-faqir.html"> <!-- كرت فعالية الطيران المظلي -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة مفضلة -->
+                <img src="images/الطيران المظلي.jpg" alt="الطيران المظلي"> <!-- صورة تمثل تجربة الطيران المظلي -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title"> الطيران المظلي</div> <!-- عنوان الفعالية -->
+                    <div class="card-text">
+                        فرصة لتجربة رياضة غير، إنضم إلينا في تجربة الطيران المظلي الأسبوعية والتي ستحلق فوق الكثبان الرملية لوادي الفقير في ينبع مما يعطي لك مشاهدة معالم ينبع الرائعة
+                    </div> <!-- وصف لتجربة الطيران المظلي -->
+                    <a href="https://www.ootlah.com/ar/attractions-saampynb-oth5141-amazing-paratriking-experience-in-wadi-al-faqir.html" target="_blank" class="btn"> احجز الان </a> <!-- زر حجز تجربة الطيران المظلي -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت الطيران المظلي -->
+
+            <div class="card" data-id="ينبع التاريخية2" data-link="https://sa1932.com/%d9%8a%d9%86%d8%a8%d8%b9-%d8%a7%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae%d9%8a%d8%a9/"> <!-- كرت فعالية / زيارة ينبع التاريخية -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة مفضلة -->
+                <img src="images/ينبع التاريخية2.jpg" alt="ينبع التاريخية"> <!-- صورة تمثل ينبع التاريخية -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">ينبع التاريخية </div> <!-- عنوان الكرت -->
+                    <div class="card-text">
+                        يمكنك أخذ جولة بين أسواق ينبع التاريخية والتبضع باستمتاع من منتجاتها، ولتبدأ بـ"أسواق شارع الحنان" الشهير، وهو أحد أهم الشوارع التجارية ومعلم سياحي في المدينة،
+                    </div> <!-- وصف عن الجولة في ينبع التاريخية -->
+                    <a href="https://sa1932.com/%d9%8a%d9%86%d8%a8%d8%b9-%d8%a7%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae%d9%8a%d8%a9/" target="_blank" class="btn"> احجز الان </a> <!-- زر لمزيد من المعلومات أو الحجز -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت ينبع التاريخية -->
+
+            <div class="card" data-id="ينبع هوانا" data-link="https://ksaevent.com/events/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D9%8A%D9%86%D8%A8%D8%B9-%D9%87%D9%88%D8%A7%D9%86%D8%A7-2024/"> <!-- كرت فعالية مهرجان ينبع هوانا -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة مفضلة -->
+                <img src="images/ينبع هوانا.webp" alt="ينبع هوانا"> <!-- صورة تمثل مهرجان ينبع هوانا -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">ينبع هوانا</div> <!-- عنوان الكرت -->
+                    <div class="card-text">
+                        مهرجان ترفيهي في الواجهة البحرية على إطلالة البحر الأحمر الخلابة يحتوي على العديد من الأنشطة والفعاليات الترفيهية الموجهة للأسرة
+                    </div> <!-- وصف موجز لمهرجان ينبع هوانا -->
+                    <a href="https://ksaevent.com/events/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D9%8A%D9%86%D8%A8%D8%B9-%D9%87%D9%88%D8%A7%D9%86%D8%A7-2024/" target="_blank" class="btn"> اعرف المزيد </a> <!-- زر لمعرفة تفاصيل أكثر عن المهرجان -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div>         <!-- نهاية كرت ينبع هوانا -->
+
+        </div> <!-- نهاية مسار الكروت الخاص بالفعاليات -->
+
+        <!-- زر التحريك لليمين --> <!-- تعليق يوضح أن هذا الزر يحرك السلايدر لليمين -->
+        <button class="slide-btn right">&#10095;</button> <!-- زر السهم الأيمن لتحريك السلايدر -->
+    </div> <!-- نهاية حاوية سلايدر أبرز الفعاليات -->
+</section> <!-- نهاية قسم أبرز الفعاليات -->
+
+<!-- الانشطة السياحية--> <!-- تعليق يوضح بداية قسم الأنشطة السياحية -->
+<section class="container"> <!-- قسم جديد خاص بالأنشطة السياحية العامة -->
+    <h2 class="titleright">الانشطة السياحية </h2>      <!-- عنوان القسم -->
+    <div class="slider-wrapper"> <!-- حاوية السلايدر الذي يعرض الأنشطة السياحية -->
+        <!-- زر التحريك لليسار --> <!-- تعليق توضيحي -->
+        <button class="slide-btn left">&#10094;</button> <!-- زر السهم الأيسر -->
+
+        <!-- مسار الكروت --> <!-- تعليق يوضح أن هذا المسار للكروت -->
+        <div class="cards-track"> <!-- حاوية كروت الأنشطة السياحية -->
+
+            <div class="card" data-id="بحيرة ينبع الصناعية" data-link="https://www.bayut.sa/blog/%D8%A7%D9%83%D8%AA%D8%B4%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D9%8A%D9%86%D8%A8%D8%B9-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9/"> <!-- كرت بحيرة ينبع الصناعية -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة مفضلة -->
+                <img src="images/بحيرة ينبع الصناعية.jpg" alt="بحيرة ينبع الصناعية"> <!-- صورة للبحيرة الصناعية -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">بحيرة ينبع الصناعية</div> <!-- عنوان النشاط -->
+                    <div class="card-text">
+                        يُطلق على بحيرة ينبع الصناعية أيضًا "بحيرة الطيور"، إذ تأتي إليها الطيور خاصةً في مواسم الدفء، تُزيّنها الأشجار الوارفة والنخيل والزهور بألوانها الساحرة
+                    </div> <!-- نص يصف البحيرة ومميزاتها -->
+                    <a href="https://www.bayut.sa/blog/%D8%A7%D9%83%D8%AA%D8%B4%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D9%8A%D9%86%D8%A8%D8%B9-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9/" target="_blank" class="btn">اعرف المزيد</a> <!-- زر لمعرفة المزيد عن البحيرة -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت بحيرة ينبع الصناعية -->
+
+            <div class="card" data-id="متحف رضوى التراثي" data-link="https://safarway.com/property/radwa-museum"> <!-- كرت متحف رضوى التراثي -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة -->
+                <img src="images/متحف رضوى التراثي.jpg" alt="متحف رضوى التراثي"> <!-- صورة تمثل المتحف -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">متحف رضوى التراثي</div> <!-- عنوان النشاط -->
+                    <div class="card-text">
+                        محطةً في الطريق التجاري بين المملكة ومصر والأردن، تجذب السيّاح إليها بجمال شواطئها الواقعة على ضفاف البحر الأحمر، وتاريخ عريق وتراث شعبي يمكنك استكشافه في متحف رضوى
+                    </div> <!-- وصف للمتحف وموقعه التاريخي -->
+                    <a href="https://safarway.com/property/radwa-museum" target="_blank" class="btn">اعرف المزيد</a> <!-- زر لمعرفة المزيد عن المتحف -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت متحف رضوى التراثي -->
+
+            <div class="card" data-id="ينبع التاريخية" data-link="https://sa1932.com/%d9%8a%d9%86%d8%a8%d8%b9-%d8%a7%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae%d9%8a%d8%a9/"> <!-- كرت آخر عن ينبع التاريخية -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة -->
+                <img src="images/ينبع التاريخية.jpg" alt="ينبع التاريخية"> <!-- صورة تمثل المنطقة التاريخية -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">ينبع التاريخية</div> <!-- عنوان الكرت -->
+                    <div class="card-text">
+                        آثار تراثية باقية في ينبع التاريخية، كانت شاهدة لعبور حضارات وشعوب وقبائل وأحداث تاريخية صاخبة، إذ يقدر عمرها بنحو 2500
+                    </div> <!-- نص يشرح أهمية ينبع التاريخية -->
+                    <a href="https://sa1932.com/%d9%8a%d9%86%d8%a8%d8%b9-%d8%a7%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae%d9%8a%d8%a9/" target="_blank" class="btn">اعرف المزيد</a> <!-- زر لمعرفة تفاصيل أكثر -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت ينبع التاريخية -->
+
+            <div class="card" data-id="حديقة السميري العامّة" data-link="https://ksa-gate.com/%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d9%85%d9%85%d8%aa%d8%b9%d8%a9-%d9%81%d9%8a-%d8%ad%d8%af%d9%8a%d9%82%d8%a9-%d8%a7%d9%84%d8%b3%d9%85%d9%8a%d8%b1%d9%8a/"> <!-- كرت حديقة السميري العامة -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة -->
+                <img src="images/حديقة السميري العامّة.jpg" alt="حديقة السميري العامّة"> <!-- صورة الحديقة -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">حديقة السميري العامّة </div> <!-- عنوان النشاط -->
+                    <div class="card-text">
+                        تُعدُّ حديقة السميري العامة في ينبع خيارًا دافئًا إذا أردت أن تذهب لممارسة رياضة المشي في الهواء الطلق، أو إذا وددت الذهاب للتأمّل والاسترخاء وقت الغروب
+                    </div> <!-- وصف الحديقة وأجوائها -->
+                    <a href="https://ksa-gate.com/%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d9%85%d9%85%d8%aa%d8%b9%d8%a9-%d9%81%d9%8a-%d8%ad%d8%af%d9%8a%d9%82%d8%a9-%d8%a7%d9%84%d8%b3%d9%85%d9%8a%d8%b1%d9%8a/" target="_blank" class="btn">اعرف المزيد</a> <!-- زر لمعرفة المزيد -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت حديقة السميري -->
+
+            <div class="card" data-id="بيت الصائغ للفنون" data-link="https://www.seyaha.net/ar/details/675031d9d1821f028587b481?city=Yanbu%20City"> <!-- كرت بيت الصائغ للفنون -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة -->
+                <img src="images/بيت الصائغ للفنون.jpg" alt="بيت الصائغ للفنون"> <!-- صورة للبيت -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">بيت الصائغ للفنون</div> <!-- عنوان النشاط -->
+                    <div class="card-text">
+                        متنفس الفنانين، بيت الصائغ للفنون، وجهة استثنائية، واقعة بين أحضان المنطقة التاريخية بمدينة ينبع، وهو منزل ذو طابع تقليدي في عمارته المستمدة من الطبيعة الساحلية للمدينة
+                    </div> <!-- وصف تفصيلي عن بيت الصائغ للفنون -->
+                    <a href="https://www.seyaha.net/ar/details/675031d9d1821f028587b481?city=Yanbu%20City" target="_blank" class="btn">اعرف المزيد</a> <!-- زر لمعرفة المزيد عن البيت -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت بيت الصائغ للفنون -->
+        
+            <div class="card" data-id="حديقة الفيروز" data-link="https://www.bayut.sa/blog/%D8%A7%D9%83%D8%AA%D8%B4%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D9%81%D9%8A%D8%B1%D9%88%D8%B2-%D9%8A%D9%86%D8%A8%D8%B9/"> <!-- كرت حديقة الفيروز -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة -->
+                <img src="images/حديقة الفيروز.jpg" alt="حديقة الفيروز"> <!-- صورة تمثل الحديقة -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">حديقة الفيروز</div> <!-- عنوان النشاط -->
+                    <div class="card-text">
+                        من بين حفيف الأشجار الوارفة، وعبق الزهور العطرة، استمتع بنزهة في أرجاء حديقة الفيروز الخضراء الشاسعة وهي مقصد الأسر والسياح، لاحتوائها ألعابًا آمنة وحديثة للأطفال
+                    </div> <!-- وصف الحديقة وأجوائها العائلية -->
+                    <a href="https://www.bayut.sa/blog/%D8%A7%D9%83%D8%AA%D8%B4%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D9%81%D9%8A%D8%B1%D9%88%D8%B2-%D9%8A%D9%86%D8%A8%D8%B9/" target="_blank" class="btn">اعرف المزيد</a> <!-- زر لمعرفة المزيد -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت حديقة الفيروز -->
+        
+            <div class="card" data-id="جزيرة المحار" data-link="https://www.rehlat.com.sa/ar/explore/yanbo/oyster-island-yanbo-saudi-lxbcrlfrvg"> <!-- كرت جزيرة المحار -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة -->
+                <img src="images/جزيرة المحار.jpg" alt="جزيرة المحار"> <!-- صورة تمثل الجزيرة -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">جزيرة المحار</div> <!-- عنوان النشاط -->
+                    <div class="card-text">
+                        تتميز الجزيرة التي تبلغ مساحتها الإجمالية ٥٢١ مترًا مربعًا بمحيطها الطبيعي المذهل، وتضم شواطئ رملية ساحرة. بالإضافة إلى المتنزهات والمطاعم والكثير من الأنشطة السياحية
+                    </div> <!-- وصف عن الجزيرة ومقوماتها السياحية -->
+                    <a href="https://www.rehlat.com.sa/ar/explore/yanbo/oyster-island-yanbo-saudi-lxbcrlfrvg" target="_blank" class="btn">اعرف المزيد</a> <!-- زر لمعرفة المزيد -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت جزيرة المحار -->
+        
+            <div class="card" data-id="السفينة اليونانية الغارقة" data-link="https://www.almosafer.com/ar/city-guides/yanbu/historical-places/the-sunken-ship?adgroupName=&destination=&destinationiata=&msclkid=883b924aa53e17a70a34fb62a2aab205&ncr=&origin=&originiata=&sem=&subtitle=&title=&utm_campaign=626375803&utm_content=1269936917342713&utm_medium=cpc&utm_source=bing&utm_term=KSA-Flights-Account-Arabic"> <!-- كرت عن السفينة الغارقة -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة -->
+                <img src="images/السفينة اليونانية الغارقة.jpeg" alt="السفينة اليونانية الغارقة"> <!-- صورة تمثل السفينة الغارقة -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">السفينة الغارقة</div> <!-- عنوان النشاط -->
+                    <div class="card-text">
+                        استمتع بمغامرة مثيرة بصحبة الغواصين العالميين في رحلة مشوّقة بحثًا عن تفاصيل لغز السفينة اليونانية التي غرقت بالقرب من شواطئ ينبع قبل 30
+                    </div>   <!-- وصف المغامرة المرتبطة بهذه السفينة -->
+                    <a href="https://www.almosafer.com/ar/city-guides/yanbu/historical-places/the-sunken-ship?adgroupName=&destination=&destinationiata=&msclkid=883b924aa53e17a70a34fb62a2aab205&ncr=&origin=&originiata=&sem=&subtitle=&title=&utm_campaign=626375803&utm_content=1269936917342713&utm_medium=cpc&utm_source=bing&utm_term=KSA-Flights-Account-Arabic" target="_blank" class="btn">اعرف المزيد</a> <!-- زر للمزيد من المعلومات -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت السفينة الغارقة -->
+
+        </div> <!-- نهاية مسار كروت الأنشطة السياحية -->
+
+        <!-- زر التحريك لليمين --> <!-- تعليق يوضح وظيفة الزر -->
+        <button class="slide-btn right">&#10095;</button> <!-- زر السهم الأيمن -->
+    </div> <!-- نهاية حاوية السلايدر -->
+</section> <!-- نهاية قسم الأنشطة السياحية -->
+
+<!-- اشهر خيارات الإقامة   --> <!-- تعليق يوضح أن هذا القسم خاص بخيارات الإقامة -->
+<section class="container"> <!-- قسم لعرض أشهر خيارات الإقامة في ينبع -->
+    <h2 class="titleright">اشهر خيارات الإقامة </h2>      <!-- عنوان القسم -->
+    <div class="slider-wrapper"> <!-- حاوية السلايدر الخاص بالفنادق والإقامات -->
+        <!-- زر التحريك لليسار --> <!-- تعليق توضيحي -->
+        <button class="slide-btn left">&#10094;</button> <!-- زر السهم الأيسر -->
+        <!-- مسار الكروت --> <!-- تعليق يوضح أن هذا المسار للكروت -->
+        <div class="cards-track"> <!-- حاوية الكروت الخاصة بالفنادق -->
+
+            <div class="card" data-id="فندق جيست هاوس" data-link="https://www.booking.com/hotel/sa/jyst-hws.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1008261305_403105202_2_2_0_597829&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=12&highlighted_blocks=1008261305_403105202_2_2_0_597829&hpos=12&matching_block_id=1008261305_403105202_2_2_0_597829&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1008261305_403105202_2_2_0_597829_44935&srepoch=1764173984&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&"> <!-- كرت فندق جيست هاوس مع رابط الحجز -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة للفندق -->
+                <img src="images/فندق جيست هاوس.jpg" alt="فندق جيست هاوس"> <!-- صورة فندق جيست هاوس -->
+                <div class="card-body"> <!-- جسم كرت الفندق -->
+                    <div class="card-title">فندق جيست هاوس</div> <!-- اسم الفندق -->
+                    <div class="card-text">
+                        يوفر هذا الفندق المصنف نجمة واحدة خدمة الغرف ومكتب استقبال يعمل على مدار الساعة. يوفر مكان الإقامة مسبحاً داخلياً، ومركزاً للياقة البدنية، ومطعماً، وواي فاي مجاني.
+                    </div> <!-- وصف مختصر لمرافق الفندق -->
+                    <a href="https://www.booking.com/hotel/sa/jyst-hws.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1008261305_403105202_2_2_0_597829&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=12&highlighted_blocks=1008261305_403105202_2_2_0_597829&hpos=12&matching_block_id=1008261305_403105202_2_2_0_597829&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1008261305_403105202_2_2_0_597829_44935&srepoch=1764173984&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&"
+                       target="_blank" class="btn">احجز الان</a> <!-- زر يفتح رابط الحجز في تبويب جديد -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت فندق جيست هاوس -->
+
+            <div class="card" data-id="سيتيز إن" data-link="https://www.booking.com/hotel/sa/sytyz-n-llshqq-lfndqyh.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=807084001_343563883_2_1_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=10&highlighted_blocks=807084001_343563883_2_1_0&hpos=10&matching_block_id=807084001_343563883_2_1_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=807084001_343563883_2_1_0__33750&srepoch=1764173978&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&"> <!-- كرت فندق سيتيز إن -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة -->
+                <img src="images/سيتيز إن.jpg" alt="سيتيز إن"> <!-- صورة الفندق -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">سيتيز إن</div> <!-- اسم الفندق -->
+                    <div class="card-text">
+                        تشمل المرافق المتوفرة في مكان الإقامة هذا خدمة الغرف ومكتب استقبال يعمل على مدار الساعة، بالإضافة إلى واي فاي مجاني في جميع أنحاء مكان الإقامة.
+                    </div> <!-- وصف موجز لخدمات الفندق -->
+                    <a href="https://www.booking.com/hotel/sa/sytyz-n-llshqq-lfndqyh.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=807084001_343563883_2_1_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=10&highlighted_blocks=807084001_343563883_2_1_0&hpos=10&matching_block_id=807084001_343563883_2_1_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=807084001_343563883_2_1_0__33750&srepoch=1764173978&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&"
+                       target="_blank" class="btn">احجز الان</a> <!-- زر الحجز -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت سيتيز إن -->
+
+            <div class="card" data-id="فندق فخر ينبع" data-link="https://www.booking.com/hotel/sa/fkhr-ynb-3.ar.html?aid=356980&label=gog235jc-10CAsoxAFCCmZraHIteW5iLTNIAVgDaMQBiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALi85zJBsACAdICJGNjNDhhZGU3LThhOWUtNGUwYS1hMmNlLTgwNTEzYWQ5ZjZmM9gCAeACAQ&sid=a8ce1a17506792d12181d99e01ea77ff&age=0&all_sr_blocks=531133204_273905953_2_2_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=531133204_273905953_2_2_0&hpos=1&matching_block_id=531133204_273905953_2_2_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=531133204_273905953_2_2_0__23000&srepoch=1764178414&srpvid=4f707b71ed0303b3&type=total&ucfs=1&"> <!-- كرت فخر ينبع -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة -->
+                <img src="images/فندق فخر ينبع.jpg" alt="فندق فخر ينبع"> <!-- صورة الفندق -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">فندق فخر ينبع</div> <!-- عنوان الفندق -->
+                    <div class="card-text">
+                        يقع مكان إقامة "Fakher Yanbu 3 Furnished Units" في ينبع ويوفر إطلالة على البحر وواي فاي مجاني، فيما يبعد مسافة 26 كم عن شرم ينبع و5.5 كم عن ميناء ينبع التجاري.
+                    </div> <!-- وصف لموقع الفندق وإطلالاته -->
+                    <a href="https://www.booking.com/hotel/sa/fkhr-ynb-3.ar.html?aid=356980&label=gog235jc-10CAsoxAFCCmZraHIteW5iLTNIAVgDaMQBiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALi85zJBsACAdICJGNjNDhhZGU3LThhOWUtNGUwYS1hMmNlLTgwNTEzYWQ5ZjZmM9gCAeACAQ&sid=a8ce1a17506792d12181d99e01ea77ff&age=0&all_sr_blocks=531133204_273905953_2_2_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=531133204_273905953_2_2_0&hpos=1&matching_block_id=531133204_273905953_2_2_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=531133204_273905953_2_2_0__23000&srepoch=1764178414&srpvid=4f707b71ed0303b3&type=total&ucfs=1&"
+                       target="_blank" class="btn">احجز الان</a> <!-- زر الحجز -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت فخر ينبع -->
+
+            <div class="card" data-id="فندق فاتوران فرع ينبع" data-link="https://www.booking.com/hotel/sa/fndq-ftwrn-fr-ynb.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1371718201_423774039_0_0_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=7&highlighted_blocks=1371718201_423774039_0_0_0&hpos=7&matching_block_id=1371718201_423774039_0_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1371718201_423774039_0_0_0__17081&srepoch=1764173969&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&"> <!-- كرت فندق فاتوران -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة -->
+                <img src="images/فندق فاتوران فرع ينبع.jpg" alt="فندق فاتوران فرع ينبع"> <!-- صورة الفندق -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">فندق فاتوران فرع ينبع</div> <!-- عنوان الفندق -->
+                    <div class="card-text">
+                        يقع مكان إقامة "فندق فاتوران فرع ينبع" في ينبع في منطقة المدينة المنورة ويوفر إقامة مع واي فاي مجاني ومواقف خاصة للسيارات مجاناً.
+                    </div> <!-- وصف مختصر للفندق -->
+                    <a href="https://www.booking.com/hotel/sa/fndq-ftwrn-fr-ynb.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1371718201_423774039_0_0_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=7&highlighted_blocks=1371718201_423774039_0_0_0&hpos=7&matching_block_id=1371718201_423774039_0_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1371718201_423774039_0_0_0__17081&srepoch=1764173969&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&"
+                       target="_blank" class="btn">احجز الان</a> <!-- زر حجز -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت فندق فاتوران -->
+
+            <div class="card" data-id="فندق راديسون بلو" data-link="https://www.radissonhotels.com/ar-ae/hotels/radisson-blu-yanbu?facilitatorId=RHGSEM&cid=a:ps+b:bng+c:emea+i:brand+e:rdb+d:mea+r:brt+f:ar-AE+g:ho+h:SAYNB1+v:cf&gclid=945ad64389a71a8f1949bf6a093e933b&gclsrc=3p.ds&msclkid=945ad64389a71a8f1949bf6a093e933b&utm_source=bing&utm_medium=cpc&utm_campaign=MS_MEA_CR_EMEA_rh_Brand_Multiple_Multiple-Grouped_AR_PH%26EX_Multiple_T4&utm_term=%D9%81%D9%86%D8%AF%D9%82+%D8%B1%D8%A7%D8%AF%D9%8A%D8%B3%D9%88%D9%86+%D8%A8%D9%84%D9%88+%D9%8A%D9%86%D8%A8%D8%B9&utm_content=MS_MEA_CR_MEA_sk_Brand_Yanbu_SAYNB1_AR_PH%26EX_Saudi+Arabia"> <!-- كرت فندق راديسون بلو -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة -->
+                <img src="images/فندق راديسون بلو.jpg" alt="فندق راديسون بلو"> <!-- صورة الفندق -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">فندق راديسون بلو</div> <!-- عنوان الفندق -->
+                    <div class="card-text">
+                        يقع فندق راديسون بلو، ينبع مباشرة بجوار البحر الأحمر، وعلى بعد 20 دقيقة بالسيارة من مطار ينبع، ويوفر مركزاً للياقة البدنية وملعب تنس.
+                    </div> <!-- وصف موقع الفندق ومميزاته -->
+                    <a href="https://www.radissonhotels.com/ar-ae/hotels/radisson-blu-yanbu?facilitatorId=RHGSEM&cid=a:ps+b:bng+c:emea+i:brand+e:rdb+d:mea+r:brt+f:ar-AE+g:ho+h:SAYNB1+v:cf&gclid=945ad64389a71a8f1949bf6a093e933b&gclsrc=3p.ds&msclkid=945ad64389a71a8f1949bf6a093e933b&utm_source=bing&utm_medium=cpc&utm_campaign=MS_MEA_CR_EMEA_rh_Brand_Multiple_Multiple-Grouped_AR_PH%26EX_Multiple_T4&utm_term=%D9%81%D9%86%D8%AF%D9%82+%D8%B1%D8%A7%D8%AF%D9%8A%D8%B3%D9%88%D9%86+%D8%A8%D9%84%D9%88+%D9%8A%D9%86%D8%A8%D8%B9&utm_content=MS_MEA_CR_MEA_sk_Brand_Yanbu_SAYNB1_AR_PH%26EX_Saudi+Arabia"
+                       target="_blank" class="btn">احجز الان</a> <!-- زر حجز -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت فندق راديسون بلو -->
+
+            <div class="card" data-id="فندق فيوليت" data-link="https://www.booking.com/hotel/sa/fndq-fywlyt-violet-ynb.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1367632103_410314237_0_1_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=5&highlighted_blocks=1367632103_410314237_0_1_0&hpos=5&matching_block_id=1367632103_410314237_0_1_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1367632103_410314237_0_1_0__25740&srepoch=1764173964&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&"> <!-- كرت فندق فيوليت -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة -->
+                <img src="images/فندق فيوليت.jpg" alt="فندق فيوليت"> <!-- صورة الفندق -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">فندق فيوليت</div> <!-- اسم الفندق -->
+                    <div class="card-text">
+                        يوفر هذا الفندق المصنف نجمة واحدة خدمة الغرف، ومكتب استقبال يعمل على مدار الساعة، وواي فاي مجاني. يوفر الفندق غرفاً عائلية.
+                    </div> <!-- وصف لخدمات الفندق -->
+                    <a href="https://www.booking.com/hotel/sa/fndq-fywlyt-violet-ynb.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1367632103_410314237_0_1_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=5&highlighted_blocks=1367632103_410314237_0_1_0&hpos=5&matching_block_id=1367632103_410314237_0_1_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1367632103_410314237_0_1_0__25740&srepoch=1764173964&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&"
+                       target="_blank" class="btn">احجز الان</a> <!-- زر حجز -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت فندق فيوليت -->
+
+            <div class="card" data-id="YM Resort" data-link="https://www.booking.com/hotel/sa/taleeda-resort.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1067564601_379161344_0_0_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=3&highlighted_blocks=1067564601_379161344_0_0_0&hpos=3&matching_block_id=1067564601_379161344_0_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1067564601_379161344_0_0_0__33202&srepoch=1764173958&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&"> <!-- كرت YM Resort -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة -->
+                <img src="images/YM Resort.jpg" alt="YM Resort"> <!-- صورة للمنتجع -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">YM Resort</div> <!-- اسم المنتجع -->
+                    <div class="card-text">
+                        يتميز بمسبح خارجي ومواقف خاصة للسيارات مجاناً وحديقة وتراس. تشمل المرافق المتوفرة في مكان الإقامة هذا مطعماً، وخدمة الغرف، ومكتب استقبال يعمل على مدار الساعة.
+                    </div> <!-- وصف لتجهيزات المنتجع -->
+                    <a href="https://www.booking.com/hotel/sa/taleeda-resort.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1067564601_379161344_0_0_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=3&highlighted_blocks=1067564601_379161344_0_0_0&hpos=3&matching_block_id=1067564601_379161344_0_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1067564601_379161344_0_0_0__33202&srepoch=1764173958&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&"
+                       target="_blank" class="btn">احجز الان</a> <!-- زر الحجز -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت YM Resort -->
+
+            <div class="card" data-id="نوفوتيل ينبع البحر" data-link="https://www.booking.com/hotel/sa/novotel-yanbu.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=184260018_119191233_2_42_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=2&highlighted_blocks=184260018_119191233_2_42_0&hpos=2&matching_block_id=184260018_119191233_2_42_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=184260018_119191233_2_42_0__36000&srepoch=1764173956&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&"> <!-- كرت نوفوتيل ينبع البحر -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة -->
+                <img src="images/نوفوتيل ينبع البحر.jpg" alt="نوفوتيل ينبع البحر"> <!-- صورة الفندق -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">نوفوتيل ينبع البحر</div> <!-- اسم الفندق -->
+                    <div class="card-text">
+                        يوفر هذا الفندق المصنف 4 نجوم خدمة الغرف، ومكتب استقبال يعمل على مدار الساعة، وواي فاي مجاني. يتميز مكان الإقامة بمسبح خارجي طوال العام، ومركز للياقة البدنية، وساونا.
+                    </div> <!-- وصف لخدمات الفندق ومميزاته -->
+                    <a href="https://www.booking.com/hotel/sa/novotel-yanbu.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=184260018_119191233_2_42_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=2&highlighted_blocks=184260018_119191233_2_42_0&hpos=2&matching_block_id=184260018_119191233_2_42_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=184260018_119191233_2_42_0__36000&srepoch=1764173956&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&"
+                       target="_blank" class="btn">احجز الان</a> <!-- زر الحجز -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت نوفوتيل ينبع البحر -->
+
+            <div class="card" data-id="Platinum Hotel" data-link="https://www.booking.com/hotel/sa/fndq-bltynywm-yanbu-al-bahr.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1172760601_0_2_0_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=1172760601_0_2_0_0&hpos=1&matching_block_id=1172760601_0_2_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1172760601_0_2_0_0__38887&srepoch=1764173951&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&"> <!-- كرت بلاتينيوم هوتيل -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة -->
+                <img src="images/Platinum Hotel.jpg" alt="Platinum Hotel"> <!-- صورة الفندق -->
+                <div class="card-body"> <!-- جسم الكرت -->
+                    <div class="card-title">Platinum Hotel</div> <!-- اسم الفندق -->
+                    <div class="card-text">
+                        يوفر الفندق مسبحاً داخلياً، وخدمة الغرف، وواي فاي مجاني في جميع أنحاء مكان الإقامة. يوفر مكان إقامة "Platinum Hotel" للضيوف غرفاً مكيفة تحتوي على مكتب وثلاجة.
+                    </div> <!-- وصف لمرافق الفندق -->
+                    <a href="https://www.booking.com/hotel/sa/fndq-bltynywm-yanbu-al-bahr.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1172760601_0_2_0_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=1172760601_0_2_0_0&hpos=1&matching_block_id=1172760601_0_2_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1172760601_0_2_0_0__38887&srepoch=1764173951&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&"
+                       target="_blank" class="btn">احجز الان</a> <!-- زر الحجز -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت Platinum Hotel -->
+
+        </div> <!-- نهاية مسار الكروت الخاصة بالفنادق -->
+
+        <!-- زر التحريك لليمين --> <!-- تعليق يوضح وظيفة الزر -->
+        <button class="slide-btn right">&#10095;</button> <!-- زر السهم الأيمن -->
+    </div> <!-- نهاية حاوية سلايدر الإقامة -->
+</section> <!-- نهاية قسم خيارات الإقامة -->
+
+
+
+<section class="containerimg"> <!-- قسم جديد بعرض أوسع مخصص للخريطة التفاعلية -->
+    
+    <h2 >الخريطة التفاعلية</h2> <!-- عنوان قسم الخريطة التفاعلية -->
+
+<div class="map-wrapper"> <!-- حاوية تجمع بين القائمة الجانبية والخريطة نفسها -->
+
+    <!-- القائمة الجانبية --> <!-- تعليق يوضح بداية القائمة الجانبية على يمين/يسار الخريطة -->
+    <div class="map-sidebar"> <!-- حاوية الكروت التي تمثل نقاط على الخريطة -->
+<a href="https://www.seyaha.net/ar/details/675031d9d1821f028587b481?city=Yanbu%20City" class="card-link">  <!-- رابط خارجي لبيت الصائغ للفنون -->
+         <div class="map-card" data-lat="24.07922388331671" data-lng="38.06078558666978" data-name="بيت الصائغ للفنون" data-zoom="14"> <!-- كرت خريطة مع إحداثيات واسم ودرجة تكبير -->
+            <img src="images/بيت الصائغ للفنون.jpg" alt=" بيت الصائغ للفنون"> <!-- صورة بيت الصائغ للفنون -->
+            <span> بيت الصائغ للفنون</span> <!-- اسم الموقع الظاهر تحت الصورة -->
+        </div>
+</a>  <!-- نهاية رابط بيت الصائغ للفنون -->
+        <a href="https://ksaevent.com/events/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B2%D9%87%D9%88%D8%B1-%D9%88%D8%A7%D9%84%D8%AD%D8%AF%D8%A7%D8%A6%D9%82-2025/" class="card-link">  <!-- رابط مهرجان الزهور والحدائق -->
+        <div class="map-card" data-lat="24.032811351789924" data-lng="38.20139408798928" data-name="مهرجان الزهور والحدائق" data-zoom="13"> <!-- كرت الخريطة مع إحداثيات الفعالية -->
+            <img src="images/مهرجان الزهور والحدائق.jpg" alt="مهرجان الزهور والحدائق"> <!-- صورة المهرجان -->
+            <span> مهرجان الزهور والحدائق</span> <!-- نص اسم المهرجان -->
+        </div>
+ </a> <!-- نهاية رابط مهرجان الزهور -->
+
+        <a href="https://asianparkfestival.com/altthakr" class="card-link">  <!-- رابط فعالية آسيا بارك -->
+        <div class="map-card" data-lat="24.01466544007432" data-lng="38.22840963385806" data-name="آسيا بارك" data-zoom="12" > <!-- كرت خريطة لآسيا بارك -->
+            <img src="images/آسيا بارك.jpg" alt=" آسيا بارك"> <!-- صورة آسيا بارك -->
+            <span>آسيا بارك</span> <!-- اسم آسيا بارك -->
+        </div>
+</a> <!-- نهاية رابط آسيا بارك -->
+
+        <a href="https://www.ootlah.com/ar/attractions-saampynb-oth5059-a-day-trip-in-yanbu-on-a-wonderful-boat-do-not-miss-this-chance.html" class="card-link">  <!-- رابط رحلة بحرية -->
+        <div class="map-card" data-lat="24.173941134345114" data-lng="37.99119053927171" data-name=" رحلة بحرية في ينبع" data-zoom="13"> <!-- كرت الخريطة للرحلة البحرية -->
+            <img src="images/رحلة بحرية في ينبع.jpeg" alt=" رحلة بحرية في ينبع"> <!-- صورة الرحلة البحرية -->
+            <span>رحلة بحرية في ينبع</span> <!-- اسم النشاط -->
+        </div>
+</a> <!-- نهاية رابط رحلة بحرية -->
+
+        <a href="https://www.ootlah.com/ar/attractions-saampynb-oth5141-amazing-paratriking-experience-in-wadi-al-faqir.html" class="card-link">  <!-- رابط فعالية الطيران المظلي -->
+        <div class="map-card" data-lat="24.03882363504977" data-lng="38.20357233640443" data-name="الطيران المظلي" data-zoom="13"> <!-- كرت خريطة لتجربة الطيران المظلي -->
+            <img src="images/الطيران المظلي.jpg" alt="الطيران المظلي"> <!-- صورة للنشاط -->
+            <span> الطيران المظلي</span> <!-- اسم النشاط -->
+        </div>
+</a>  <!-- نهاية رابط الطيران المظلي -->
+
+        <a href="https://sa1932.com/%d9%8a%d9%86%d8%a8%d8%b9-%d8%a7%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae%d9%8a%d8%a9/" class="card-link">  <!-- رابط ينبع التاريخية -->
+        <div class="map-card" data-lat="24.07943302624567" data-lng="38.06132468084929" data-name="ينبع التاريخية" data-zoom="16"> <!-- كرت خريطة للمنطقة التاريخية -->
+            <img src="images/ينبع التاريخية.jpg" alt="ينبع التاريخية"> <!-- صورة للمنطقة التاريخية -->
+            <span>ينبع التاريخية</span> <!-- اسم الموقع -->
+        </div>
+</a> <!-- نهاية رابط ينبع التاريخية -->
+
+        <a href="https://ksaevent.com/events/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D9%8A%D9%86%D8%A8%D8%B9-%D9%87%D9%88%D8%A7%D9%86%D8%A7-2024/" class="card-link">  <!-- رابط مهرجان ينبع هوانا -->
+         <div class="map-card" data-lat="24.015604814807542" data-lng="38.16808837830337" data-name="ينبع هوانا" data-zoom="16"> <!-- كرت خريطة لفعالية ينبع هوانا -->
+            <img src="images/ينبع هوانا.webp" alt="ينبع هوانا"> <!-- صورة للمهرجان -->
+            <span>ينبع هوانا</span> <!-- اسم المهرجان -->
+        </div>
+</a> <!-- نهاية رابط ينبع هوانا -->
+
+        <a href="https://www.bayut.sa/blog/%D8%A7%D9%83%D8%AA%D8%B4%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D9%8A%D9%86%D8%A8%D8%B9-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9/" class="card-link">  <!-- رابط بحيرة ينبع الصناعية -->
+         <div class="map-card" data-lat="24.008323384984852" data-lng="38.23151814064152" data-name="بحيرة ينبع الصناعية" data-zoom="16"> <!-- كرت خريطة للبحيرة الصناعية -->
+            <img src="images/بحيرة ينبع الصناعية.jpg" alt="بحيرة ينبع الصناعية"> <!-- صورة للبحيرة -->
+            <span>بحيرة ينبع الصناعية</span> <!-- اسم الموقع -->
+        </div>
+</a> <!-- نهاية رابط بحيرة ينبع الصناعية -->
+
+        <a href="https://safarway.com/property/radwa-museum" class="card-link">  <!-- رابط متحف رضوى -->
+        <div class="map-card" data-lat="24.08077797120687" data-lng="38.06166655598256" data-name=" متحف رضوى التراثي" data-zoom="12"> <!-- كرت خريطة لمتحف رضوى -->
+            <img src="images/متحف رضوى التراثي.jpg" alt=" متحف رضوى التراثي"> <!-- صورة للمتحف -->
+            <span> متحف رضوى التراثي</span> <!-- اسم المتحف -->
+        </div>
+</a>  <!-- نهاية رابط متحف رضوى -->
+
+        <a href="https://sa1932.com/%D9%8A%D9%86%D8%A8%D8%B9-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9/" class="card-link">  <!-- رابط إضافي ليبع التاريخية -->
+         <div class="map-card" data-lat="24.079462411902274" data-lng="38.06119593481854" data-name="ينبع التاريخية" data-zoom="13"> <!-- كرت خريطة آخر لنفس المنطقة -->
+            <img src="images/ينبع التاريخية2.jpg" alt="ينبع التاريخية"> <!-- صورة أخرى ليبع التاريخية -->
+            <span> ينبع التاريخية</span> <!-- اسم الموقع -->
+        </div>
+</a> <!-- نهاية رابط ينبع التاريخية -->
+
+        
+        <a href="https://ksa-gate.com/%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d9%85%d9%85%d8%aa%d8%b9%d8%a9-%d9%81%d9%8a-%d8%ad%d8%af%d9%8a%d9%82%d8%a9-%d8%a7%d9%84%d8%b3%d9%85%d9%8a%d8%b1%d9%8a/" class="card-link">  <!-- رابط حديقة السميري العامة -->
+         <div class="map-card" data-lat="24.013156184766647" data-lng="38.21534191497449" data-name="حديقة السميري العامّة" data-zoom="16"> <!-- كرت خريطة للحديقة -->
+            <img src="images/حديقة السميري العامّة.jpg" alt="حديقة السميري العامّة"> <!-- صورة الحديقة -->
+            <span> بيت الصائغ للفنون</span> <!-- نص معروض (يبدو خطأ ويجب أن يكون اسم الحديقة) -->
+        </div>
+</a> <!-- نهاية رابط حديقة السميري -->
+
+        
+
+        <a href="https://www.bayut.sa/blog/%D8%A7%D9%83%D8%AA%D8%B4%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D9%81%D9%8A%D8%B1%D9%88%D8%B2-%D9%8A%D9%86%D8%A8%D8%B9/" class="card-link">  <!-- رابط حديقة الفيروز -->
+         <div class="map-card" data-lat="23.996804596828216" data-lng="38.22005913640587" data-name="حديقة الفيروز" data-zoom="13"> <!-- كرت خريطة للحديقة -->
+            <img src="images/حديقة الفيروز.jpg" alt=" حديقة الفيروز"> <!-- صورة الحديقة -->
+            <span> حديقة الفيروز</span> <!-- اسم الحديقة -->
+        </div>
+</a> <!-- نهاية رابط حديقة الفيروز -->
+
+         <a href="https://www.rehlat.com.sa/ar/explore/yanbo/oyster-island-yanbo-saudi-lxbcrlfrvg" class="card-link">  <!-- رابط جزيرة المحار -->
+         <div class="map-card" data-lat="23.989709420724974" data-lng="38.188644620018565" data-name=" جزيرة المحار" data-zoom="12"> <!-- كرت خريطة للجزيرة -->
+            <img src="images/جزيرة المحار.jpg" alt=" جزيرة المحار"> <!-- صورة الجزيرة -->
+            <span> جزيرة المحار</span> <!-- اسم الجزيرة -->
+        </div>
+</a>  <!-- نهاية رابط جزيرة المحار -->
+
+        <a href="https://www.almosafer.com/ar/city-guides/yanbu/historical-places/the-sunken-ship?adgroupName=&destination=&destinationiata=&msclkid=883b924aa53e17a70a34fb62a2aab205&ncr=&origin=&originiata=&sem=&subtitle=&title=&utm_campaign=626375803&utm_content=1269936917342713&utm_medium=cpc&utm_source=bing&utm_term=KSA-Flights-Account-Arabic" class="card-link">  <!-- رابط السفينة الغارقة -->
+         <div class="map-card" data-lat="24.182361563274565" data-lng="37.93025757317385" data-name="السفينة الغارقة" data-zoom="13"> <!-- كرت خريطة لموقع السفينة -->
+            <img src="images/السفينة اليونانية الغارقة.jpeg" alt="السفينة الغارقة"> <!-- صورة السفينة -->
+            <span> السفينة الغارقة</span> <!-- اسم الموقع -->
+        </div>
+</a>  <!-- نهاية رابط السفينة الغارقة -->
+
+        <a href="https://www.booking.com/hotel/sa/jyst-hws.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1008261305_403105202_2_2_0_597829&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=12&highlighted_blocks=1008261305_403105202_2_2_0_597829&hpos=12&matching_block_id=1008261305_403105202_2_2_0_597829&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1008261305_403105202_2_2_0_597829_44935&srepoch=1764173984&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&" class="card-link">  <!-- رابط فندق جيست هاوس -->
+         <div class="map-card" data-lat="24.077135468653854" data-lng="38.03495593613636" data-name=" فندق جيست هاوس " data-zoom="13"> <!-- كرت خريطة للفندق -->
+            <img src="images/فندق جيست هاوس.jpg" alt=" فندق جيست هاوس"> <!-- صورة للفندق -->
+            <span> فندق جيست هاوس</span> <!-- اسم الفندق -->
+        </div>
+</a> <!-- نهاية رابط فندق جيست هاوس -->
+
+        <a href="https://www.booking.com/hotel/sa/sytyz-n-llshqq-lfndqyh.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=807084001_343563883_2_1_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=10&highlighted_blocks=807084001_343563883_2_1_0&hpos=10&matching_block_id=807084001_343563883_2_1_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=807084001_343563883_2_1_0__33750&srepoch=1764173978&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&" class="card-link">  <!-- رابط سيتيز إن -->
+        <div class="map-card" data-lat="24.06392547126807" data-lng="38.09220685783431" data-name=" سيتيز إن" data-zoom="17"> <!-- كرت خريطة للفندق -->
+            <img src="images/سيتيز إن.jpg" alt="سيتيز إن"> <!-- صورة للفندق -->
+            <span> سيتيز إن</span> <!-- اسم الفندق -->
+        </div>
+</a> <!-- نهاية رابط سيتيز إن -->
+
+        <a href="https://www.booking.com/hotel/sa/fkhr-ynb-3.ar.html?aid=356980&label=gog235jc-10CAsoxAFCCmZraHIteW5iLTNIAVgDaMQBiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALi85zJBsACAdICJGNjNDhhZGU3LThhOWUtNGUwYS1hMmNlLTgwNTEzYWQ5ZjZmM9gCAeACAQ&sid=a8ce1a17506792d12181d99e01ea77ff&age=0&all_sr_blocks=531133204_273905953_2_2_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=531133204_273905953_2_2_0&hpos=1&matching_block_id=531133204_273905953_2_2_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=531133204_273905953_2_2_0__23000&srepoch=1764178414&srpvid=4f707b71ed0303b3&type=total&ucfs=1&" class="card-link">  <!-- رابط فخر ينبع -->
+         <div class="map-card" data-lat="24.06286548297903" data-lng="38.09342654219241" data-name=" فندق فخر ينبع" data-zoom="17"> <!-- كرت خريطة للفندق -->
+            <img src="images/فندق فخر ينبع.jpg" alt=" فندق فخر ينبع"> <!-- صورة للفندق -->
+            <span> فندق فخر ينبع</span> <!-- اسم الفندق -->
+        </div>
+</a> <!-- نهاية رابط فخر ينبع -->
+
+        <a href="https://www.booking.com/hotel/sa/fndq-ftwrn-fr-ynb.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1371718201_423774039_0_0_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=7&highlighted_blocks=1371718201_423774039_0_0_0&hpos=7&matching_block_id=1371718201_423774039_0_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1371718201_423774039_0_0_0__17081&srepoch=1764173969&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&" class="card-link">  <!-- رابط فندق فاتوران -->
+        <div class="map-card" data-lat="24.071394691132376" data-lng="38.09688688852134" data-name=" فندق فاتوران فرع ينبع" data-zoom="16"> <!-- كرت خريطة للفندق -->
+            <img src="images/فندق فاتوران فرع ينبع.jpg" alt=" فندق فاتوران فرع ينبع"> <!-- صورة للفندق -->
+            <span> فندق فاتوران فرع ينبع</span> <!-- اسم الفندق -->
+        </div>
+</a> <!-- نهاية رابط فندق فاتوران -->
+
+        <a href="https://www.radissonhotels.com/ar-ae/hotels/radisson-blu-yanbu?facilitatorId=RHGSEM&cid=a:ps+b:bng+c:emea+i:brand+e:rdb+d:mea+r:brt+f:ar-AE+g:ho+h:SAYNB1+v:cf&gclid=945ad64389a71a8f1949bf6a093e933b&gclsrc=3p.ds&msclkid=945ad64389a71a8f1949bf6a093e933b&utm_source=bing&utm_medium=cpc&utm_campaign=MS_MEA_CR_EMEA_rh_Brand_Multiple_Multiple-Grouped_AR_PH%26EX_Multiple_T4&utm_term=%D9%81%D9%86%D8%AF%D9%82+%D8%B1%D8%A7%D8%AF%D9%8A%D8%B3%D9%88%D9%86+%D8%A8%D9%84%D9%88+%D9%8A%D9%86%D8%A8%D8%B9&utm_content=MS_MEA_CR_MEA_sk_Brand_Yanbu_SAYNB1_AR_PH%26EX_Saudi+Arabia" class="card-link">  <!-- رابط راديسون بلو -->
+        <div class="map-card" data-lat="24.066166425795785" data-lng="38.08742345174715" data-name=" فندق راديسون بلو" data-zoom="17"> <!-- كرت خريطة للفندق -->
+            <img src="images/فندق راديسون بلو.jpg" alt="فندق راديسون بلو"> <!-- صورة للفندق -->
+            <span> فندق راديسون بلو</span> <!-- اسم الفندق -->
+        </div>
+</a> <!-- نهاية رابط راديسون بلو -->
+
+        <a href="https://www.booking.com/hotel/sa/fndq-fywlyt-violet-ynb.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1367632103_410314237_0_1_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=5&highlighted_blocks=1367632103_410314237_0_1_0&hpos=5&matching_block_id=1367632103_410314237_0_1_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1367632103_410314237_0_1_0__25740&srepoch=1764173964&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&" class="card-link">  <!-- رابط فندق فيوليت -->
+        <div class="map-card" data-lat="24.09434898381454" data-lng="38.026412696459026" data-name=" فيوليت ينبع" data-zoom="14"> <!-- كرت خريطة للفندق -->
+            <img src="images/فندق فيوليت.jpg" alt=" فيوليت ينبع"> <!-- صورة للفندق -->
+            <span> فيوليت ينبع</span> <!-- اسم الفندق -->
+        </div>
+</a> <!-- نهاية رابط فندق فيوليت -->
+
+        <a href="https://www.booking.com/hotel/sa/taleeda-resort.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1067564601_379161344_0_0_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=3&highlighted_blocks=1067564601_379161344_0_0_0&hpos=3&matching_block_id=1067564601_379161344_0_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1067564601_379161344_0_0_0__33202&srepoch=1764173958&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&" class="card-link">  <!-- رابط YM Resort -->
+        <div class="map-card" data-lat="24.09672114582281" data-lng="38.00297102019309" data-name=" YM Resort" data-zoom="16"> <!-- كرت خريطة للمنتجع -->
+            <img src="images/YM Resort.jpg" alt=" YM Resort"> <!-- صورة للمنتجع -->
+            <span> YM Resort</span> <!-- اسم المنتجع -->
+        </div>
+</a> <!-- نهاية رابط YM Resort -->
+        
+        <a href="https://www.booking.com/hotel/sa/novotel-yanbu.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=184260018_119191233_2_42_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=2&highlighted_blocks=184260018_119191233_2_42_0&hpos=2&matching_block_id=184260018_119191233_2_42_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=184260018_119191233_2_42_0__36000&srepoch=1764173956&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&" class="card-link">  <!-- رابط نوفوتيل ينبع البحر -->
+        <div class="map-card" data-lat="24.07983111117461" data-lng="38.029832511803065" data-name=" نوفوتيل ينبع البحر" data-zoom="14"> <!-- كرت خريطة للفندق -->
+            <img src="images/نوفوتيل ينبع البحر.jpg" alt=" Tنوفوتيل ينبع البحر"> <!-- صورة للفندق -->
+            <span> نوفوتيل ينبع البحر</span> <!-- اسم الفندق -->
+        </div>
+</a> <!-- نهاية رابط نوفوتيل ينبع البحر -->
+
+        <a href="https://www.booking.com/hotel/sa/fndq-bltynywm-yanbu-al-bahr.ar.html?aid=325250&label=yanbu-GGf0KRuElNAEaFsMFV6T6AS650650104662%3Apl%3Ata%3Ap135%3Ap2260%2C000%3Aac%3Aap%3Aneg%3Afi%3Atiaud-2382347442848%3Akwd-37324826838%3Alp9199200%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZBh1Z24Ekd1M&sid=a8ce1a17506792d12181d99e01ea77ff&all_sr_blocks=1172760601_0_2_0_0&checkin=2025-12-01&checkout=2025-12-02&dest_id=-3101071&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=1172760601_0_2_0_0&hpos=1&matching_block_id=1172760601_0_2_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1172760601_0_2_0_0__38887&srepoch=1764173951&srpvid=1a8172bd4a2502d3&type=total&ucfs=1&" class="card-link">  <!-- رابط Platinum Hotel -->
+         <div class="map-card" data-lat="24.07426731297189" data-lng="38.1060704796927" data-name=" Platinum Hotel" data-zoom="14"> <!-- كرت خريطة للفندق -->
+            <img src="images/Platinum Hotel.jpg" alt=" Platinum Hotel"> <!-- صورة للفندق -->
+            <span>Platinum Hotel</span> <!-- اسم الفندق -->
+        </div>
+</a> <!-- نهاية رابط Platinum Hotel -->
+
+    </div> <!-- نهاية القائمة الجانبية -->
+
+    <!-- صندوق الخريطة --> <!-- تعليق يوضح أن هذا العنصر هو وعاء الخريطة -->
+    <div id="map" data-first-zoom="10"></div> <!-- عنصر الخريطة الفعلي مع مستوى التكبير الابتدائي -->
+
+</div> <!-- نهاية حاوية الخريطة مع القائمة الجانبية -->
+
+
+<!-- مكتبة Leaflet --> <!-- تعليق يوضح استيراد مكتبة Leaflet للخرائط -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" /> <!-- استيراد ملف CSS الخاص بمكتبة Leaflet -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script> <!-- استيراد ملف جافاسكربت الخاص بمكتبة Leaflet -->
+
+<!-- ملف JS واحد لكل الصفحات --> <!-- تعليق يوضح أن ملف map.js مستخدم في عدة صفحات -->
+<script src="js/map.js"></script> <!-- استيراد ملف جافاسكربت المسؤول عن إعداد الخريطة وتحديد العلامات -->
+
+
+</section> <!-- نهاية قسم الخريطة التفاعلية -->
+
+<footer> <!-- بداية تذييل الصفحة -->
+    <p>&copy; 2025 رحّول - جميع الحقوق محفوظة</p> <!-- نص الحقوق الفكرية والملكية للموقع -->
+    <div> <!-- حاوية روابط شبكات التواصل الاجتماعي -->
+        <a href="#">فيسبوك</a> |  <!-- رابط (وهمي حالياً) لصفحة فيسبوك -->
+        <a href="#">تويتر</a> |  <!-- رابط (وهمي حالياً) لصفحة تويتر -->
+        <a href="#">إنستجرام</a> <!-- رابط (وهمي حالياً) لصفحة إنستجرام -->
+    </div> <!-- نهاية حاوية روابط التواصل -->
+</footer> <!-- نهاية تذييل الصفحة -->
+
+<script src="script.js"></script> <!-- ربط ملف جافاسكربت العام للموقع للتحكم في السلايدر والمفضلة وزر اقرأ المزيد وغيرها -->
+</body> <!-- نهاية جسم الصفحة -->
+</html> <!-- نهاية مستند HTML بالكامل -->

@@ -1,0 +1,109 @@
+<!DOCTYPE html> <!-- تعريف نوع المستند كـ HTML5 -->
+<html lang="ar" dir="rtl"> <!-- بداية صفحة HTML، اللغة عربية واتجاه النص من اليمين لليسار -->
+<head> <!-- بداية قسم الرأس الذي يحتوي على إعدادات الصفحة -->
+    <meta charset="UTF-8"> <!-- ترميز الأحرف ليكون UTF-8 (يدعم العربية) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- جعل التصميم متجاوب مع شاشات الجوال -->
+    <title>خطة رحلتي | رحول</title> <!-- عنوان الصفحة الذي يظهر في تبويب المتصفح -->
+    <link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيقات الخارجي CSS -->
+</head> <!-- نهاية قسم الرأس -->
+
+<body> <!-- بداية جسم الصفحة المرئي للمستخدم -->
+
+<!-- Navbar شريط التنقل العلوي -->
+<nav class="navbar"> <!-- عنصر الـ Navbar الرئيسي مع كلاس للتنسيق -->
+    <div class="navbar-left"> <!-- جزء من الشريط في الجهة اليسرى (أو اليمنى بحسب الـ RTL) -->
+       <a href="index.html" class="brand"> <!-- رابط الشعار يعيد المستخدم للصفحة الرئيسية -->
+            <img src="images/logo.png" alt="شعار موقع رحول" style="height: 60px; margin-left: 5px; vertical-align: middle;"> <!-- صورة الشعار مع بعض التنسيقات inline -->
+       </a> <!-- نهاية رابط الشعار -->
+    </div> <!-- نهاية القسم الأيسر من الـ navbar -->
+
+    <ul class="nav-links"> <!-- قائمة روابط التنقل الرئيسية -->
+        <li class="dropdown-dest"> <!-- عنصر قائمة يحتوي على قائمة منسدلة للوجهات -->
+            <a href="#" id="destBtn">الوجهات</a> <!-- زر / رابط فتح القائمة المنسدلة للوجهات -->
+            <ul class="dropdown-menu" id="destMenu"> <!-- قائمة منسدلة تحتوي على مدن مختلفة -->
+                <li><a href="riyadh.html">الرياض</a></li> <!-- رابط صفحة الرياض -->
+                <li><a href="jeddah.html">جدة</a></li> <!-- رابط صفحة جدة -->
+                <li><a href="alula.html">العلا</a></li> <!-- رابط صفحة العلا -->
+                <li><a href="diriyah.html">الدرعية</a></li> <!-- رابط صفحة الدرعية -->
+                <li> <!-- عنصر قائمة أخير يحتوي على رابطين -->
+                    <a href="abha.html">أبها</a> <!-- رابط صفحة أبها -->
+                    <a href="View all.html">عرض الكل </a> <!-- رابط صفحة عرض جميع الوجهات -->
+                </li> <!-- نهاية عنصر قائمة أبها + عرض الكل -->
+            </ul> <!-- نهاية القائمة المنسدلة للوجهات -->
+        </li> <!-- نهاية عنصر الوجهات في الـ navbar -->
+
+        <li><a href="Trip planner.html">مخطط الرحلات</a></li> <!-- رابط صفحة مخطط الرحلات -->
+        <li><a href="Interactive map.html">الخريطة التفاعلية</a></li> <!-- رابط صفحة الخريطة التفاعلية -->
+        <li><a href="religious.html">السياحة الدينية</a> <!-- رابط صفحة السياحة الدينية (يفضّل إغلاق li هنا) -->
+        <li><a href="#">المراجعات</a></li> <!-- رابط قسم المراجعات (حالياً لا يذهب لصفحة حقيقية) -->
+    </ul> <!-- نهاية قائمة روابط التنقل -->
+
+    <!-- زر اللغة وتسجيل الدخول + زر المفضلة -->
+    <div class="nav-actions"> <!-- حاوية للأزرار في يمين الـ navbar -->
+        <button class="circle-btn" onclick="location.href='favorites.html'"> <!-- زر دائري ينقل إلى صفحة المفضلة عند الضغط -->
+            <svg class="fav-icon" viewBox="0 0 24 24" fill="none"> <!-- أيقونة المفضلة (قلب) باستخدام SVG -->
+                <path 
+                    d="M12 20.3c-.3-.2-5.9-3.9-8.4-7.4C1.2 9.1 2 5 5.2 3.4c1.7-.9 4-.5 5.5 1.3.3.4.6.7.8 1 .2-.3.5-.6.8-1 1.5-1.9 3.8-2.3 5.5-1.3C22 5 22.8 9.1 20.4 12.9c-2.4 3.5-8.1 7.2-8.4 7.4z"
+                    stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/> <!-- مسار رسم القلب -->
+            </svg>
+        </button>
+
+        <div class="dropdown"> <!-- قائمة منسدلة لاختيار اللغة -->
+            <button class="dropbtn" id="langBtn">🌐 اللغة</button> <!-- زر فتح قائمة اللغة -->
+            <div class="dropdown-content" id="langMenu"> <!-- محتوى القائمة المنسدلة للغات -->
+                <a href="#"> العربية</a> <!-- اختيار اللغة العربية (افتراضياً) -->
+                <a href="#"> English</a> <!-- اختيار اللغة الإنجليزية -->
+                <a href="#"> Türkçe</a> <!-- اختيار اللغة التركية -->
+            </div> <!-- نهاية محتوى قائمة اللغة -->
+        </div> <!-- نهاية حاوية القائمة المنسدلة للغة -->
+
+        <button class="login-btn">تسجيل الدخول</button> <!-- زر تسجيل الدخول -->
+    </div> <!-- نهاية قسم أزرار الـ navbar -->
+</nav> <!-- نهاية شريط التنقل -->
+
+<section class="container" style="margin-top:120px; text-align:center;"> <!-- قسم رئيسي لمحتوى خطة الرحلة مع بعض التنسيقات -->
+    <h2 class="title">خطة رحلتك</h2> <!-- عنوان القسم الرئيسي -->
+
+    <!-- ملخص بسيط لحالة الخطة -->
+    <p id="planPreviewText" style="margin-bottom:20px; font-size:18px;">
+        لا توجد أي عناصر محفوظة بعد. <!-- نص مبدئي يظهر إذا لم توجد خطة أو عناصر محفوظة -->
+    </p>
+
+    <!-- هنا تُعرض الكروت المنقولة من صفحة مخطط الرحلات -->
+    <div class="cards" id="planCardsContainer"></div> <!-- حاوية للكروت التي تم حفظها في الخطة، سيتم ملؤها عن طريق JavaScript -->
+    
+    <!-- الأزرار الخاصة بالتفاعل مع الخطة -->
+    <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:40px;"> <!-- حاوية أفقية للأزرار -->
+        <button type="button" id="viewPlanBtn" class="btn">عرض الخطة كنص</button> <!-- زر لعرض الخطة داخل مودال كنص -->
+        <button type="button" id="downloadPlanPdfBtn" class="btn">تحميل الخطة PDF</button> <!-- زر لتحويل الخطة إلى PDF وتحميلها -->
+        <button type="button" id="shareWhatsAppBtn" class="btn">مشاركة عبر واتساب</button> <!-- زر لمشاركة تفاصيل الخطة عبر واتساب -->
+    </div>
+</section> <!-- نهاية قسم خطة الرحلة -->
+
+<!-- مودال عرض الخطة كنص -->
+<div class="trip-plan-modal-overlay" id="tripPlanModalOverlay"> <!-- طبقة شفافة خلف المودال للتحكم في الإظهار والإخفاء -->
+    <div class="trip-plan-modal"> <!-- صندوق المودال نفسه -->
+        <div class="trip-plan-modal-header"> <!-- ترويسة المودال -->
+            <h3>تفاصيل خطة رحلتي</h3> <!-- عنوان المودال -->
+            <button class="close-trip-plan-modal" type="button">&times;</button> <!-- زر إغلاق المودال (علامة ×) -->
+        </div>
+        <div class="trip-plan-modal-body"> <!-- جسم المودال الذي يحتوي على محتوى الخطة -->
+            <ul id="tripPlanModalList"></ul> <!-- قائمة سيتم تعبئتها بعناصر الخطة (عن طريق JavaScript) -->
+        </div>
+        <div class="trip-plan-modal-footer" style="text-align:left;"> <!-- تذييل المودال -->
+            <button class="close-trip-plan-modal btn" type="button">إغلاق</button> <!-- زر إغلاق المودال -->
+        </div>
+    </div>
+</div> <!-- نهاية طبقة المودال -->
+
+<!-- Toast Notification إشعار صغير يظهر في أسفل الشاشة -->
+<div id="toast" class="toast"> <!-- حاوية الـ Toast -->
+    <span id="toastMsg"></span> <!-- مكان نص الإشعار المتغير من خلال JavaScript -->
+    <button id="toastActionBtn">عرض الخطة</button> <!-- زر داخل الإشعار، مثلاً يفتح المودال عند الضغط -->
+</div>
+
+<!-- ربط ملف الجافاسكربت الذي يحتوي على منطق الصفحة -->
+<script src="script.js"></script> <!-- استدعاء ملف script.js لتنفيذ الأكواد (مثل تعبئة الكروت والتعامل مع الأزرار والمودال) -->
+
+</body> <!-- نهاية جسم الصفحة -->
+</html> <!-- نهاية مستند HTML -->

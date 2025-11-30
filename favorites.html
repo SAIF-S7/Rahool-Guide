@@ -1,0 +1,75 @@
+<!DOCTYPE html> <!-- تعريف نوع المستند HTML5 -->
+<html lang="ar" dir="rtl"> <!-- بداية صفحة HTML – اللغة عربية والاتجاه RTL -->
+<head> <!-- بداية رأس الصفحة -->
+
+    <meta charset="UTF-8"> <!-- ترميز UTF-8 ليعرض العربية بشكل صحيح -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- جعل الموقع متجاوب للجوال -->
+    <title>المفضلة  </title> <!-- عنوان الصفحة في المتصفح -->
+    <link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيق CSS -->
+
+</head> <!-- نهاية الرأس -->
+
+<body> <!-- بداية محتوى الصفحة -->
+
+<!-- Navbar -->
+<nav class="navbar"> <!-- شريط التنقل العلوي -->
+
+    <div class="navbar-left"> <!-- القسم الأيسر من النافبار -->
+       <a href="index.html" class="brand"> <!-- رابط للصفحة الرئيسية -->
+    <img src="images/logo.png" alt="شعار موقع رحول" style="height: 60px; margin-left: 5px; vertical-align: middle;"> <!-- شعار الموقع -->
+    </a>
+</div>
+
+     <ul class="nav-links"> <!-- قائمة الروابط الرئيسية -->
+        <li class="dropdown-dest"> <!-- عنصر منسدِل للوجهات -->
+    <a href="#" id="destBtn">الوجهات</a> <!-- زر فتح القائمة المنسدلة -->
+    <ul class="dropdown-menu" id="destMenu"> <!-- قائمة الوجهات -->
+        <li><a href="riyadh.html">الرياض</a></li> <!-- رابط الرياض -->
+        <li><a href="jeddah.html">جدة</a></li> <!-- رابط جدة -->
+        <li><a href="alula.html">العلا</a></li> <!-- رابط العلا -->
+        <li><a href="diriyah.html">الدرعية</a></li> <!-- رابط الدرعية -->
+        <li><a href="abha.html">أبها</a> <a href="View all.html">عرض الكل </a></li> <!-- رابط أبها + عرض الكل -->
+    </li>
+    </ul>
+
+        <li><a href="Trip planner.html">مخطط الرحلات</a></li> <!-- رابط مخطط الرحلات -->
+        <li><a href="Interactive map.html">الخريطة التفاعلية</a></li> <!-- رابط الخريطة التفاعلية -->
+        <li ><a href="religious.html">السياحة الدينية</a> <!-- رابط السياحة الدينية -->
+        <li><a href="#">المراجعات</a></li> <!-- رابط المراجعات -->
+    </ul>
+
+    <!-- زر اللغة وتسجيل الدخول -->
+    <div class="nav-actions"> <!-- منطقة أزرار اللغة وتسجيل الدخول -->
+
+        <div class="dropdown"> <!-- قائمة تغيير اللغة -->
+            <button class="dropbtn" id="langBtn">🌐 اللغة</button> <!-- زر لغة -->
+            <div class="dropdown-content" id="langMenu"> <!-- قائمة اللغات -->
+                <a href="#"> العربية</a> <!-- خيار العربية -->
+                <a href="#"> English</a> <!-- خيار الإنجليزية -->
+                <a href="#"> Türkçe</a> <!-- خيار التركية -->
+            </div>
+        </div>
+
+        <button class="login-btn">تسجيل الدخول</button> <!-- زر تسجيل الدخول -->
+    </div>
+</nav> <!-- نهاية شريط التنقل -->
+
+<!-- Carousel -->
+<div class="carousel"> <!-- منطقة السلايدر الرئيسي -->
+    <img src="" class="active" alt=" " style="height: 100px; object-fit: cover;"> <!-- صورة السلايدر (فارغة الآن) -->
+    <div class="carousel-text"> <!-- نص فوق السلايدر -->
+        <h2 class="title" style="font-size:60px; font-weight:bold;">    </h2> <!-- عنوان السلايدر (فارغ) -->
+        <p>   </p>  <!-- نص فرعي (فارغ) -->
+    </div>
+</div>
+
+<section class="favContainer"> <!-- قسم يحتوي على المفضلة -->
+<h1 class="titleright">قائمة المفضلة</h1> <!-- عنوان قسم المفضلة -->
+<div id="favContainer" class="cards-track"></div> <!-- مكان ظهور الكروت من LocalStorage -->
+
+</section>
+
+<!-- رابط ملف الجافاسكريبت -->
+<script src="script.js"></script> <!-- استدعاء ملف JS المسؤول عن المفضلة -->
+</body> <!-- نهاية محتوى الصفحة -->
+</html> <!-- نهاية وثيقة HTML -->

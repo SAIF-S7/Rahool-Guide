@@ -1,0 +1,494 @@
+<!DOCTYPE html> <!-- تعريف نوع المستند على أنه HTML5 -->
+<html lang="ar" dir="rtl"> <!-- بداية صفحة HTML وتحديد اللغة عربية واتجاه النص من اليمين إلى اليسار -->
+<head> <!-- بداية قسم الرأس الذي يحتوي على إعدادات ومعلومات عن الصفحة -->
+    <meta charset="UTF-8"> <!-- تعيين ترميز الحروف ليكون UTF-8 لدعم العربية بشكل صحيح -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- جعل الصفحة متوافقة مع شاشات الجوال (تصميم متجاوب) -->
+    <title> الطائف </title> <!-- عنوان الصفحة الذي يظهر في تبويب المتصفح -->
+    <link rel="stylesheet" href="style.css"> <!-- ربط ملف التنسيق الخارجي CSS بالصفحة -->
+</head> <!-- نهاية قسم الرأس -->
+<body> <!-- بداية محتوى الصفحة الفعلي -->
+
+<!-- Navbar -->
+<nav class="navbar"> <!-- شريط التنقل العلوي (النافبار) مع كلاس للتصميم -->
+    <div class="navbar-left"> <!-- قسم يسار النافبار (أو يمينه حسب الاتجاه) لعرض الشعار -->
+       <a href="index.html" class="brand"> <!-- رابط يعيد المستخدم للصفحة الرئيسية مع كلاس للشعار -->
+    <img src="images/logo.png" alt="شعار موقع رحول" style="height: 60px; margin-left: 5px; vertical-align: middle;"> <!-- صورة شعار الموقع مع بعض التنسيق الداخلي -->
+    </a> <!-- نهاية رابط الشعار -->
+    
+</div> <!-- نهاية قسم الشعار -->
+
+     <ul class="nav-links"> <!-- قائمة الروابط الرئيسية في النافبار -->
+        <li class="dropdown-dest"> <!-- عنصر قائمة يحتوي على قائمة منسدلة للوجهات -->
+    <a href="#" id="destBtn">الوجهات</a> <!-- زر/رابط لفتح القائمة المنسدلة الخاصة بالوجهات -->
+    <ul class="dropdown-menu" id="destMenu"> <!-- قائمة فرعية منسدلة للوجهات -->
+        <li><a href="riyadh.html">الرياض</a></li> <!-- رابط صفحة الرياض -->
+        <li><a href="jeddah.html">جدة</a></li> <!-- رابط صفحة جدة -->
+        <li><a href="alula.html">العلا</a></li> <!-- رابط صفحة العلا -->
+        <li><a href="diriyah.html">الدرعية</a></li> <!-- رابط صفحة الدرعية -->
+        <li><a href="abha.html">أبها</a> <a href="View all.html">عرض الكل </a></li> <!-- رابط صفحة أبها ورابط لعرض جميع الوجهات -->
+    </li> <!-- إغلاق عنصر القائمة (زائد عن الحاجة لكن المتصفح يتجاوز ذلك) -->
+    </ul> <!-- نهاية القائمة المنسدلة للوجهات -->
+        <li><a href="Trip planner.html">مخطط الرحلات</a></li> <!-- رابط صفحة مخطط الرحلات -->
+        <li><a href="Interactive map.html">الخريطة التفاعلية</a></li> <!-- رابط صفحة الخريطة التفاعلية -->
+        <li ><a href="religious.html">السياحة الدينية</a> <!-- رابط صفحة السياحة الدينية -->
+        <li><a href="#">المراجعات</a></li> <!-- رابط قسم المراجعات (حاليًا بدون صفحة محددة) -->
+    </ul> <!-- نهاية قائمة روابط النافبار -->
+
+    <!-- زر اللغة وتسجيل الدخول -->
+    <div class="nav-actions"> <!-- قسم للأزرار على يمين/يسار النافبار (الإجراءات مثل المفضلة واللغة والدخول) -->
+    <button class="circle-btn" onclick="location.href='favorites.html'"><svg class="fav-icon" viewBox="0 0 24 24" fill="none"> <!-- زر دائري للمفضلة ينقل المستخدم لصفحة المفضلات ويحتوي أيقونة SVG -->
+        <path 
+            d="M12 20.3c-.3-.2-5.9-3.9-8.4-7.4C1.2 9.1 2 5 5.2 3.4c1.7-.9 4-.5 5.5 1.3.3.4.6.7.8 1 .2-.3.5-.6.8-1 1.5-1.9 3.8-2.3 5.5-1.3C22 5 22.8 9.1 20.4 12.9c-2.4 3.5-8.1 7.2-8.4 7.4z"
+            stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> <!-- مسار الأيقونة على شكل قلب، مع خصائص اللون والحدود -->
+    </button> <!-- نهاية زر المفضلة -->
+        <div class="dropdown"> <!-- حاوية لقائمة منسدلة لاختيار اللغة -->
+            <button class="dropbtn" id="langBtn">🌐 اللغة</button> <!-- زر فتح قائمة اللغات -->
+            <div class="dropdown-content" id="langMenu"> <!-- محتوى القائمة المنسدلة للغات -->
+                <a href="#"> العربية</a> <!-- خيار اللغة العربية -->
+                <a href="#"> English</a> <!-- خيار اللغة الإنجليزية -->
+                <a href="#"> Türkçe</a> <!-- خيار اللغة التركية -->
+            </div> <!-- نهاية قائمة اللغات -->
+        </div> <!-- نهاية حاوية قائمة اللغة -->
+        <button class="login-btn">تسجيل الدخول</button> <!-- زر تسجيل الدخول -->
+    </div> <!-- نهاية قسم أزرار النافبار -->
+</nav> <!-- نهاية شريط التنقل -->
+
+<!-- Carousel -->
+<div class="carousel"> <!-- قسم السلايدر/العرض المتحرك الرئيسي -->
+    <img src="images/الصورة الرئيسية للطايف.jpeg" class="active" alt="الطايف " style="height: 750px; object-fit: cover;"> <!-- صورة رئيسية نشِطة للسلايدر مع ارتفاع ثابت وملء المساحة -->
+     <div class="carousel-text"><h2 class="titleright title">اكتشف الطائف </h2><p>الطائف، مدينة السحر والجمال بين الجبال، حيث تتعانق الطبيعة الخضراء مع نسمات الصباح العليلة</p>  وتزدهر الورود والفواكه لتأسر القلوب وتغري السياح باكتشاف أسرارها</div> <!-- نص فوق الصورة يصف مدينة الطائف -->
+</div> <!-- نهاية قسم السلايدر -->
+
+<section class="container"> <!-- قسم عن مدينة الطائف داخل حاوية منسقة -->
+  <h1 class="titleright">عن الطائف</h1> <!-- عنوان القسم "عن الطائف" بمحاذاة لليمين -->
+  <p class="titleright read-more-text"> <!-- فقرة نصية عن الطائف مع كلاس خاص بنص قابل للتمديد "اقرأ المزيد" -->
+    الطائف مدينة جبلية ساحرة تقع في غرب المملكة العربية السعودية، وتتميز بمناخها المعتدل وجوها العليل بعيدًا عن حرارة
+    <br>   المدن الأخرى. تشتهر بحدائقها الغنّاء وحقول الورود التي تفوح بعطرها في كل مكان، كما تعد من أهم منتجي الفواكه   <!-- كسر سطر ونص إضافي عن الطائف -->
+    <span class="dots">...</span> <!-- ثلاث نقاط تظهر قبل توسيع النص -->
+    <span class="more"> <!-- جزء النص الإضافي المخفي الذي يظهر عند الضغط على "اقرأ المزيد" -->
+      <br> الطازجة. تضم الطائف أسواقًا شعبية عريقة ومواقع تاريخية تحكي قصص الماضي. يقصدها السياح صيفًا للاستمتاع
+      <!-- نص إضافي مكمل للوصف -->
+      <br>بالطبيعة الخلابة والأنشطة الترفيهية بين الجبال <!-- المزيد من الوصف عن الأنشطة والطبيعة -->
+    </span> <!-- نهاية النص المخفي -->
+  </p> <!-- نهاية الفقرة النصية -->
+  <button class="read-more-btn titleright" onclick="toggleText(this)">اقرأ المزيد</button> <!-- زر يفعّل دالة جافاسكربت لتوسيع النص أو طيه -->
+</section> <!-- نهاية قسم "عن الطائف" -->
+
+<!-- أبرزالفعاليات -->
+<section class="container"> <!-- قسم جديد لعرض أبرز الفعاليات في الطائف -->
+    <h2 class="titleright">أبرزالفعاليات</h2>      <!-- عنوان فرعي للقسم -->
+    <div class="slider-wrapper"> <!-- غلاف للسلايدر الأفقي الخاص بالكروت -->
+        <!-- زر التحريك لليسار -->
+        <button class="slide-btn left">&#10094;</button> <!-- زر سهم لتمرير الكروت لليسار -->
+        <!-- مسار الكروت -->
+        <div class="cards-track"> <!-- مسار أفقي يحتوي على كروت الفعاليات -->
+
+            <div class="card" data-id=" مهرجان موسم الطايف" data-link="https://ksaevent.com/events/%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D9%85%D9%88%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81-2025/">
+                <!-- كرت فعالية "مهرجان مواسم الطائف" مع بيانات تعريفية تُستخدم في JS أو الخريطة -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة قلب لإضافة الكرت للمفضلة عند الضغط -->
+                <img src="images/صورة كرت مهرجان موسم الطايف.jpeg" alt=" مهرجان موسم الطايف"> <!-- صورة الفعالية -->
+                <div class="card-body"> <!-- جسم الكرت الذي يحتوي على العنوان والنص والزر -->
+                    <div class="card-title">مهرجان مواسم الطائف </div> <!-- عنوان الكرت -->
+                    <div class="card-text">فعاليات سياحية وثقافية مميزة تحتفي بتراث الطائف وطبيعتها، وتقدّم عروضًا ترفيهية وتجارب فريدة للزوار</div> <!-- وصف مختصر للفعالية -->
+                    <a href="https://ksaevent.com/events/%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D9%85%D9%88%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81-2025/" class="btn"> اعرف المزيد</a> <!-- زر رابط لمزيد من التفاصيل عن الفعالية -->
+                </div> <!-- نهاية جسم الكرت -->
+            </div> <!-- نهاية كرت الفعالية الأولى -->
+
+            <div class="card" data-id=" مهرجان الديودراما الطايف" data-link="https://www.evento.sa/event-details/9f47a500-0aa8-445e-b664-85b3109ad417">
+                <!-- كرت فعالية "مهرجان الديودراما" مع بيانات تعريفية -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- أيقونة المفضلة -->
+                <img src="images/صورة كرت مهرجان الديودراما الطايف.jpeg" alt=" مهرجان الديودراما الطايف"> <!-- صورة الفعالية -->
+                <div class="card-body">
+                    <div class="card-title"> مهرجان الديودراما</div> <!-- عنوان الفعالية -->
+                    <div class="card-text">فعالية فنية تجمع بين الدراما الحيّة والعروض السمعية البصرية، مقدّمة تجربة إبداعية تفاعلية للجمهور</div> <!-- وصف الفعالية -->
+                    <a href="https://www.evento.sa/event-details/9f47a500-0aa8-445e-b664-85b3109ad417" class="btn"> اعرف المزيد</a> <!-- زر المزيد -->
+                </div>
+            </div>
+
+            <div class="card" data-id="سباق  الخيل الطايف" data-link="https://jcsa.sa/ar/events/taif-events/">
+                <!-- كرت فعالية "سباقات خيل الطائف" -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/صورة كرت سباق  الخيل الطايف.jpeg" alt="سباق  الخيل الطايف">
+                <div class="card-body">
+                    <div class="card-title"> سباقات خيل الطائف</div>
+                    <div class="card-text">فعاليات رياضية عريقة تقام في ميدان الملك خالد، وتستعرض أجمل سلالات الخيل ومهارات الفروسية في أجواء حماسية</div>
+                    <a href="https://jcsa.sa/ar/events/taif-events/" class="btn"> اعرف المزيد</a>
+                </div>
+            </div>
+
+            <div class="card" data-id="سباقات الهجن الطايف" data-link="https://www.bbc.com/arabic/middleeast-65865307">
+                <!-- كرت فعالية "سباقات الهجن" -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/صورة كرت سباقات الهجن الطايف.jpeg" alt="سباقات الهجن الطايف">
+                <div class="card-body">
+                    <div class="card-title"> سباقات الهجن</div>
+                    <div class="card-text">رياضة تراثية خليجية تستعرض سرعة الهجن ومهارة المضمرين، وتقام في أجواء مليئة بالحماس والأصالة</div>
+                    <a href="https://www.bbc.com/arabic/middleeast-65865307" class="btn"> اعرف المزيد</a>
+                </div>
+            </div>
+
+            <div class="card" data-id="سفاري الطايف" data-link="https://safari-altaif.com/">
+                <!-- كرت فعالية "سفاري الطائف" -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/صورة كرت سفاري الطايف.jpeg" alt="سفاري الطايف">
+                <div class="card-body">
+                    <div class="card-title"> سفاري الطايف</div>
+                    <div class="card-text">تجربة ترفيهية مميزة تتيح للزوار استكشاف الطبيعة والحياة البرية عبر جولات ممتعة وسط جبال وهضاب الطائف</div>
+                    <a href="https://safari-altaif.com/" class="btn"> اعرف المزيد</a>
+                </div>
+            </div>
+
+        </div> <!-- نهاية مسار الكروت -->
+
+        <!-- زر التحريك لليمين -->
+        <button class="slide-btn right">&#10095;</button> <!-- زر سهم لتحريك الكروت لليمين -->
+    </div> <!-- نهاية غلاف السلايدر -->
+</section> <!-- نهاية قسم أبرز الفعاليات -->
+
+<!-- الانشطة السياحية-->
+<section class="container"> <!-- قسم جديد للأنشطة السياحية -->
+    <h2 class="titleright">الانشطة السياحية </h2>      <!-- عنوان القسم -->
+    <div class="slider-wrapper"> <!-- غلاف للسلايدر الأفقي -->
+        <!-- زر التحريك لليسار -->
+        <button class="slide-btn left">&#10094;</button> <!-- زر تحريك كروت الأنشطة لليسار -->
+        <!-- مسار الكروت -->
+        <div class="cards-track"> <!-- مسار أفقي يحتوي على الكروت -->
+
+            <div class="card" data-id="برحة قزاز الطايف" data-link="https://www.qpedia.org/topics/11882.html">
+                <!-- كرت "برحة القزاز" -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/صورة كرت برحة قزاز الطايف.jpeg" alt="برحة قزاز">
+                <div class="card-body">
+                    <div class="card-title">برحة القزاز</div>
+                    <div class="card-text">ساحة تاريخية في قلب الطائف تُعرف بأجوائها الشعبية ومبانيها القديمة، وتعد نقطة تجمع تعكس التراث والطابع الأصيل للمدينة</div>
+                    <a href="https://www.qpedia.org/topics/11882.html" target="_blank" class="btn">اعرف المزيد</a>
+                </div>
+            </div>
+
+            <div class="card" data-id="جبل الهدا الطايف" data-link="https://sadaa.com.sa/attraction/jabal-al-hada/">
+                <!-- كرت "جبل الهدا" -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/صورة كرت جبل الهدا الطايف.jpeg" alt="الهدا">
+                <div class="card-body">
+                    <div class="card-title">جبل الهدا</div>
+                    <div class="card-text">وجهة سياحية بارزة تمتاز بطرقها الجبلية المتعرجة وإطلالاتها الخلابة، ويُعد من أجمل معالم الطائف ذات الطبيعة الجميلة</div>
+                    <a href="https://sadaa.com.sa/attraction/jabal-al-hada/" target="_blank" class="btn">اعرف المزيد</a>
+                </div>
+            </div>
+
+            <div class="card" data-id="جبل الشفا الطايف" data-link="https://sadaa.com.sa/attraction/jabal-al-shafa/">
+                <!-- كرت "جبل الشفا" -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/صورة كرت جبل الشفا الطايف.jpeg" alt="الشفا">
+                <div class="card-body">
+                    <div class="card-title">جبل الشفا</div>
+                    <div class="card-text">وجهة طبيعية مرتفعة تتميز بأجوائها الباردة ومناظرها الخلابة، ويعد من أجمل مناطق الطائف السياحية</div>
+                    <a href="https://sadaa.com.sa/attraction/jabal-al-shafa/" target="_blank" class="btn">اعرف المزيد</a>
+                </div>
+            </div>
+
+            <div class="card" data-id="لردف الطايف" data-link="https://waditrip.sa/ar/tour/%D9%85%D9%86%D8%AA%D8%B2%D9%87-%D8%A7%D9%84%D8%B1%D8%AF%D9%81/">
+                <!-- كرت "منتزه الردف" -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/صورة كرت الردف الطايف.jpeg" alt="الردف">
+                <div class="card-body">
+                    <div class="card-title">منتزه الردف</div>
+                    <div class="card-text">حديقة واسعة في الطائف تتميز بمساحاتها الخضراء ومرافقها الترفيهية، وتعد مقصدًا مفضلًا للعائلات والزوار</div>
+                    <a href="https://waditrip.sa/ar/tour/%D9%85%D9%86%D8%AA%D8%B2%D9%87-%D8%A7%D9%84%D8%B1%D8%AF%D9%81/" target="_blank" class="btn">اعرف المزيد</a>
+                </div>
+            </div>
+
+            <div class="card" data-id="مزرعة الورود الطايف" data-link="https://www.spa.gov.sa/1211666?lang=ar&newsid=1211666">
+                <!-- كرت "مزارع الورود في الطائف" -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/صورة كرت مزرعة الورود الطايف.jpeg" alt="مزارع الورد">
+                <div class="card-body">
+                    <div class="card-title">مزارع الورود في الطائف</div>
+                    <div class="card-text">وجهات طبيعية تُعرف بزراعة الورد الطائفي وعطوره، وتقدّم تجارب جميلة بين الحقول العطرة</div>
+                    <a href="https://www.spa.gov.sa/1211666?lang=ar&newsid=1211666" target="_blank" class="btn">اعرف المزيد</a>
+                </div>
+            </div>
+
+            <div class="card" data-id="سوق عكاظ الطايف" data-link="https://saudipedia.com/article/15265/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86%D8%A7%D8%AA/%D8%B3%D9%88%D9%82-%D8%B9%D9%83%D8%A7%D8%B8">
+                <!-- كرت "سوق عكاظ" -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/صورة كرت سوق عكاظ الطايف.jpeg" alt="سوق عكاظ">
+                <div class="card-body">
+                    <div class="card-title">سوق عكاظ</div>
+                    <div class="card-text">معلم ثقافي يجمع الفعاليات التراثية والعروض الفنية، ويستحضر أجواء الشعر والتجارة القديمة</div>
+                    <a href="https://saudipedia.com/article/15265/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86%D8%A7%D8%AA/%D8%B3%D9%88%D9%82-%D8%B9%D9%83%D8%A7%D8%B8" target="_blank" class="btn">اعرف المزيد</a>
+                </div>
+            </div>
+
+        </div> <!-- نهاية مسار الكروت -->
+
+        <!-- زر التحريك لليمين -->
+        <button class="slide-btn right">&#10095;</button> <!-- زر تحريك الأنشطة لليمين -->
+    </div> <!-- نهاية غلاف السلايدر -->
+</section> <!-- نهاية قسم الأنشطة السياحية -->
+
+<!-- اشهر خيارات الإقامة   -->
+<section class="container"> <!-- قسم خاص بخيارات الإقامة المشهورة -->
+    <h2 class="titleright">اشهر خيرات الإقامة</h2>      <!-- عنوان القسم -->
+    <div class="slider-wrapper"> <!-- غلاف السلايدر -->
+        <!-- زر التحريك لليسار -->
+        <button class="slide-btn left">&#10094;</button> <!-- زر تحريك كروت الفنادق لليسار -->
+        <!-- مسار الكروت -->
+        <div class="cards-track"> <!-- مسار الكروت الخاصة بالفنادق -->
+
+            <div class="card" data-id="فندق انتركونتاننتال الطايف" data-link="https://www.booking.com/hotel/sa/intercontinental-taif.ar.html?aid=318615&label=New_Arabic_AR_SA_20153462185-L3wByPLAmM3YaOu59bebVAS217270755317%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atidsa-912298704121%3Alp1028881%3Ali%3Adec%3Adm&sid=73acef4ffb7b49e076e994b81a1d6f2f&all_sr_blocks=18490001_94335352_3_42_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=18490001_94335352_3_42_0&hpos=1&matching_block_id=18490001_94335352_3_42_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=18490001_94335352_3_42_0__171450&srepoch=1763932968&srpvid=13ca964f2ea10320&type=total&ucfs=1&">
+                <!-- كرت فندق "إنتركونتيننتال الطائف" مع رابط مباشر للحجز -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span> <!-- زر إضافة الفندق للمفضلة -->
+                <img src="images/صورة كرت فندق انتركونتاننتال الطايف.jpeg" alt="فندق انتركونتاننتال الطايف"> <!-- صورة الفندق -->
+                <div class="card-body">
+                    <div class="card-title">إنتركونتيننتال الطائف</div> <!-- اسم الفندق -->
+                    <div class="card-text">فندق راقٍ يقع في منطقة الهدا، ويتميز بأجوائه الهادئة وخدماته الرفيعة وإطلالاته الجميلة</div> <!-- وصف مختصر للفندق -->
+                    <a href="https://www.booking.com/hotel/sa/intercontinental-taif.ar.html?aid=318615&label=New_Arabic_AR_SA_20153462185-L3wByPLAmM3YaOu59bebVAS217270755317%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atidsa-912298704121%3Alp1028881%3Ali%3Adec%3Adm&sid=73acef4ffb7b49e076e994b81a1d6f2f&all_sr_blocks=18490001_94335352_3_42_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=18490001_94335352_3_42_0&hpos=1&matching_block_id=18490001_94335352_3_42_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=18490001_94335352_3_42_0__171450&srepoch=1763932968&srpvid=13ca964f2ea10320&type=total&ucfs=1&" class="btn">احجز الآن</a> <!-- زر "احجز الآن" -->
+                </div>
+            </div>
+
+            <div class="card" data-id="فندق لوريف الطايف" data-link="https://www.booking.com/hotel/sa/le-reve.ar.html?aid=356980&label=gog235jc-10CAsoxAFCB2xlLXJldmVIAVgDaMQBiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALf9o3JBsACAdICJDg4Y2Q4YjNjLWNiYjktNGI1MC1iYThlLThjZmExZGJlNmYwN9gCAeACAQ&sid=73acef4ffb7b49e076e994b81a1d6f2f&age=0&all_sr_blocks=977430305_370055223_2_1_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=977430305_370055223_2_1_0&hpos=1&matching_block_id=977430305_370055223_2_1_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=977430305_370055223_2_1_0__194700&srepoch=1763933033&srpvid=04199670a4de0241&type=total&ucfs=1&">
+                <!-- كرت فندق "لوريف" -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/صورة كرت فندق لوريف الطايف.jpeg" alt="فندق لوريف الطايف">
+                <div class="card-body">
+                    <div class="card-title">فندق لوريف</div>
+                    <div class="card-text">فندق عصري أنيق يقدّم إقامة مريحة وخدمات راقية في أجواء هادئة ومميزة</div>
+                    <a href="https://www.booking.com/hotel/sa/le-reve.ar.html?aid=356980&label=gog235jc-10CAsoxAFCB2xlLXJldmVIAVgDaMQBiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALf9o3JBsACAdICJDg4Y2Q4YjNjLWNiYjktNGI1MC1iYThlLThjZmExZGJlNmYwN9gCAeACAQ&sid=73acef4ffb7b49e076e994b81a1d6f2f&age=0&all_sr_blocks=977430305_370055223_2_1_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=977430305_370055223_2_1_0&hpos=1&matching_block_id=977430305_370055223_2_1_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=977430305_370055223_2_1_0__194700&srepoch=1763933033&srpvid=04199670a4de0241&type=total&ucfs=1&" class="btn">احجز الآن</a>
+                </div>
+            </div>
+
+            <div class="card" data-id="فندق وارويك الطائف" data-link="https://www.booking.com/hotel/sa/warwick-al-taif.ar.html?aid=356980&label=gog235jc-10CAsoxAFCD3dhcndpY2stYWwtdGFpZkgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqX3jckGwAIB0gIkMWFkNzY3OWItYTc0OS00NDBhLWE3NTUtYzFhMDU4NTk0MDYw2AIB4AIB&sid=73acef4ffb7b49e076e994b81a1d6f2f&age=0&all_sr_blocks=1246646205_396982291_2_42_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=1246646205_396982291_2_42_0&hpos=1&matching_block_id=1246646205_396982291_2_42_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1246646205_396982291_2_42_0__118500&srepoch=1763933103&srpvid=913596939aad058f&type=total&ucfs=1&">
+                <!-- كرت فندق "وارويك الطائف" -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/صورة كرت فندق واوريك الطايف.jpeg" alt="فندق وارويك">
+                <div class="card-body">
+                    <div class="card-title">فندق وارويك الطائف</div>
+                    <div class="card-text">فندق مريح يقدم إقامة راقية وخدمات مميزة بموقع قريب من مرافق المدينة الحيوية</div>
+                    <a href="https://www.booking.com/hotel/sa/warwick-al-taif.ar.html?aid=356980&label=gog235jc-10CAsoxAFCD3dhcndpY2stYWwtdGFpZkgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqX3jckGwAIB0gIkMWFkNzY3OWItYTc0OS00NDBhLWE3NTUtYzFhMDU4NTk0MDYw2AIB4AIB&sid=73acef4ffb7b49e076e994b81a1d6f2f&age=0&all_sr_blocks=1246646205_396982291_2_42_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=1246646205_396982291_2_42_0&hpos=1&matching_block_id=1246646205_396982291_2_42_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1246646205_396982291_2_42_0__118500&srepoch=1763933103&srpvid=913596939aad058f&type=total&ucfs=1&" class="btn">احجز الآن</a>
+                </div>
+            </div>
+
+            <div class="card" data-id="فندق اريديوم" data-link="https://www.booking.com/hotel/sa/iridium.ar.html?aid=356980&label=gog235jc-10CAsoxAFCB2lyaWRpdW1IAVgDaMQBiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALj943JBsACAdICJGI3MDkyMDk1LWY1YWItNGI2MS1iNzZiLTg1ZWNjMTBkNWZhMdgCAeACAQ&sid=73acef4ffb7b49e076e994b81a1d6f2f&age=0&all_sr_blocks=409477703_351415844_0_2_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=409477703_351415844_0_2_0&hpos=1&matching_block_id=409477703_351415844_0_2_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=409477703_351415844_0_2_0__298134&srepoch=1763933162&srpvid=252c96b2dc6002b5&type=total&ucfs=1&">
+                <!-- كرت فندق "إيريديوم الطائف" -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/صورة كرت فندق اريديوم.jpeg" alt="فندق اريديوم">
+                <div class="card-body">
+                    <div class="card-title">فندق إيريديوم الطائف</div>
+                    <div class="card-text">فندق فاخر بتصميم حديث يقدم إقامة مريحة وخدمات راقية في موقع مميز داخل المدينة</div>
+                    <a href="https://www.booking.com/hotel/sa/iridium.ar.html?aid=356980&label=gog235jc-10CAsoxAFCB2lyaWRpdW1IAVgDaMQBiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALj943JBsACAdICJGI3MDkyMDk1LWY1YWItNGI2MS1iNzZiLTg1ZWNjMTBkNWZhMdgCAeACAQ&sid=73acef4ffb7b49e076e994b81a1d6f2f&age=0&all_sr_blocks=409477703_351415844_0_2_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=409477703_351415844_0_2_0&hpos=1&matching_block_id=409477703_351415844_0_2_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=409477703_351415844_0_2_0__298134&srepoch=1763933162&srpvid=252c96b2dc6002b5&type=total&ucfs=1&" class="btn">احجز الآن</a>
+                </div>
+            </div>
+
+            <div class="card" data-id="فندق بلفيو بارك" data-link="https://www.booking.com/hotel/sa/fndq-blfyw-brk-bellevue-park.ar.html?aid=356980&label=gog235jc-10CAsoxAFCHGZuZHEtYmxmeXctYnJrLWJlbGxldnVlLXBhcmtIAVgDaMQBiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKs-I3JBsACAdICJDIxNjkzZTVhLTY4MWQtNDhiMS1iNTQ0LTM2NmRlMDFjMGE1ZtgCAeACAQ&sid=73acef4ffb7b49e076e994b81a1d6f2f&age=0&all_sr_blocks=971017501_369568348_2_1_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=971017501_369568348_2_1_0&hpos=1&matching_block_id=971017501_369568348_2_1_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=971017501_369568348_2_1_0__102000&srepoch=1763933252&srpvid=e35096d7e6940147&type=total&ucfs=1&">
+                <!-- كرت فندق "بلفيو بارك الطائف" -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/صورة كرت فندق بلفيو  بارك.jpeg" alt="فندق بلفيو بارك">
+                <div class="card-body">
+                    <div class="card-title">فندق بلفيو بارك الطائف</div>
+                    <div class="card-text">فندق مميز يوفر إقامة مريحة وخدمات جيدة في أجواء هادئة وقريبة من مرافق المدينة</div>
+                    <a href="https://www.booking.com/hotel/sa/fndq-blfyw-brk-bellevue-park.ar.html?aid=356980&label=gog235jc-10CAsoxAFCHGZuZHEtYmxmeXctYnJrLWJlbGxldnVlLXBhcmtIAVgDaMQBiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKs-I3JBsACAdICJDIxNjkzZTVhLTY4MWQtNDhiMS1iNTQ0LTM2NmRlMDFjMGE1ZtgCAeACAQ&sid=73acef4ffb7b49e076e994b81a1d6f2f&age=0&all_sr_blocks=971017501_369568348_2_1_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=971017501_369568348_2_1_0&hpos=1&matching_block_id=971017501_369568348_2_1_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=971017501_369568348_2_1_0__102000&srepoch=1763933252&srpvid=e35096d7e6940147&type=total&ucfs=1&" class="btn">احجز الآن</a>
+                </div>
+            </div>
+
+
+            <div class="card" data-id="منتجع ميرال" data-link="https://www.booking.com/hotel/sa/meral-oasis-resorts-taif.ar.html?aid=356980&label=gog235jc-10CAsoxAFCGG1lcmFsLW9hc2lzLXJlc29ydHMtdGFpZkgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqX5jckGwAIB0gIkNDZkN2YyMDctOTk0Yy00OTM4LWE2NmItNTRmN2Y2ZmRjNmMz2AIB4AIB&sid=73acef4ffb7b49e076e994b81a1d6f2f&age=0&all_sr_blocks=110272635_400714055_0_0_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=110272635_400714055_0_0_0&hpos=1&matching_block_id=110272635_400714055_0_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=110272635_400714055_0_0_0__342000&srepoch=1763933363&srpvid=7c179713603100bf&type=total&ucfs=1&">
+                <!-- كرت "منتجع ميرال" -->
+                <span class="heart-icon" onclick="toggleFavorite(this, event)">❤</span>
+                <img src="images/صورة كرت منتجع ميرال.jpeg" alt="منتجع ميرال">
+                <div class="card-body">
+                    <div class="card-title">مِرال أواسيز ريزورت الطائف</div>
+                    <div class="card-text">منتجع راقٍ يوفر إقامة مريحة مع مرافق ترفيهية متنوعة وأجواء هادئة مثالية للاسترخاء</div>
+                    <a href="https://www.booking.com/hotel/sa/meral-oasis-resorts-taif.ar.html?aid=356980&label=gog235jc-10CAsoxAFCGG1lcmFsLW9hc2lzLXJlc29ydHMtdGFpZkgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqX5jckGwAIB0gIkNDZkN2YyMDctOTk0Yy00OTM4LWE2NmItNTRmN2Y2ZmRjNmMz2AIB4AIB&sid=73acef4ffb7b49e076e994b81a1d6f2f&age=0&all_sr_blocks=110272635_400714055_0_0_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=110272635_400714055_0_0_0&hpos=1&matching_block_id=110272635_400714055_0_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=110272635_400714055_0_0_0__342000&srepoch=1763933363&srpvid=7c179713603100bf&type=total&ucfs=1&" class="btn">احجز الآن</a>
+                </div>
+            </div>
+
+        </div> <!-- نهاية مسار كروت الفنادق -->
+
+        <!-- زر التحريك لليمين -->
+        <button class="slide-btn right">&#10095;</button> <!-- زر تحريك كروت الفنادق لليمين -->
+    </div> <!-- نهاية غلاف سلايدر الفنادق -->
+</section> <!-- نهاية قسم خيارات الإقامة -->
+
+
+
+<section class="containerimg"> <!-- قسم خاص بالخريطة التفاعلية داخل حاوية ذات تصميم خاص -->
+
+    <h2>الخريطة التفاعلية</h2> <!-- عنوان قسم الخريطة التفاعلية -->
+
+    <div class="map-wrapper"> <!-- غلاف يحتوي على القائمة الجانبية والخريطة معًا -->
+
+        <!-- القائمة الجانبية -->
+        <div class="map-sidebar"> <!-- قسم جانبي يعرض كروت للأماكن المرتبطة بالخريطة -->
+
+            <a href="https://ksaevent.com/events/%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D9%85%D9%88%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81-2025/" target="_blank" class="card-link">
+                <!-- رابط يفتح في تبويب جديد لفعالية "مهرجان مواسم الطائف" -->
+                <div class="map-card" data-lat="21.23510668609094" data-lng="40.42244487560688" data-name="مهرجان مواسم الطائف" data-zoom="15">
+                    <!-- كرت خريطة يحفظ إحداثيات المهرجان واسم المكان والتقريب المناسب -->
+                    <img src="images/صورة كرت مهرجان موسم الطايف.jpeg" alt="مهرجان مواسم الطائف ">
+                    <span> مهرجان مواسم الطائف </span>
+                </div>
+            </a>
+
+            <a href="https://www.evento.sa/event-details/9f47a500-0aa8-445e-b664-85b3109ad417" target="_blank" class="card-link">
+                <!-- رابط فعالية "مهرجان الديودراما" -->
+                <div class="map-card" data-lat="21.296565904473077" data-lng="40.4189933044404" data-name="مهرجان الديودراما" data-zoom="15">
+                    <img src="images/صورة كرت مهرجان الديودراما الطايف.jpeg" alt=" مهرجان الديودراما">
+                    <span> مهرجان الديودراما </span>
+                </div>
+            </a>
+
+            <a href="https://jcsa.sa/ar/events/taif-events/" target="_blank" class="card-link">
+                <!-- رابط "سباقات خيل الطائف" -->
+                <div class="map-card" data-lat="21.40781937544086" data-lng="40.479386204436956" data-name=" سباقات خيل الطائف" data-zoom="15">
+                    <img src="images/صورة كرت سباق  الخيل الطايف.jpeg" alt=" سباقات خيل الطائف">
+                    <span>سباقات خيل الطائف</span>
+                </div>
+            </a>
+
+            <a href="https://www.bbc.com/arabic/middleeast-65865307" target="_blank" class="card-link">
+                <!-- رابط "سباقات الهجن" -->
+                <div class="map-card" data-lat="21.578072379197145" data-lng="40.706667485504724" data-name="سباقات الهجن" data-zoom="15">
+                    <img src="images/صورة كرت سباقات الهجن الطايف.jpeg" alt="سباقات الهجن صورة ">
+                    <span> سباقات الهجن </span>
+                </div>
+            </a>
+
+            <a href="https://safari-altaif.com/" target="_blank" class="card-link">
+                <!-- رابط "سفاري الطايف" -->
+                <div class="map-card" data-lat="21.553906145280724" data-lng="40.49332627559746" data-name=" سفاري الطايف" data-zoom="15">
+                    <img src="images/صورة كرت سفاري الطايف.jpeg" alt=" صورة كرت سفاري الطايف ">
+                    <span> سفاري الطايف</span>
+                </div>
+            </a>
+
+            <a href="https://www.qpedia.org/topics/11882.html" target="_blank" class="card-link">
+                <!-- رابط "برحة القزاز" -->
+                <div class="map-card" data-lat="21.27404214435099" data-lng="40.40889859535891" data-name=" برحة القزاز " data-zoom="15">
+                    <img src="images/صورة كرت برحة قزاز الطايف.jpeg" alt=" صورة كرت برحة القزاز ">
+                    <span> برحة القزاز </span>
+                </div>
+            </a>
+
+            <a href="https://sadaa.com.sa/attraction/jabal-al-hada/" target="_blank" class="card-link">
+                <!-- رابط "جبل الهدا" -->
+                <div class="map-card" data-lat="21.364825016179932" data-lng="40.28031036704362" data-name="جبل الهدا" data-zoom="15">
+                    <img src="images/صورة كرت جبل الهدا الطايف.jpeg" alt=" صورة كرت جبل الهدا  ">
+                    <span> جبل الهدا </span>
+                </div>
+            </a>
+
+            <a href="https://sadaa.com.sa/attraction/jabal-al-shafa/" target="_blank" class="card-link">
+                <!-- رابط "جبل الشفا" -->
+                <div class="map-card" data-lat="21.070510448755357" data-lng="40.30922487380853" data-name=" جبل الشفا" data-zoom="15">
+                    <img src="images/صورة كرت جبل الشفا الطايف.jpeg" alt=" صورة جبل الشفا ">
+                    <span> جبل الشفا</span>
+                </div>
+            </a>
+
+            <a href="https://waditrip.sa/ar/tour/%D9%85%D9%86%D8%AA%D8%B2%D9%87-%D8%A7%D9%84%D8%B1%D8%AF%D9%81/" target="_blank" class="card-link">
+                <!-- رابط "منتزه الردف" -->
+                <div class="map-card" data-lat="21.229340592731912" data-lng="40.42529921978346" data-name=" منتزه الردف " data-zoom="15">
+                    <img src="images/صورة كرت الردف الطايف.jpeg" alt="صورة منتزه الردف   ">
+                    <span>  منتزه الردف</span>
+                </div>
+            </a>
+
+            <a href="https://www.spa.gov.sa/1211666?lang=ar&newsid=1211666" target="_blank" class="card-link">
+                <!-- رابط "مزارع الورود في الطائف" -->
+                <div class="map-card" data-lat="21.1526093827147" data-lng="40.267967081199764" data-name="مزارع الورود في الطائف  " data-zoom="15">
+                    <img src="images/صورة كرت مزرعة الورود الطايف.jpeg" alt="مزارع الورود في الطائف ">
+                    <span> مزارع الورود في الطائف </span>
+                </div>
+            </a>
+
+            <a href="https://saudipedia.com/article/15265/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86%D8%A7%D8%AA/%D8%B3%D9%88%D9%82-%D8%B9%D9%83%D8%A7%D8%B8" target="_blank" class="card-link">
+                <!-- رابط "سوق عكاظ" -->
+                <div class="map-card" data-lat="21.482683693639586" data-lng="40.66192069711399" data-name="  سوق عكاظ " data-zoom="15">
+                    <img src="images/صورة كرت سوق عكاظ الطايف.jpeg" alt=" سوق عكاظ  ">
+                    <span> سوق عكاظ  </span>
+                </div>
+            </a>
+
+            <a href="https://www.booking.com/hotel/sa/intercontinental-taif.ar.html?aid=318615&label=New_Arabic_AR_SA_20153462185-L3wByPLAmM3YaOu59bebVAS217270755317%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atidsa-912298704121%3Alp1028881%3Ali%3Adec%3Adm&sid=73acef4ffb7b49e076e994b81a1d6f2f&all_sr_blocks=18490001_94335352_3_42_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=18490001_94335352_3_42_0&hpos=1&matching_block_id=18490001_94335352_3_42_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=18490001_94335352_3_42_0__171450&srepoch=1763932968&srpvid=13ca964f2ea10320&type=total&ucfs=1&" target="_blank" class="card-link">
+                <!-- رابط فندق "إنتركونتيننتال الطائف" في الخريطة -->
+                <div class="map-card" data-lat="21.371203729355035" data-lng="40.461953362108645" data-name=" إنتركونتيننتال الطائف " data-zoom="15">
+                    <img src="images/صورة كرت فندق انتركونتاننتال الطايف.jpeg" alt=" إنتركونتيننتال الطائف ">
+                    <span>  إنتركونتيننتال الطائف</span>
+                </div>
+            </a>
+
+            <a href="https://www.booking.com/hotel/sa/le-reve.ar.html?aid=356980&label=gog235jc-10CAsoxAFCB2xlLXJldmVIAVgDaMQBiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALf9o3JBsACAdICJDg4Y2Q4YjNjLWNiYjktNGI1MC1iYThlLThjZmExZGJlNmYwN9gCAeACAQ&sid=73acef4ffb7b49e076e994b81a1d6f2f&age=0&all_sr_blocks=977430305_370055223_2_1_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=977430305_370055223_2_1_0&hpos=1&matching_block_id=977430305_370055223_2_1_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=977430305_370055223_2_1_0__194700&srepoch=1763933033&srpvid=04199670a4de0241&type=total&ucfs=1&" target="_blank" class="card-link">
+                <!-- رابط فندق "لوريف" في الخريطة -->
+                <div class="map-card" data-lat="21.248745369483782" data-lng="40.4137940179358" data-name="فندق لوريف  " data-zoom="15">
+                    <img src="images/صورة كرت فندق لوريف الطايف.jpeg" alt="فندق لوريف  ">
+                    <span> فندق لوريف </span>
+                </div>
+            </a>
+
+            <a href="https://www.booking.com/hotel/sa/warwick-al-taif.ar.html?aid=356980&label=gog235jc-10CAsoxAFCD3dhcndpY2stYWwtdGFpZkgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqX3jckGwAIB0gIkMWFkNzY3OWItYTc0OS00NDBhLWE3NTUtYzFhMDU4NTk0MDYw2AIB4AIB&sid=73acef4ffb7b49e076e994b81a1d6f2f&age=0&all_sr_blocks=1246646205_396982291_2_42_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=1246646205_396982291_2_42_0&hpos=1&matching_block_id=1246646205_396982291_2_42_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1246646205_396982291_2_42_0__118500&srepoch=1763933103&srpvid=913596939aad058f&type=total&ucfs=1&" target="_blank" class="card-link">
+                <!-- رابط فندق "وارويك الطائف" في الخريطة -->
+                <div class="map-card" data-lat="21.330279640303928" data-lng="40.43597610443938" data-name="فندق وارويك الطائف" data-zoom="15">
+                    <img src="images/صورة كرت فندق واوريك الطايف.jpeg" alt="فندق وارويك الطائف">
+                    <span> فندق وارويك الطائف</span>
+                </div>
+            </a>
+
+            <a href="https://www.booking.com/hotel/sa/iridium.ar.html?aid=356980&label=gog235jc-10CAsoxAFCB2lyaWRpdW1IAVgDaMQBiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALj943JBsACAdICJGI3MDkyMDk1LWY1YWItNGI2MS1iNzZiLTg1ZWNjMTBkNWZhMdgCAeACAQ&sid=73acef4ffb7b49e076e994b81a1d6f2f&age=0&all_sr_blocks=409477703_351415844_0_2_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=409477703_351415844_0_2_0&hpos=1&matching_block_id=409477703_351415844_0_2_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=409477703_351415844_0_2_0__298134&srepoch=1763933162&srpvid=252c96b2dc6002b5&type=total&ucfs=1&" target="_blank" class="card-link">
+                <!-- رابط فندق "إيريديوم الطائف" في الخريطة -->
+                <div class="map-card" data-lat="21.26509695057515" data-lng="40.41470340444124" data-name=" فندق إيريديوم الطائف  " data-zoom="15">
+                    <img src="images/صورة كرت فندق اريديوم.jpeg" alt="فندق إيريديوم الطائف">
+                    <span> فندق إيريديوم الطائف  </span>
+                </div>
+            </a>
+
+            <a href="https://www.booking.com/hotel/sa/fndq-blfyw-brk-bellevue-park.ar.html?aid=356980&label=gog235jc-10CAsoxAFCHGZuZHEtYmxmeXctYnJrLWJlbGxldnVlLXBhcmtIAVgDaMQBiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKs-I3JBsACAdICJDIxNjkzZTVhLTY4MWQtNDhiMS1iNTQ0LTM2NmRlMDFjMGE1ZtgCAeACAQ&sid=73acef4ffb7b49e076e994b81a1d6f2f&age=0&all_sr_blocks=971017501_369568348_2_1_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=971017501_369568348_2_1_0&hpos=1&matching_block_id=971017501_369568348_2_1_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=971017501_369568348_2_1_0__102000&srepoch=1763933252&srpvid=e35096d7e6940147&type=total&ucfs=1&" target="_blank" class="card-link">
+                <!-- رابط فندق "بلفيو بارك الطائف" في الخريطة -->
+                <div class="map-card" data-lat="21.2780188322339" data-lng="40.44095130444072" data-name=" فندق بلفيو بارك الطائف  " data-zoom="15">
+                    <img src="images/صورة كرت فندق بلفيو  بارك.jpeg" alt=" فندق بلفيو بارك الطائف ">
+                    <span> فندق بلفيو بارك الطائف  </span>
+                </div>
+            </a>
+
+           
+
+            <a href="https://www.booking.com/hotel/sa/meral-oasis-resorts-taif.ar.html?aid=356980&label=gog235jc-10CAsoxAFCGG1lcmFsLW9hc2lzLXJlc29ydHMtdGFpZkgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqX5jckGwAIB0gIkNDZkN2YyMDctOTk0Yy00OTM4LWE2NmItNTRmN2Y2ZmRjNmMz2AIB4AIB&sid=73acef4ffb7b49e076e994b81a1d6f2f&age=0&all_sr_blocks=110272635_400714055_0_0_0&checkin=2025-11-30&checkout=2025-12-03&dest_id=-3093456&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=110272635_400714055_0_0_0&hpos=1&matching_block_id=110272635_400714055_0_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=110272635_400714055_0_0_0__342000&srepoch=1763933363&srpvid=7c179713603100bf&type=total&ucfs=1&" target="_blank" class="card-link">
+                <!-- رابط منتجع "ميرال" في الخريطة -->
+                <div class="map-card" data-lat="21.217929317501223" data-lng="40.413790433277846" data-name="مِرال أواسيز ريزورت الطائف" data-zoom="15">
+                    <img src="images/صورة كرت منتجع ميرال.jpeg" alt="مِرال أواسيز ريزورت الطائف">
+                    <span>  مِرال أواسيز ريزورت الطائف  </span>
+                </div>
+            </a>
+
+        </div> <!-- نهاية القائمة الجانبية للخريطة -->
+
+        <!-- صندوق الخريطة -->
+        <div id="map" data-first-zoom="10"></div> <!-- عنصر الـ div الذي ستظهر داخله خريطة Leaflet مع مستوى تقريب مبدئي -->
+
+    </div> <!-- نهاية غلاف الخريطة والتقسيم الجانبي -->
+
+    <!-- مكتبة Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" /> <!-- استيراد ملف تنسيق مكتبة Leaflet من CDN -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script> <!-- استيراد ملف جافاسكربت لمكتبة Leaflet من CDN -->
+
+    <!-- ملف JS واحد لكل الصفحات -->
+    <script src="js/map.js"></script> <!-- ربط ملف جافاسكربت خاص بالخريطة لتفعيل التفاعلية على جميع الصفحات -->
+
+</section> <!-- نهاية قسم الخريطة التفاعلية -->
+
+
+
+
+
+<footer> <!-- بداية تذييل الصفحة -->
+    <p>&copy; 2025 رحّول - جميع الحقوق محفوظة</p> <!-- نص حقوق الملكية لعام 2025 -->
+    <div>
+        <a href="#">فيسبوك</a> |  <!-- رابط placeholder لصفحة فيسبوك -->
+        <a href="#">تويتر</a> |  <!-- رابط placeholder لصفحة تويتر -->
+        <a href="#">إنستجرام</a> <!-- رابط placeholder لصفحة إنستجرام -->
+    </div>
+</footer> <!-- نهاية التذييل -->
+
+<script src="script.js"></script> <!-- ربط ملف جافاسكربت الرئيسي للموقع الذي يحتوي على دوال مثل السلايدر، اقرأ المزيد، المفضلة... -->
+</body> <!-- نهاية محتوى الصفحة -->
+</html> <!-- نهاية مستند HTML -->
